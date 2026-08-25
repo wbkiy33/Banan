@@ -3,6 +3,8 @@
 ## Always-read runtime
 - `runtime/PROJECT_CARD.md`
 - `runtime/SOURCE_INDEX.md`
+- `runtime/INSTRUCTION_LIFECYCLE.md`
+- `runtime/REBUILD_ORCHESTRATOR_INSTRUCTIONS.md` — active temporary instructions during rebuild; superseded at P7
 
 ## Governance when changing knowledge
 - `00_SYSTEM/AUTHORITY_AND_EVIDENCE.md`
