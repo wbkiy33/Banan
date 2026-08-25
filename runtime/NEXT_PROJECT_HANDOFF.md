@@ -22,7 +22,8 @@
 - migration of all nine legacy files available in the bootstrap context;
 - archive integrity registry (7 byte-identical, 2 explicitly marked non-byte-identical text copies);
 - inventory of additional legacy files referenced by the old map but not available;
-- preliminary file dispositions and contradiction inventory.
+- preliminary file dispositions and contradiction inventory;
+- explicit separation between temporary rebuild/orchestrator instructions and final P7 production instructions.
 
 ## What has NOT been done intentionally
 
@@ -44,11 +45,12 @@ Finish `P1 Legacy freeze and migration`, then proceed to `P2 Empirical intake` a
 1. `README.md`
 2. `runtime/PROJECT_CARD.md`
 3. `runtime/SOURCE_INDEX.md`
-4. `01_ROADMAP/PROGRESS.md`
-5. `01_ROADMAP/MASTER_PLAN.md`
-6. `00_SYSTEM/AUTHORITY_AND_EVIDENCE.md`
-7. `00_SYSTEM/WORKING_PROTOCOL.md`
-8. `00_SYSTEM/CHANGE_CONTROL.md`
+4. `runtime/INSTRUCTION_LIFECYCLE.md`
+5. `01_ROADMAP/PROGRESS.md`
+6. `01_ROADMAP/MASTER_PLAN.md`
+7. `00_SYSTEM/AUTHORITY_AND_EVIDENCE.md`
+8. `00_SYSTEM/WORKING_PROTOCOL.md`
+9. `00_SYSTEM/CHANGE_CONTROL.md`
 
 ## Critical behavioral requirement for future project instructions
 
@@ -61,4 +63,8 @@ The future ChatGPT Project must use the repository actively, not merely cite it.
 - distinguish observation from explanation;
 - treat repository files, not conversation memory, as the durable continuation mechanism.
 
-The actual final ChatGPT Project Instructions are intentionally deferred to the user's next task.
+## Next user task
+
+The next instruction-writing task should create the **temporary REBUILD / ORCHESTRATOR Project Instructions** that operate the repository and execute P1→P7. They are not the final production runtime.
+
+The **final production Project Instructions** are generated and validated at P7, after empirical intake, fresh research, contradiction audit, experiments and synthesis. See `runtime/INSTRUCTION_LIFECYCLE.md`.
