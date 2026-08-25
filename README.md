@@ -41,9 +41,14 @@ Deprecated material remains traceable in `legacy/` or is marked `DEPRECATED`; it
 3. `00_SYSTEM/AUTHORITY_AND_EVIDENCE.md`
 4. `00_SYSTEM/WORKING_PROTOCOL.md`
 5. `01_ROADMAP/MASTER_PLAN.md`
-6. `runtime/PROJECT_CARD.md`
-7. `runtime/SOURCE_INDEX.md`
+6. `01_ROADMAP/PROGRESS.md`
+7. `runtime/PROJECT_CARD.md`
+8. `runtime/SOURCE_INDEX.md`
 
 ## Current status
 
-Repository bootstrap is in progress. The initial architecture is being created before empirical intake and fresh research begin.
+`P0 Repository bootstrap` is complete. The repository architecture, governance, evidence model, roadmap, domain shells, candidate-pattern registry and bootstrap runtime are established.
+
+Next phase: `P1 Legacy freeze and migration`.
+
+Fresh empirical intake and external research intentionally have not been mixed into bootstrap. They are separate planned phases so the new project can execute them with traceability.
