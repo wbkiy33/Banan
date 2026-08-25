@@ -35,13 +35,15 @@ Tasks:
 - [x] create preliminary file-level disposition;
 - [x] inventory additional files referenced by legacy map without reconstructing them;
 - [x] create preliminary contradiction/authority inventory;
-- [ ] decide which missing legacy files, if any, must be obtained;
-- [ ] perform claim-level audit of migrated legacy files;
-- [ ] classify extracted claims: retain / rewrite / split / deprecate / archive;
-- [ ] identify stale external claims for P3 refresh;
-- [ ] extract still-useful production observations/context as candidates, not automatic truth.
+- [x] decide which missing legacy files, if any, must be obtained;
+- [x] perform claim-level audit of migrated legacy files;
+- [x] classify extracted claims: retain / rewrite / split / deprecate / archive;
+- [x] identify stale external claims for P3 refresh;
+- [x] extract still-useful production observations/context as candidates, not automatic truth.
 
 Exit criterion: no current rule depends on an uncatalogued legacy source, and all migrated legacy claims that could affect vNext have an explicit status/disposition.
+
+**Status:** COMPLETE. Gate evidence: `08_MIGRATION/CLAIM_LEVEL_AUDIT.md`, `08_MIGRATION/MISSING_LEGACY_REFERENCES.md`, `08_MIGRATION/LEGACY_CONTEXT_EXTRACTION.md`, `02_EMPIRICAL/USER_OBSERVATIONS.md`, `03_RESEARCH/RESEARCH_BACKLOG.md`.
 
 ## P2 — Empirical intake
 
