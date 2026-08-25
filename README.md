@@ -47,8 +47,10 @@ Deprecated material remains traceable in `legacy/` or is marked `DEPRECATED`; it
 
 ## Current status
 
-`P0 Repository bootstrap` is complete. The repository architecture, governance, evidence model, roadmap, domain shells, candidate-pattern registry and bootstrap runtime are established.
+`P0 Repository bootstrap` and `P1 Legacy freeze and migration` are complete.
 
-Next phase: `P1 Legacy freeze and migration`.
+The nine available legacy files have been frozen and audited at consequential claim level; missing legacy references have explicit recovery decisions; useful legacy production observations are separated into the empirical layer as `needs-retest`; stale external claims are routed to P3 rather than inherited as current truth.
 
-Fresh empirical intake and external research intentionally have not been mixed into bootstrap. They are separate planned phases so the new project can execute them with traceability.
+Current phase: `P2 Empirical intake`.
+
+P2 requires direct current production evidence from the user. Legacy-derived observations are provenance, not substitutes for reconfirming current practice.
