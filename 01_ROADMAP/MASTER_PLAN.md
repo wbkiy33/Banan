@@ -18,19 +18,25 @@ Exit criteria:
 - [x] evidence taxonomy defined;
 - [x] working/change protocols defined;
 - [x] empirical/research/experiment/knowledge/runtime layers created;
-- [ ] legacy snapshot migrated;
-- [ ] bootstrap audit passed.
+- [x] candidate patterns separated from validated rules;
+- [x] migration plan and legacy inventory created;
+- [x] bootstrap audit passed.
+
+**Status:** COMPLETE.
 
 ## P1 — Legacy freeze and migration
 
 Goal: сохранить текущий ChatGPT Project как исторический evidence layer и разобрать каждый файл.
 
 Tasks:
-- [ ] inventory all legacy files;
+- [x] initial inventory of currently available legacy files;
 - [ ] copy available legacy files without semantic rewriting;
+- [ ] verify whether additional files referenced by legacy map exist and obtain them if needed;
 - [ ] classify each: retain / rewrite / split / deprecate / archive;
 - [ ] identify contradictions and unsupported normative rules;
 - [ ] extract still-useful claims as candidates, not automatic truth.
+
+Exit criterion: no current rule depends on an uncatalogued legacy source, and all migrated legacy files have explicit disposition/status.
 
 ## P2 — Empirical intake
 
@@ -45,6 +51,8 @@ Tasks:
 - [ ] separate observations from explanations;
 - [ ] create experiment candidates.
 
+Exit criterion: major recurring practices/failures are represented as structured OBS records with known conditions and open questions.
+
 ## P3 — Fresh external research
 
 Goal: обновить модель Freepik Spaces + Nano Banana Pro на актуальные данные.
@@ -58,6 +66,8 @@ Research tracks:
 - [ ] sequential editing/resynthesis degradation;
 - [ ] apparel/product photography and SKU fidelity;
 - [ ] marketplace requirements only when target marketplace is specified.
+
+Exit criterion: all high-impact current claims in the project have fresh provenance or are explicitly UNKNOWN.
 
 ## P4 — Contradiction audit
 
