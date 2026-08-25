@@ -30,13 +30,18 @@ Goal: сохранить текущий ChatGPT Project как историче�
 
 Tasks:
 - [x] initial inventory of currently available legacy files;
-- [ ] copy available legacy files without semantic rewriting;
-- [ ] verify whether additional files referenced by legacy map exist and obtain them if needed;
-- [ ] classify each: retain / rewrite / split / deprecate / archive;
-- [ ] identify contradictions and unsupported normative rules;
-- [ ] extract still-useful claims as candidates, not automatic truth.
+- [x] copy all nine currently available legacy files into `legacy/project_v2/`;
+- [x] record archive integrity and original checksums;
+- [x] create preliminary file-level disposition;
+- [x] inventory additional files referenced by legacy map without reconstructing them;
+- [x] create preliminary contradiction/authority inventory;
+- [ ] decide which missing legacy files, if any, must be obtained;
+- [ ] perform claim-level audit of migrated legacy files;
+- [ ] classify extracted claims: retain / rewrite / split / deprecate / archive;
+- [ ] identify stale external claims for P3 refresh;
+- [ ] extract still-useful production observations/context as candidates, not automatic truth.
 
-Exit criterion: no current rule depends on an uncatalogued legacy source, and all migrated legacy files have explicit disposition/status.
+Exit criterion: no current rule depends on an uncatalogued legacy source, and all migrated legacy claims that could affect vNext have an explicit status/disposition.
 
 ## P2 — Empirical intake
 
