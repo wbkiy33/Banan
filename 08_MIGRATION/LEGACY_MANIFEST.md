@@ -33,5 +33,6 @@ The old `00_PROJECT_MAP.md` references further files whose existence/content is 
 - perform claim-level audit rather than only file-level disposition;
 - extract user observations separately from old theory/policy;
 - flag stale external facts for P3 refresh;
-- build preliminary contradiction inventory;
 - close P1 only when no current rule depends on an uncatalogued legacy source.
+
+A preliminary contradiction/authority inventory already exists in `08_MIGRATION/PRELIMINARY_CONTRADICTIONS.md`; the full cross-evidence contradiction audit belongs to P4.
