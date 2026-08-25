@@ -4,53 +4,66 @@
 
 ## Overall
 
-Current phase: `P1 Legacy freeze and migration`
+Current phase: `P2 Empirical intake`
 
 ## Phase status
 
 | Phase | Status | Notes |
 |---|---|---|
 | P0 Bootstrap | COMPLETE | Architecture, governance, roadmap, domain shells and bootstrap runtime established |
-| P1 Legacy migration | IN PROGRESS | Nine currently available legacy files migrated; integrity registry complete; file-level disposition and missing-reference audit remain |
-| P2 Empirical intake | NOT STARTED | To be conducted in the new project after legacy handling is defined |
-| P3 Fresh research | NOT STARTED | Source registry and research backlog prepared |
-| P4 Contradiction audit | NOT STARTED | Preliminary P1 contradiction inventory exists; full audit deferred |
+| P1 Legacy migration | COMPLETE | Nine available legacy files frozen; integrity, missing-reference decisions, claim-level audit, context extraction, contradiction inventory and P3 refresh routing complete |
+| P2 Empirical intake | IN PROGRESS | Two legacy-derived observations are captured as `needs-retest`; direct current production interview is now required |
+| P3 Fresh research | NOT STARTED | Source registry and research backlog prepared; P1 stale-claim routing added |
+| P4 Contradiction audit | NOT STARTED | P1 contradiction/authority inventory exists; full audit deferred |
 | P5 Controlled experiments | NOT STARTED | provisional candidates only |
 | P6 Knowledge synthesis | NOT STARTED | placeholders only |
 | P7 Runtime vNext | NOT STARTED | bootstrap runtime only; final Instructions not yet written |
 
-## P1 work completed so far
+## P1 gate result
 
-- initial inventory of the nine legacy files available in bootstrap context;
-- all nine copied into `legacy/project_v2/`;
-- archive integrity checked and recorded;
-- seven files verified byte-identical;
-- two files explicitly marked semantic text copies, not byte-identical;
-- missing files referenced by old project map inventoried without reconstruction;
-- preliminary file disposition recorded;
-- preliminary authority/contradiction inventory created.
+P1 is COMPLETE.
 
-## P1 remaining
+Persisted gate evidence:
+- `08_MIGRATION/CLAIM_LEVEL_AUDIT.md` — consequential claim-level dispositions for all nine migrated legacy files;
+- `08_MIGRATION/LEGACY_CONTEXT_EXTRACTION.md` — retained context/candidate patterns without inherited authority;
+- `08_MIGRATION/MISSING_LEGACY_REFERENCES.md` — per-file decisions for all 11 missing legacy references; exact content remains UNKNOWN;
+- `08_MIGRATION/PRELIMINARY_CONTRADICTIONS.md` — P1 authority/conflict inventory;
+- `02_EMPIRICAL/USER_OBSERVATIONS.md` — two legacy-derived production observations, both `needs-retest`;
+- `03_RESEARCH/RESEARCH_BACKLOG.md` — stale/high-impact legacy external claims routed to P3.
 
-- decide whether missing legacy files need to be obtained;
-- perform claim-level audit of migrated files;
-- extract durable production context and observations from legacy without inheriting old theory;
-- flag stale external claims for P3 refresh;
-- close P1 only when no current rule depends on uncatalogued legacy material.
+P1 exit criterion is satisfied:
+- no current vNext rule depends on uncatalogued legacy material;
+- all migrated legacy claim families capable of affecting vNext have explicit disposition/status;
+- missing legacy recovery is optional provenance work and does not block vNext;
+- mandatory lock ordering, fixed reference counts and mandatory alias taxonomies are not current rules.
+
+## P2 current work
+
+Required by `MASTER_PLAN.md` / `REBUILD_PROTOCOL.md`:
+- conduct structured current production interview;
+- capture recent MASTER + CURRENT SHOT experience;
+- capture sequential degradation observations;
+- capture reference-count/reference-role observations;
+- capture successful/failed apparel transfer patterns;
+- separate observations from interpretations;
+- create experiment candidates.
+
+Already available for P2:
+- `OBS-20260825-001` legacy generation/shortlist flow — `needs-retest`;
+- `OBS-20260825-002` legacy post-generation fileflow — `needs-retest`.
 
 ## Bootstrap gate
 
-P0 is closed. Do not reopen architecture casually. Structural changes require `00_SYSTEM/CHANGE_CONTROL.md`.
+P0 remains closed. Do not reopen architecture casually. Structural changes require `00_SYSTEM/CHANGE_CONTROL.md`.
 
 ## Next execution order
 
-1. finish P1 legacy freeze/migration;
-2. P2 empirical intake;
-3. P3 fresh research;
-4. P4 contradiction audit;
-5. P5 experiments where evidence remains insufficient;
-6. P6 synthesis;
-7. P7 final runtime and ChatGPT Project Instructions.
+1. finish P2 empirical intake;
+2. P3 fresh research;
+3. P4 contradiction audit;
+4. P5 experiments where evidence remains insufficient;
+5. P6 synthesis;
+6. P7 final runtime and ChatGPT Project Instructions.
 
 ## Rule
 
