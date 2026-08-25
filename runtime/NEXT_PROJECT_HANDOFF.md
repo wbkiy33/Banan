@@ -17,9 +17,12 @@
 - knowledge-domain shells;
 - candidate pattern registry;
 - bootstrap runtime;
-- initial legacy inventory;
 - architecture audit;
-- decisions suspending automatic legacy authority.
+- decisions suspending automatic legacy authority;
+- migration of all nine legacy files available in the bootstrap context;
+- archive integrity registry (7 byte-identical, 2 explicitly marked non-byte-identical text copies);
+- inventory of additional legacy files referenced by the old map but not available;
+- preliminary file dispositions and contradiction inventory.
 
 ## What has NOT been done intentionally
 
@@ -29,11 +32,12 @@
 - no final behavior model;
 - no final production Instructions;
 - no automatic promotion of old workflow rules;
-- exact legacy-source copy/audit is still P1 work.
+- P1 claim-level legacy audit is not yet complete;
+- additional missing legacy files have not been reconstructed or assumed to exist.
 
 ## Immediate next phase
 
-`P1 Legacy freeze and migration`, followed by `P2 Empirical intake` and `P3 Fresh external research` according to `01_ROADMAP/MASTER_PLAN.md`.
+Finish `P1 Legacy freeze and migration`, then proceed to `P2 Empirical intake` and `P3 Fresh external research` according to `01_ROADMAP/MASTER_PLAN.md`.
 
 ## First-read order for a new ChatGPT Project
 
