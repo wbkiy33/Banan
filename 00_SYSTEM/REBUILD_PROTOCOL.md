@@ -13,7 +13,8 @@ This file contains the detailed rebuild workflow. Project Instructions should re
 4. Persist evidence before synthesis.
 5. Persist synthesis before promoting runtime rules.
 6. Record material architecture/rule changes through `CHANGE_CONTROL.md`.
-7. If GitHub is read-only in the active ChatGPT experience, produce a commit-ready write package and mark work `UNPERSISTED`; phase gates that require repository updates remain open until the repository is actually updated.
+7. `wbkiy33/Banan` is an actively managed repository for this project. Durable results must be written into the repository in the same working cycle. A phase gate that requires persistence cannot close until the corresponding Git changes actually exist.
+8. Do not use a read-only or patch-only fallback as a normal operating mode. A failed Git write is an execution blocker to diagnose and resolve, not permission to leave durable state only in chat.
 
 ## P1 — Legacy freeze and migration
 
