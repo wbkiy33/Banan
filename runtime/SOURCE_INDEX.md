@@ -4,12 +4,13 @@
 - `runtime/PROJECT_CARD.md`
 - `runtime/SOURCE_INDEX.md`
 - `runtime/INSTRUCTION_LIFECYCLE.md`
-- `runtime/REBUILD_ORCHESTRATOR_INSTRUCTIONS.md` — active temporary instructions during rebuild; superseded at P7
+- `runtime/REBUILD_ORCHESTRATOR_INSTRUCTIONS.md` — compact temporary Project Instructions during rebuild; superseded at P7
 
-## Governance when changing knowledge
+## Governance / rebuild procedure
 - `00_SYSTEM/AUTHORITY_AND_EVIDENCE.md`
 - `00_SYSTEM/WORKING_PROTOCOL.md`
 - `00_SYSTEM/CHANGE_CONTROL.md`
+- `00_SYSTEM/REBUILD_PROTOCOL.md` — detailed P1→P7 procedure kept outside Project Instructions
 
 ## Roadmap
 - `01_ROADMAP/MASTER_PLAN.md`
