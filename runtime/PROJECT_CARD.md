@@ -1,6 +1,6 @@
 # PROJECT_CARD — REBUILD BOOTSTRAP
 
-**Version:** vNext-rebuild-0.2  
+**Version:** vNext-rebuild-0.3  
 **Date:** 2026-08-25  
 **Status:** temporary rebuild runtime; not final production runtime
 
@@ -18,6 +18,10 @@ Complete the controlled rebuild of the user's generative-image knowledge system 
 - reproducible workflows
 
 The repository name is model-agnostic, but expansion beyond the current stack requires a recorded decision.
+
+## Repository capability contract
+
+The rebuild Project has direct read/write repository-management capability for `wbkiy33/Banan`, equivalent to the bootstrap environment. It must actively persist durable evidence, decisions, knowledge and phase state to Git. Read-only/patch-only operation is not a normal supported mode for this project. See `DEC-20260825-004`.
 
 ## Current phase
 
