@@ -1,6 +1,6 @@
 # PROJECT_CARD — REBUILD BOOTSTRAP
 
-**Version:** vNext-rebuild-0.3  
+**Version:** vNext-rebuild-0.4  
 **Date:** 2026-08-25  
 **Status:** temporary rebuild runtime; not final production runtime
 
@@ -25,9 +25,9 @@ The rebuild Project has direct read/write repository-management capability for `
 
 ## Current phase
 
-`P1 — Legacy freeze and migration`.
+`P2 — Empirical intake`.
 
-Resolve current phase from `01_ROADMAP/PROGRESS.md` on every substantial new session. This card is a compact orientation layer, not the authoritative progress tracker.
+P1 legacy freeze/migration is complete. Resolve current phase from `01_ROADMAP/PROGRESS.md` on every substantial new session. This card is a compact orientation layer, not the authoritative progress tracker.
 
 ## Active instruction layer
 
@@ -46,13 +46,18 @@ EXTERNAL_FACT / USER_OBSERVATION / EXPERIMENT_RESULT / INFERENCE / HYPOTHESIS / 
 ## Execution order
 
 Follow `01_ROADMAP/MASTER_PLAN.md` and current state in `01_ROADMAP/PROGRESS.md`:
-1. finish P1 legacy migration/audit;
-2. P2 empirical intake;
-3. P3 fresh external research;
-4. P4 contradiction audit;
-5. P5 controlled experiments where needed;
-6. P6 knowledge synthesis;
-7. P7 final runtime, validation, and final production ChatGPT Project Instructions.
+1. finish P2 empirical intake;
+2. P3 fresh external research;
+3. P4 contradiction audit;
+4. P5 controlled experiments where needed;
+5. P6 knowledge synthesis;
+6. P7 final runtime, validation, and final production ChatGPT Project Instructions.
+
+## Current P2 evidence state
+
+- two legacy-derived production observations are recorded in `02_EMPIRICAL/USER_OBSERVATIONS.md` as `needs-retest`;
+- direct current production intake is still required;
+- do not treat the legacy-derived observations as reconfirmed current practice until the user validates or updates them.
 
 ## Runtime principle
 
