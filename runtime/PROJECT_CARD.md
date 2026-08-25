@@ -1,33 +1,55 @@
-# PROJECT_CARD — BOOTSTRAP
+# PROJECT_CARD — REBUILD BOOTSTRAP
 
-**Version:** vNext-bootstrap-0.1
-**Date:** 2026-08-25
-**Status:** temporary runtime; not final production instructions
+**Version:** vNext-rebuild-0.2  
+**Date:** 2026-08-25  
+**Status:** temporary rebuild runtime; not final production runtime
 
 ## Mission
 
-Rebuild the user's generative-image knowledge system around a Git repository as source of truth.
+Complete the controlled rebuild of the user's generative-image knowledge system around `wbkiy33/Banan` as the sole durable source of project truth.
 
-## Current stack
+## Current active scope
 - Freepik Spaces
 - Nano Banana Pro
 - apparel/high-fidelity visual production
+- garment/SKU identity preservation
+- person/identity continuity
+- photographic continuity
+- reproducible workflows
+
+The repository name is model-agnostic, but expansion beyond the current stack requires a recorded decision.
 
 ## Current phase
-`P0 Repository bootstrap`, then `P1 legacy migration`.
+
+`P1 — Legacy freeze and migration`.
+
+Resolve current phase from `01_ROADMAP/PROGRESS.md` on every substantial new session. This card is a compact orientation layer, not the authoritative progress tracker.
+
+## Active instruction layer
+
+`runtime/REBUILD_ORCHESTRATOR_INSTRUCTIONS.md`
+
+These are temporary rebuild instructions. They must be superseded by final production Project Instructions at P7 according to `runtime/INSTRUCTION_LIFECYCLE.md`.
 
 ## Critical rule
-Do not treat legacy policy, old prompt theory, or recent success as automatically validated current truth.
+
+Do not treat legacy policy, old prompt theory, user observations, external research, candidate patterns, or recent successes as automatically validated current truth.
 
 ## Knowledge labels
+
 EXTERNAL_FACT / USER_OBSERVATION / EXPERIMENT_RESULT / INFERENCE / HYPOTHESIS / OPERATIONAL_RULE / UNKNOWN / DEPRECATED.
 
-## Next planned work
-1. finish repository bootstrap;
-2. migrate/freeze legacy;
-3. start empirical intake only in the new project;
-4. conduct fresh research;
-5. contradiction audit;
-6. controlled experiments;
-7. rebuild knowledge;
-8. generate final runtime and new ChatGPT Project Instructions.
+## Execution order
+
+Follow `01_ROADMAP/MASTER_PLAN.md` and current state in `01_ROADMAP/PROGRESS.md`:
+1. finish P1 legacy migration/audit;
+2. P2 empirical intake;
+3. P3 fresh external research;
+4. P4 contradiction audit;
+5. P5 controlled experiments where needed;
+6. P6 knowledge synthesis;
+7. P7 final runtime, validation, and final production ChatGPT Project Instructions.
+
+## Runtime principle
+
+Keep active context minimal. Read `runtime/SOURCE_INDEX.md`, then load only the contour required by the current task.
