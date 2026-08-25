@@ -12,3 +12,5 @@ High-priority unknowns:
 8. When a generated result is trustworthy enough to become a new reference anchor.
 9. Whether and when garment-lock/mannequin/person/location staging is actually superior to direct composition.
 10. Task-specific QC thresholds needed for repeatable acceptance/rejection.
+11. Exact character limit, if any, for the Project Instructions field in the user's current ChatGPT plan/UI. OpenAI currently documents 1,500/5,000 limits for global Custom Instructions, but the reviewed Projects documentation does not publish a separate Project Instructions limit.
+12. Whether the user's new ChatGPT Project experience exposes GitHub write operations. Standard GitHub app documentation is read-only; availability/capabilities vary by plan and experience, so writeback must be capability-checked at runtime.
