@@ -12,32 +12,22 @@ Current phase: `P2 Empirical intake`
 |---|---|---|
 | P0 Bootstrap | COMPLETE | Architecture, governance, roadmap, domain shells and bootstrap runtime established |
 | P1 Legacy migration | COMPLETE | Nine available legacy files frozen; integrity, missing-reference decisions, claim-level audit, context extraction, contradiction inventory and P3 refresh routing complete |
-| P2 Empirical intake | IN PROGRESS | Current MASTER + CURRENT_SHOT observation captured; Magnific core Text/Reference/Image Generator integration contract now defined; low-value namespace microtests no longer block progress |
-| P3 Fresh research | NOT STARTED | General P3 not started; narrow current-surface research during P2 resolved the immediate integration blocker |
+| P2 Empirical intake | IN PROGRESS | Current MASTER experience captured; Magnific core Text/Reference/Image Generator mechanics defined; generator-local shot composition is now a candidate workflow branch |
+| P3 Fresh research | NOT STARTED | General P3 not started; narrow current-surface research during P2 resolved immediate integration questions |
 | P4 Contradiction audit | NOT STARTED | P1 contradiction/authority inventory exists; full audit deferred |
-| P5 Controlled experiments | NOT STARTED | provisional candidate families only; reference-role and MASTER comparisons will start after the current Nano Banana Pro Spaces settings are frozen |
+| P5 Controlled experiments | NOT STARTED | provisional candidate families only; prompt-composition/reference-role comparisons will start after current Nano Banana Pro Spaces settings are frozen |
 | P6 Knowledge synthesis | NOT STARTED | placeholders only |
 | P7 Runtime vNext | NOT STARTED | bootstrap runtime only; final Instructions not yet written |
 
 ## P1 gate result
 
-P1 is COMPLETE.
-
-Persisted gate evidence:
-- `08_MIGRATION/CLAIM_LEVEL_AUDIT.md`;
-- `08_MIGRATION/LEGACY_CONTEXT_EXTRACTION.md`;
-- `08_MIGRATION/MISSING_LEGACY_REFERENCES.md`;
-- `08_MIGRATION/PRELIMINARY_CONTRADICTIONS.md`;
-- `02_EMPIRICAL/USER_OBSERVATIONS.md`;
-- `03_RESEARCH/RESEARCH_BACKLOG.md`.
-
-P1 exit criterion remains satisfied.
+P1 is COMPLETE. Gate evidence remains unchanged and exit criterion remains satisfied.
 
 ## P2 current work
 
 Required by `MASTER_PLAN.md` / `REBUILD_PROTOCOL.md`:
 - conduct structured current production interview;
-- capture recent MASTER + CURRENT SHOT experience;
+- capture recent MASTER + shot experience;
 - capture sequential degradation observations;
 - capture reference-count/reference-role observations;
 - capture successful/failed apparel transfer patterns;
@@ -47,10 +37,11 @@ Required by `MASTER_PLAN.md` / `REBUILD_PROTOCOL.md`:
 Captured for P2:
 - `OBS-20260825-001` legacy generation/shortlist flow — `needs-retest`;
 - `OBS-20260825-002` legacy post-generation fileflow — `needs-retest`;
-- `OBS-20260826-003` direct current report: role-separated `MASTER + CURRENT_SHOT` intermittently produces useful continuous on-location fashion-shoot outputs;
+- `OBS-20260826-003` direct current report: role-separated MASTER + CURRENT_SHOT intermittently produces useful continuous on-location fashion-shoot outputs;
 - `OBS-20260826-004` current Magnific Spaces UI/surface report and initial namespace concern;
+- `OBS-20260826-005` current Image Generator card exposes a local Prompt field; user proposes moving shot-specific text there and dropping the separate CURRENT_SHOT node;
 - `EXP-20260826-001` resolved Text mention survives source rename at UI binding/display level;
-- `EXP-20260826-002` standard Duplicate auto-suffixes the copy; user later confirms exact duplicate visible names are manually allowed.
+- `EXP-20260826-002` standard Duplicate auto-suffixes the copy; exact duplicate visible names are manually allowed.
 
 ## Magnific core integration — current state
 
@@ -58,39 +49,36 @@ Accepted decisions:
 - `DEC-20260826-001` — exact production surface is Magnific Spaces and exact-surface facts must not be imported from other Magnific/API surfaces;
 - `DEC-20260826-002` — namespace edge cases are no longer a general blocker; focus advances to the core Text/Reference/Image Generator contract.
 
+Proposed workflow decision:
+- `DEC-20260826-003` — for ordinary single-generator use, keep MASTER as an independent Text node and compose the generator's local Prompt as one resolved `@MASTER` mention plus the current shot text. This avoids assuming undocumented merge behavior between a connected Prompt input and simultaneous local card text. Not yet accepted/validated.
+
 Current technical contract:
 - `03_RESEARCH/MAGNIFIC_SPACES_CORE_INTEGRATION_CONTRACT.md`.
 
-Established for current ordinary same-Page work:
-- Text is a source node with no input ports;
-- Text supports dynamic resolved `@mentions`;
-- CURRENT_SHOT can remain an independent Text node and be inserted into MASTER through a resolved mention;
-- MASTER Text output supplies Image Generator `Prompt`;
-- visual images supply Image Generator `Reference` as a distinct multiple-image input;
-- `Reference Images` maximum and many generator controls are model-specific and must be read from the current Nano Banana Pro Spaces model tooltip/inspector;
-- visible node names are not unique technical identifiers and should be treated as workflow labels, not hidden model semantics.
+Current pattern comparison:
+- `06_PATTERNS/MASTER_PLUS_SHOT.md` now tracks two candidates:
+  - A: separate CURRENT_SHOT Text -> resolved mention inside MASTER -> Prompt input;
+  - B: local Image Generator Prompt contains one resolved `@MASTER` mention + current shot text.
 
-Active MASTER candidate:
-- `06_PATTERNS/MASTER_CONTINUOUS_ON_LOCATION_V1_1_CANDIDATE.md`.
-
-Deprecated premature branch:
-- `06_PATTERNS/MASTER_CONTINUOUS_ON_LOCATION_V1_2_MAGNIFIC_SAFE_CANDIDATE.md`.
-
-The only current integration correction to v1.1 is that the final CURRENT_SHOT slot must contain the actual UI-resolved mention token to the intended CURRENT_SHOT Text node.
+Established exact-surface mechanics:
+- Text is a source node with dynamic resolved `@mentions`;
+- Image Generator has a local Prompt field supporting `@mentions`;
+- Image Generator also exposes a Text Prompt input and a distinct multiple-image Reference input;
+- official docs describe direct card prompt authoring or connected Text/Assistant prompt authoring, but reviewed docs do not establish additive merge semantics if both are populated;
+- `Reference Images` maximum and many controls are model-specific and must be read from the current Nano Banana Pro Spaces UI;
+- visible node names are workflow labels, not unique technical identifiers.
 
 ## Highest-value unresolved technical questions
 
 1. exact Nano Banana Pro model feature tags/settings in the user's current Magnific Spaces account, especially Reference Images max, resolution, Seed, Smart Prompt, Negative Prompt, Image Prompt Strength/Guidance Scale or equivalents;
 2. how multiple connected visual Reference images are associated with semantic roles such as BASE / MODEL_ID / LOCATION;
-3. whether reference connection/order or additional supported mechanisms materially affect role assignment;
+3. whether candidate A or B gives better operational reproducibility and/or image fidelity under matched conditions;
 4. then, under a frozen topology, whether the current MASTER architecture actually improves continuity/fidelity across successful and failed shots.
-
-Cross-Page, cross-Space, delete/recreate and whole-Space-duplication binding tests are deferred until those operations are actually used in the workflow/experiment design.
 
 ## Still required before P2 gate
 
 1. capture current Nano Banana Pro model-selector tooltip/feature tags and exposed generator settings/ports;
-2. capture representative successful and failed MASTER + CURRENT_SHOT cases under the frozen Magnific topology;
+2. capture representative successful and failed MASTER + shot cases under the frozen Magnific topology;
 3. capture reference-count/reference-role behavior across representative runs;
 4. capture sequential degradation cases and counterexamples;
 5. capture representative apparel transfer successes/failures;
