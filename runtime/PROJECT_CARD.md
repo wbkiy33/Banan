@@ -1,6 +1,6 @@
 # PROJECT_CARD — REBUILD RUNTIME
 
-**Version:** vNext-rebuild-0.6  
+**Version:** vNext-rebuild-0.7  
 **Date:** 2026-08-26  
 **Status:** temporary rebuild runtime; not final production runtime
 
@@ -17,7 +17,7 @@ Complete the controlled rebuild of `wbkiy33/Banan` with Git as the durable sourc
 - location/photographic continuity;
 - reproducible workflows.
 
-Other Magnific surfaces/API are adjacent evidence only and must not be treated as exact Spaces facts without verification.
+Other Magnific surfaces/API and Google API are adjacent evidence only and must not be treated as exact Spaces facts without verification.
 
 ## Current phase
 
@@ -55,30 +55,57 @@ A separate CURRENT_SHOT Text node is not required in the active one-generator wo
 Active MASTER candidate:
 - `06_PATTERNS/MASTER_CONTINUOUS_ON_LOCATION_V1_2_GENERATOR_SHOT_CANDIDATE.md`
 
-MASTER v1.2 is a candidate, not a validated model-quality rule.
+MASTER v1.2 is a candidate, not a validated model-quality rule and should not be rewritten merely from untested research hypotheses.
 
-## Visual-reference semantics — current bounded state
+## Product/SKU fidelity — current bounded state
 
-Established:
-- Image Generator has distinct Text Prompt and multiple-image Reference inputs;
-- visual truth images used for generation must be treated as physical `Reference` inputs;
-- resolved image-node mentions such as `@BASE`, `@MODEL_ID`, `@LOCATION` create real Magnific relations when selected in text.
+Research record:
+- `03_RESEARCH/NANO_BANANA_PRO_APPAREL_SKU_FIDELITY_20260826.md`
+
+Predefined experiment QC:
+- `04_EXPERIMENTS/PRODUCT_FIRST_APPAREL_QC_V0_1.md`
+
+Established/bounded:
+- physical Image Generator `Reference` is the documented Spaces visual-guidance mechanism;
+- Google model-level evidence supports separate garment/person image composition and explicit critical-detail preservation prompting;
+- alternate product views and detail crops can add truth coverage, but their Nano Banana Pro marginal value is not yet established;
+- garment identity/construction/cut/material/fit must be separated from pose-dependent folds/drape in QC;
+- no fixed optimal reference count is established;
+- technical caps/recommendations differ across Google model docs, Magnific standalone, Magnific API and exact Spaces UI and must not be conflated.
 
 Still UNKNOWN:
-- whether resolved image mentions improve semantic role binding beyond the same images already connected to `Reference`;
-- whether they duplicate/over-weight inputs;
-- exact mapping/order behavior among multiple Nano Banana Pro reference images.
+- exact current Nano Banana Pro Spaces `Reference Images` cap/settings in the user's account;
+- best garment truth pack for the trousers case;
+- whether resolved image mentions improve role binding beyond physical Reference;
+- whether physical Reference order matters;
+- compact vs explicit product-preservation prompt contract performance.
 
-Planned test:
-- `04_EXPERIMENTS/EXP-20260826-003_IMAGE_MENTION_VS_REFERENCE_PORT_PLAN.md`.
+## Planned product-first tests
+
+- `EXP-20260826-004_PRODUCT_TRUTH_REFERENCE_PACK_PLAN.md` — product view/detail roles and marginal pack-size/conflict;
+- `EXP-20260826-003_IMAGE_MENTION_VS_REFERENCE_PORT_PLAN.md` — Reference-only vs Reference+resolved image mentions;
+- `EXP-20260826-005_REFERENCE_ORDER_SENSITIVITY_PLAN.md` — Reference order;
+- `EXP-20260826-006_PRODUCT_PRESERVATION_PROMPT_CONTRACT_PLAN.md` — compact vs explicit invariant product contract.
+
+## Product-first QC rule for experiments
+
+A generation that materially redesigns the product is a failure even if model identity, location or photographic realism improve.
+
+The QC framework uses:
+- SKU identity hard gate;
+- critical invariant hard failures;
+- redesign hard gate;
+- separate construction/cut/material/fit/dynamic-drape dimensions;
+- separate model identity, location, shot compliance and realism scores.
+
+This is predefined experiment methodology, not yet a production-quality threshold.
 
 ## Highest-value next task
 
-Continue in Nano Banana Pro from the **product-first** question, not more namespace microtesting:
-1. define the trousers/SKU truth and product-defining QC dimensions;
-2. research/test how references, views/detail crops, role mapping and prompt framing preserve those details;
-3. freeze exact current Nano Banana Pro Spaces controls/settings where required;
-4. only then promote any reference/prompt rule.
+Before generation experiments:
+1. inspect the actual authoritative trousers/SKU references and build the truth manifest;
+2. capture the exact current Nano Banana Pro Spaces model tooltip/inspector: Reference cap and exposed controls;
+3. execute `EXP-20260826-004` first so later mention/order/prompt tests use a known product truth pack.
 
 ## Evidence discipline
 
