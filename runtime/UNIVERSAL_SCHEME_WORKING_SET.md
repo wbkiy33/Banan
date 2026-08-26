@@ -36,7 +36,7 @@ Boundaries:
 
 **Status:** MASTER v0.1 WORKING CANDIDATE; not validated or promoted.  
 **Current MASTER:** `06_PATTERNS/MASTER_FASHION_SYNTHESIS_FIVE_ROLE_V0_1_CANDIDATE.md`  
-**Architecture decision:** `00_SYSTEM/DECISIONS/DEC-20260826-007.md`  
+**Architecture decisions:** `00_SYSTEM/DECISIONS/DEC-20260826-007.md`, `00_SYSTEM/DECISIONS/DEC-20260826-008.md`  
 **Official reference-role research:** `03_RESEARCH/NANO_BANANA_PRO_OFFICIAL_REFERENCE_ROLE_GUIDANCE_20260826.md`  
 **Current image-reference preparation spec:** `03_RESEARCH/FASHION_REFERENCE_IMAGE_PREPARATION_SPEC_V0_1.md`
 
@@ -47,7 +47,7 @@ This is a **final synthesis scheme**. It assumes the five authorities have alrea
 
 ### Exactly five authorities
 
-#### Image references
+#### Persistent image references
 1. `@FASHION_PRODUCT` — **WHAT product**. Sole authority for apparel/SKU identity, construction, product-defining visible details, cut/proportions, material and supported color/pattern truth.
 2. `@FASHION_CHARACTER` — **WHO**. Sole authority for person identity, face/head/hair and stable body morphology/proportions. Clothing visible in this reference is not product authority.
 3. `@FASHION_ENVIRONMENT` — **WHERE + LIGHT**. Sole authority for physical environment identity/spatial truth and lighting regime. It does not lock one 2D background projection.
@@ -58,6 +58,15 @@ This is a **final synthesis scheme**. It assumes the five authorities have alrea
 
 #### MASTER node
 - `@MASTER_FASHION_SYNTHESIS`
+
+### Product-preparation boundary
+
+`@FASHION_PRODUCT` is persistent once a prepared product asset passes source-QC. Raw/detail product references such as `@FPROD_SRC_*` and the prompt/process used to build the canonical product image are a temporary upstream preparation layer, not additional final-synthesis authorities.
+
+Current trousers build artifact:
+- `04_EXPERIMENTS/FASHION_PRODUCT_TROUSERS_CASE_001_TEMP_BUILD.md`
+
+Current chosen trousers target: one product-only front / true-side / rear triptych on white with realistic 3D garment volume and no visible person/mannequin. This is the chosen current asset format, not a proven universal optimum.
 
 ### Explicit exclusions in v0.1
 There is no separate:
@@ -109,7 +118,7 @@ Physical Image Generator `Reference` inputs:
 Exact nested/resolved Text-reference propagation versus direct generator mention remains UNKNOWN and requires exact-stack testing.
 
 ### Active experiment backlog
-1. Ideal prepared format for PRODUCT.
+1. Ideal prepared format for PRODUCT across apparel generally; current trousers use the selected triptych asset format.
 2. Ideal prepared format / number of views for CHARACTER.
 3. Ideal prepared format / location coverage for ENVIRONMENT.
 4. ENVIRONMENT-only lighting control vs alternatives.
