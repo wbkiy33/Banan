@@ -58,3 +58,58 @@
 - Possible interpretation (INFERENCE, not observation): reusable workflow outputs should integrate with downstream selection/retouch/assembly rather than optimize only for generation quality
 - Experiment candidate: none required unless current workflow differs or automation/file naming becomes a bottleneck
 - Related records: `08_MIGRATION/CLAIM_LEVEL_AUDIT.md` BRF-004
+
+### OBS-20260826-003 — MASTER + CURRENT_SHOT intermittently produces useful on-location fashion shots
+
+- Status: captured
+- Provenance: direct current user report during P2 on 2026-08-26
+- Surface: Freepik Spaces context; exact node topology/settings not yet supplied
+- Model: Nano Banana Pro project context; not independently restated in this report
+- Task: generate a new photograph as part of the same continuous on-location professional fashion photoshoot while preserving model identity, full-body/outfit continuity, and recognizable location, but changing the photographic decision per shot
+- Inputs: three role-separated references: `@BASE`, `@MODEL_ID`, `@LOCATION`; exact source images, resolutions, crops and current reference count implementation beyond these three roles are not yet recorded
+- Prompt structure: stable MASTER prompt plus separate variable `CURRENT_SHOT` text node. `@BASE` is authoritative for full-body appearance, body proportions, complete outfit, garment silhouette/construction, fit, fabric behavior, footwear and styling; `@MODEL_ID` is authoritative for face/head identity across angles; `@LOCATION` is authoritative for physical environment. CURRENT_SHOT is allowed to vary pose/action, expression, camera position, viewing angle, framing/crop, focal-length character, exact position in the location, and shot-specific photographic emphasis/lighting direction. MASTER explicitly states strict reference priority and fixed-vs-variable boundaries.
+- Observation: user reports this is the first concrete approach that “more or less started to work” and at least sometimes produces the needed result. Success is intermittent, not described as reliable or universal.
+- Repetition count / qualitative frequency: “sometimes”; exact number of runs, success rate and distribution across shot types UNKNOWN
+- Baseline/comparison: user implies earlier approaches were less useful, but no exact comparison prompt, matched references, settings or output set has yet been supplied
+- Known confounders: exact `CURRENT_SHOT` texts; reference image quality/content; seed; number of outputs; resolution; current Freepik/Nano Banana Pro settings; whether successful and failed runs used identical refs/settings; shot difficulty; camera angle; occlusion; location complexity; any selection bias in judging successful outputs
+- User confidence: qualitative direct observation; no numerical confidence stated
+- Possible interpretation (INFERENCE, not observation): separating stable cross-shot state from shot-specific variables and assigning non-overlapping authority to face/body-outfit/location references may reduce instruction/reference conflict and may support continuity better than some previous monolithic or ambiguous formulations. This causal explanation is unproven.
+- Experiment candidate: controlled comparison of (A) this MASTER + CURRENT_SHOT structure vs (B) a matched monolithic prompt using the same three truth references, same shot request and same available settings; QC should separately score face identity, body proportions, garment/SKU fidelity, fit/fabric behavior, location fidelity, requested shot compliance, anatomy/physical contact, and synthetic/plastic artifacts. Repeat across several shot families before promotion.
+- Related records: `03_RESEARCH/RESEARCH_BACKLOG.md` RQ-003; `08_MIGRATION/PRELIMINARY_CONTRADICTIONS.md` C-006; P2 intake Q1
+
+#### Exact MASTER prompt supplied by user
+
+```text
+MASTER — Continuous On-Location Fashion Photoshoot
+
+REFERENCES
+
+@BASE — authoritative source for the model’s full-body appearance, body proportions, complete outfit, garment silhouette, fit, fabric behavior, footwear and styling.
+
+@MODEL_ID — authoritative identity source for the face and head from different viewing angles.
+
+@LOCATION — authoritative source for the physical shooting environment.
+
+CURRENT_SHOT — variable instructions for one specific photograph.
+
+MASTER PROMPT
+
+Create a new photograph from the same continuous professional fashion photoshoot represented by the references.
+
+@BASE defines the subject’s stable full-body appearance: body proportions, complete outfit, garment silhouette and construction, fit, fabric behavior, footwear and overall styling. Preserve these consistently throughout the series. The specific pose, camera position, crop and background framing visible in @BASE are not locked.
+
+@MODEL_ID defines the exact identity of the face and head. Preserve the same recognizable person from any camera angle: facial structure, proportions, individual features, skin tone, hairline and hairstyle. When the new angle reveals facial information not clearly visible in @BASE, resolve it from @MODEL_ID. Do not beautify, idealize or reinterpret the person.
+
+@LOCATION defines the real physical environment in which the photoshoot takes place. The model is naturally and physically present in this same location. Preserve its recognizable architecture, structural elements, materials, colors, scale and spatial logic. Different plausible positions and camera viewpoints within the location are allowed; do not redesign it or replace it with a generic similar environment.
+
+Reference priority is strict: @MODEL_ID controls face identity; @BASE controls body, outfit, fit and styling; @LOCATION controls the environment. CURRENT_SHOT controls only the variable photographic decision.
+
+Follow CURRENT_SHOT for the pose or action, expression, camera position, viewing angle, framing and crop, focal-length character, exact position within the location, and shot-specific photographic emphasis or lighting direction. These variables may change freely only while the fixed identity, outfit, body proportions and location remain consistent.
+
+The result must look like an original high-end professional fashion photograph genuinely captured in this location: natural anatomy, physically coherent contact with the environment, correct perspective, realistic light interaction and shadows, authentic skin, hair and fabric texture, clean tonal separation, strong optical detail and controlled photographic rendering.
+
+No pasted-background appearance, no synthetic or plastic skin, no waxy fabric, no AI-enhancement texture, no unexplained wardrobe changes, no garment redesign, and no identity drift.
+
+CURRENT_SHOT:
+[connect separate CURRENT_SHOT text node here]
+```
