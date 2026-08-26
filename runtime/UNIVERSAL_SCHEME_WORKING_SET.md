@@ -17,9 +17,15 @@ Legacy MASTER supplied by user: conservative Photoshop-fragment / mosaic-tile re
 SEMANTIC ANALYSIS IN PROGRESS. No new MASTER accepted yet.
 
 ### Task invariant extracted from the legacy prompt
-Given one arbitrary source fragment that belongs to a larger image and must later return to the same position, produce the same fragment after only the minimum necessary repair of genuine editing damage / broken local continuity. Preserve healthy source information and preserve reconnection compatibility with the larger mosaic.
+Given one source fragment from a photograph of arbitrary subject/content that belongs to a larger image and must later return to the same position, produce the same fragment after only the permitted minimum repair / local modification. Preserve healthy source information and preserve reconnection compatibility with the larger mosaic.
 
-The content of the source may vary; the scheme must not depend on a particular object, garment, person, location, or current reference image.
+The photographic subject may be anything. The scheme must not depend on a particular object, garment, person, location, current reference image, or photographic genre.
+
+### Confirmed workstream clarifications — 2026-08-26
+
+1. **Source domain** — the incoming reference may be any **photograph of any content**. The contract remains photographic rather than media-neutral.
+2. **Single SHOT contract** — restoration of a local defect and a deliberate local change such as removing/correcting a specific element are not separate contract types. They are instances of the same mechanism: SHOT specifies the intended local change; MASTER keeps everything outside the necessary edit source-locked.
+3. **Perimeter precedence** — if an edit cannot be completed without risking alteration of the mosaic reconnection boundary, preservation of the original perimeter wins over repair completeness.
 
 ### Core semantic controls
 
@@ -27,59 +33,65 @@ The content of the source may vary; the scheme must not depend on a particular o
    - One source reference is the sole visual truth for composition, geometry, crop, object placement, lighting, color/tonal relationships, texture, sharpness/blur/noise character, material appearance, and legitimate visible detail.
    - The output is not a new interpretation of the source.
 
-2. **Evidence-gated edit permission**
-   - Editing is allowed only where there is a clearly supported defect or a valid local SHOT instruction.
-   - Healthy or uncertain content is preservation-only.
+2. **Constrained edit permission**
+   - The MASTER permits only supported restoration work and the specific local change requested by SHOT.
+   - SHOT may identify a local region and request a defect repair, removal, correction, or other deliberate local modification.
+   - A SHOT request is permission to change only what is necessary for that requested local result; it is not permission for generalized improvement or unrelated changes.
+   - Healthy or uncertain content outside the necessary edit is preservation-only.
    - Uncertainty resolves toward preservation rather than invention.
 
 3. **Minimal-change / containment rule**
-   - Apply the smallest edit required to restore continuity or satisfy a valid local instruction.
-   - Do not propagate a local repair into unrelated regions.
+   - Apply the smallest edit required to restore continuity or satisfy SHOT.
+   - Do not propagate a local correction into unrelated regions.
    - No generalized enhancement, beautification, redesign, or cleanup of healthy areas.
 
 4. **Source-supported reconstruction**
-   - Reconstruct damaged content from source-supported surrounding context rather than invented scene semantics.
-   - Local texture, material behavior, noise/grain, sharpness/blur, color, exposure, contrast, light/shadow behavior, perspective, depth, and edge character should remain continuous with legitimate neighboring source content.
-   - A repaired area must not become systematically cleaner, sharper, smoother, brighter, more saturated, more contrasty, or more detailed than its legitimate context.
+   - Reconstruct changed/damaged content from photographic evidence available in the source rather than importing unsupported scene semantics.
+   - Prefer local continuity; use source-supported context sufficient to preserve the existing photographic system.
+   - Texture, material behavior, grain/noise, sharpness/blur, color, exposure, contrast, light/shadow behavior, perspective, depth, and edge character should remain continuous with legitimate source content.
+   - A repaired/modified area must not become systematically cleaner, sharper, smoother, brighter, more saturated, more contrasty, or more detailed than the legitimate surrounding photography unless that difference is explicitly required by the local SHOT itself.
 
 5. **Mosaic perimeter protection**
    - The complete outer perimeter is a protected continuity interface because the fragment must reconnect to a larger image.
-   - The scheme should strongly bias against modifications near the perimeter.
-   - If repairing a defect would require speculative perimeter modification, preservation of the source perimeter wins over repair completeness.
    - Crop, dimensions, framing, and perimeter appearance must remain compatible with reinsertion.
+   - Corrections approaching the perimeter become progressively more conservative.
+   - If an edit would require speculative or risky modification of the protected boundary, preserve the source perimeter rather than complete the edit.
+   - Perimeter preservation has higher priority than repair completeness or local-task completeness.
 
-6. **Structural lock**
-   - Preserve geometry, perspective, silhouettes/contours, relative positions, crop, framing, and viewpoint.
-   - Restoration is not recomposition or geometric redesign.
+6. **Structural lock outside the necessary edit**
+   - Preserve geometry, perspective, silhouettes/contours, relative positions, crop, framing, and viewpoint except for the minimum local structural change explicitly required by SHOT.
+   - A local SHOT must not be interpreted as permission for recomposition or unrelated geometric redesign.
 
-7. **Photometric / rendering lock**
+7. **Photometric / rendering lock outside the necessary edit**
    - Preserve the existing lighting system and global color/tonal state.
-   - Local repair may match damaged continuity, but the scheme does not authorize global relighting, grading, denoising, sharpening, contrast redesign, or other global enhancement.
+   - Local reconstruction may alter pixels as required to make the requested change photographically continuous, but the scheme does not authorize unrelated relighting, grading, denoising, sharpening, contrast redesign, or global enhancement.
 
 8. **Legitimate-detail protection**
    - Existing legitimate detail, irregularity, texture, noise, material variation, and photographic imperfections are not defects by default.
-   - Unsupported content must not be invented to make the image look more complete or aesthetically improved.
+   - Unsupported content must not be invented merely to make the image look more complete or aesthetically improved.
+   - Content explicitly targeted by SHOT may change; this does not reduce protection of unrelated legitimate source detail.
 
-9. **Invisible-restoration output criterion**
-   - The intended output relationship is: same source fragment, same visual system, with only supported repair differences.
-   - A successful repair should be locally seamless and should not advertise an AI-generated or separately retouched region.
+9. **Invisible-edit output criterion**
+   - The intended output relationship is: the same source fragment and the same photographic system, differing only where restoration or the explicit local SHOT requires change.
+   - Edited regions should integrate seamlessly and should not advertise AI generation, patching, or separate retouching.
 
 10. **MASTER / SHOT authority hierarchy**
-   - Legacy `@LOCAL_AREA` and `@LOCAL_TASK` should not remain separate required MASTER-side reference nodes in the new topology.
-   - Their semantic function moves to the generator-local SHOT: the SHOT may identify an area and request a narrowly scoped correction.
-   - MASTER remains the higher-priority preservation contract.
-   - SHOT can narrow or request an allowed edit but cannot grant general creative freedom or override source fidelity, perimeter protection, structural lock, or conservative reconstruction.
+   - Legacy `@LOCAL_AREA` and `@LOCAL_TASK` do not remain separate MASTER-side nodes in the new topology.
+   - Their semantic function moves into the generator-local SHOT.
+   - SHOT supplies the target/local intention; MASTER supplies the preservation boundaries and editing discipline.
+   - This is one unified contract, not separate “restoration” and “deliberate edit” modes.
+   - SHOT may authorize a specific local difference from the source, but it cannot grant general creative freedom or override perimeter protection, minimum-change containment, global source fidelity, or preservation of unrelated content.
 
 ### Real value vs legacy verbosity
 
 The highest-value content is the control hierarchy, not the exhaustive negative lists:
 
-`SOURCE visual truth -> MASTER preservation/edit-permission contract -> SHOT local request -> minimal source-supported repair`
+`SOURCE visual truth -> MASTER preservation/edit-boundary contract -> SHOT specific local intention -> minimum source-compatible edit`
 
-with two overriding safety principles:
+with two overriding principles:
 
 - protected mosaic perimeter;
-- uncertainty -> preserve.
+- uncertainty outside the requested/clearly damaged edit -> preserve.
 
 Most legacy sections repeat the same constraints under different headings and can likely be compressed without losing semantics.
 
@@ -87,44 +99,47 @@ Most legacy sections repeat the same constraints under different headings and ca
 
 Repeated concepts appear across SOURCE AUTHORITY, EDIT SCOPE, GEOMETRY LOCK, LIGHTING LOCK, COLOR LOCK, SOURCE FIDELITY, RETOUCHING CHARACTER, CHANGE ONLY, OUTPUT ROLE, FAILURE CONDITIONS, and the final decision rule. The following concepts recur many times and should be represented once or in a smaller number of authoritative sections:
 
-- no scene reinterpretation / redesign;
-- preserve geometry / crop / composition;
-- preserve lighting / color / tone;
-- preserve legitimate detail;
+- no unrelated scene reinterpretation / redesign;
+- preserve geometry / crop / composition outside the necessary local edit;
+- preserve global lighting / color / tone;
+- preserve unrelated legitimate detail;
 - no generalized enhancement;
-- minimal local repair only;
+- minimum contained edit only;
 - no unsupported invention;
-- preserve when uncertain;
+- preserve when uncertain outside the intended edit;
 - maintain seamless texture/sharpness/noise continuity.
 
-Long artifact-example lists (brush residue, clone artifacts, healing seams, halos, jagged masks, ghost pixels, etc.) are useful as examples but should not become the logical definition of allowed defects. The semantic rule is broader: **clearly identifiable non-source editing damage or clearly broken continuity caused by prior editing**.
+Long artifact-example lists (brush residue, clone artifacts, healing seams, halos, jagged masks, ghost pixels, etc.) are useful as examples but should not become the logical definition of allowed defects. The semantic rule is broader: **clearly identifiable prior-editing damage or clearly broken photographic continuity**.
 
-Content-specific examples such as fabric details, body parts, props, product redesign, beauty retouch, cinematic grading, natural dirt, etc. are not universal control categories and should either be removed or generalized.
+Content-specific examples such as fabric details, body parts, props, product redesign, beauty retouch, cinematic grading, natural dirt, etc. are not universal control categories and should be removed or generalized.
 
-### Potential semantic tensions to resolve
+### Resolved semantic tensions
 
-1. **Meaning of “arbitrary source”**
-   - UNKNOWN: does “can be anything” mean any photographic subject/content while remaining a photograph, or literally any raster image including illustration/graphics?
-   - This matters because the legacy contract is strongly photographic (`grain`, `sensor noise`, `depth of field`, `material behavior`, etc.).
+1. **Meaning of “arbitrary source” — RESOLVED**
+   - Any photographic subject/content; not arbitrary non-photographic raster media.
 
-2. **Strength of “immediate surrounding context only”**
-   - The legacy text restricts reconstruction to immediate surroundings. This is conservative but may be unnecessarily strict if another source-supported region inside the same fragment is the closest valid texture/structure analogue.
-   - Candidate abstraction: use the nearest relevant source-supported context, preferring local continuity and never importing unsupported semantics.
+2. **SHOT edit scope — RESOLVED**
+   - One unified local-change contract. A SHOT may request repair, removal, correction, or another specific local modification. The type of requested local change does not create a different MASTER contract.
 
-3. **Perimeter vs defect repair precedence**
-   - The intended precedence appears clear: perimeter preservation wins if repair would require speculative border modification.
-   - This should become explicit rather than being distributed across several sections.
+3. **Perimeter vs edit precedence — RESOLVED**
+   - Protected perimeter preservation wins whenever completing the requested repair/change would risk the mosaic seam.
 
-4. **SHOT edit scope**
-   - New topology removes `@LOCAL_AREA` / `@LOCAL_TASK` as standalone inputs.
-   - Need to decide whether SHOT is allowed only to request restoration/cleanup, or may request a deliberate local modification while still constrained by source fidelity elsewhere. This is a substantive contract boundary.
+### Remaining semantic point for discussion
+
+**Automatic base restoration outside the SHOT target** — the legacy MASTER says base restoration is always active, meaning it may independently find and repair clearly identifiable Photoshop artifacts anywhere in the fragment even when SHOT targets a different local change.
+
+Two possible interpretations remain to be intentionally resolved:
+- keep this behavior: MASTER performs conservative automatic cleanup of obvious editing artifacts across the fragment, plus the local SHOT request;
+- narrow behavior: SHOT defines the only intentional edit region, while MASTER acts primarily as preservation/continuity discipline around that edit.
+
+This is not the same as the already-resolved repair-vs-removal distinction. It determines whether edits may occur outside the SHOT target at all.
 
 ### Provisional role model
 
 No final namespace reserved yet.
 
-- `SOURCE_FRAGMENT` — conceptual role: sole incoming visual reference; authoritative visual truth.
-- `SHOT` — generator-local text instruction; may specify optional target region + requested local operation.
+- `SOURCE_FRAGMENT` — conceptual role: sole incoming photographic reference; authoritative visual truth.
+- `SHOT` — generator-local text instruction specifying the intended local target/change when needed.
 
 Final `@...` identifiers must be globally unique across the new Space and will be assigned only after the scheme semantics are agreed.
 
@@ -135,9 +150,9 @@ A clean future MASTER probably needs only these authoritative sections:
 1. TASK / OUTPUT RELATIONSHIP
 2. SOURCE AUTHORITY
 3. EDIT PERMISSION + UNCERTAINTY RULE
-4. RECONSTRUCTION / LOCAL MATCHING RULE
+4. LOCAL RECONSTRUCTION / PHOTOGRAPHIC CONTINUITY
 5. MOSAIC PERIMETER PROTECTION
-6. STRUCTURAL + PHOTOMETRIC LOCKS
+6. STRUCTURAL + PHOTOMETRIC PRESERVATION
 7. SHOT CONTRACT + PRECEDENCE
 8. SUCCESS / FAILURE CRITERIA
 
