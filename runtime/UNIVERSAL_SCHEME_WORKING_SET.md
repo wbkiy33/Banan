@@ -4,17 +4,17 @@
 **Established:** 2026-08-26  
 **Governing constraints:** `runtime/ACTIVE_WORK_CONSTRAINTS.md`
 
-This file is the compact working owner for the universal schemes currently being reconstructed from legacy prompts. It records semantic analysis, unresolved questions, provisional role concepts, and namespace reservations before a clean MASTER is finalized.
+This file is the compact working owner for the universal schemes currently being reconstructed from legacy prompts. It records semantic analysis, unresolved questions, provisional role concepts, namespace reservations, and current candidate MASTER text before empirical acceptance.
 
 ---
 
-## SCHEME-001 — Source-locked mosaic fragment restoration
+## SCHEME-001 — Source-locked mosaic local edit
 
 ### Input material
 Legacy MASTER supplied by user: conservative Photoshop-fragment / mosaic-tile restoration with optional `@LOCAL_AREA` + `@LOCAL_TASK`.
 
 ### Status
-SEMANTIC CONTRACT CLARIFIED. Clean MASTER not yet drafted/accepted.
+CLEAN MASTER v1.0 CANDIDATE DRAFTED. Not yet empirically accepted.
 
 ### Task invariant
 Given one source fragment from a photograph of arbitrary subject/content that belongs to a larger image and must later return to the same position, perform only the specific local change requested by the generator-local SHOT. Preserve all unrelated source information and preserve reconnection compatibility with the larger mosaic.
@@ -28,106 +28,161 @@ The photographic subject may be anything. The scheme must not depend on a partic
 3. **No autonomous cleanup** — MASTER must not independently search for and repair other Photoshop artifacts, defects, or imperfections outside the SHOT-required edit. A visible defect elsewhere remains unchanged unless SHOT targets it.
 4. **Perimeter precedence** — if an edit cannot be completed without risking alteration of the mosaic reconnection boundary, preservation of the original perimeter wins over task completeness.
 
-### Core semantic controls
+### Reserved Space namespace
 
-1. **Single-source visual authority**
-   - One source reference is the sole visual truth for composition, geometry, crop, object placement, lighting, color/tonal relationships, texture, sharpness/blur/noise character, material appearance, and legitimate visible detail.
-   - The output is not a new interpretation of the source.
+- `@MOSAIC_SOURCE` — sole incoming photographic reference for SCHEME-001.
+- `@MASTER_MOSAIC_SOURCE_LOCK` — Text MASTER node for SCHEME-001.
+- SHOT is not a separate reference node; it is written locally in the Image Generator after `@MASTER_MOSAIC_SOURCE_LOCK`.
 
-2. **SHOT-gated edit permission**
-   - SHOT is the only source of intentional edit permission.
-   - SHOT may specify a local defect repair, removal, correction, reconstruction, or another narrowly defined local change.
-   - The model must not infer additional edit targets elsewhere in the photograph.
-   - A defect or previous Photoshop artifact outside the SHOT-required edit remains preservation-only.
+These names are reserved and must not be reused for another role anywhere in the new Space.
 
-3. **Minimal-change / containment rule**
-   - Change only what is necessary to achieve the requested SHOT result.
-   - Do not propagate the edit into unrelated regions.
-   - No generalized enhancement, beautification, redesign, cleanup, relighting, grading, sharpening, denoising, or other unsolicited improvement.
+### Reference authority
 
-4. **Source-supported local reconstruction**
-   - Where SHOT requires pixels/content to change, reconstruct the edited region so it remains photographically continuous with the source.
-   - Use photographic evidence available in the source; prefer the relevant surrounding context and do not import unsupported scene semantics.
-   - Match legitimate texture, material behavior, grain/noise, sharpness/blur, color, exposure, contrast, light/shadow behavior, perspective, depth, and edge character.
-   - The edited area must not become systematically cleaner, sharper, smoother, brighter, more saturated, more contrasty, or more detailed than the legitimate surrounding photography unless that difference is itself explicitly required by SHOT.
-
-5. **Mosaic perimeter protection**
-   - The complete outer perimeter is a protected continuity interface because the fragment must reconnect to a larger image.
-   - Crop, dimensions, framing, and perimeter appearance must remain compatible with reinsertion.
-   - Edits approaching the perimeter become progressively more conservative.
-   - If completing SHOT would require speculative or risky modification of the protected boundary, preserve the source perimeter rather than complete that portion of the edit.
-   - Perimeter preservation has higher priority than task completeness.
-
-6. **Structural preservation outside the necessary edit**
-   - Preserve geometry, perspective, silhouettes/contours, relative positions, crop, framing, and viewpoint except for the minimum local structural difference explicitly required by SHOT.
-   - A local SHOT must not be interpreted as permission for recomposition or unrelated geometric redesign.
-
-7. **Photometric / rendering preservation outside the necessary edit**
-   - Preserve the existing lighting system and global color/tonal state.
-   - Local reconstruction may alter pixels as necessary to integrate the requested change, but unrelated relighting, grading, denoising, sharpening, contrast redesign, or global enhancement is not authorized.
-
-8. **Legitimate-detail protection**
-   - Existing legitimate detail, irregularity, texture, noise, material variation, photographic imperfections, and even unrelated visible editing defects remain unchanged unless they are part of the requested SHOT operation.
-   - Unsupported content must not be invented merely to make the image look more complete or aesthetically improved.
-
-9. **Invisible-edit output criterion**
-   - The intended output relationship is: same source fragment and same photographic system, differing only where SHOT requires change and where minimal reconstruction is necessary to integrate that change.
-   - Edited regions should integrate seamlessly and should not advertise AI generation, patching, or separate retouching.
-
-10. **MASTER / SHOT authority hierarchy**
-   - Legacy `@LOCAL_AREA` and `@LOCAL_TASK` do not remain separate MASTER-side nodes in the new topology.
-   - Their semantic function moves into the generator-local SHOT.
-   - SHOT supplies the target and intended local difference.
-   - MASTER supplies preservation boundaries, source authority, reconstruction discipline, containment, and perimeter protection.
-   - SHOT can authorize a specific local difference from the source but cannot grant general creative freedom or authorize unrelated changes.
+**`@MOSAIC_SOURCE`**
+- **Authoritative layers:** complete source appearance outside the SHOT-required local change: composition, framing, crop, aspect ratio, geometry, perspective, object positions, contours, lighting, exposure, white balance, color/tonal relationships, material appearance, texture, grain/noise character, sharpness/blur, depth characteristics, legitimate visible detail, and complete outer perimeter.
+- **Non-authority boundary:** it does not prevent the exact local difference explicitly required by SHOT.
+- **Variable layer:** only the minimum region/content necessary to execute SHOT and integrate that change photographically.
+- **Conflict rule:** SHOT may authorize a local difference, but source preservation wins everywhere outside that necessary edit; protected perimeter preservation wins even over SHOT completion.
 
 ### Core control hierarchy
 
-`SOURCE visual truth -> MASTER preservation/edit-boundary contract -> SHOT sole edit authorization -> minimum source-compatible local change`
+`@MOSAIC_SOURCE visual truth -> @MASTER_MOSAIC_SOURCE_LOCK preservation/edit-boundary contract -> local SHOT sole edit authorization -> minimum source-compatible local change`
 
 Overriding principles:
-
 - protected mosaic perimeter;
 - outside SHOT scope -> preserve;
 - uncertainty about unrelated source information -> preserve.
 
-### Legacy noise / redundancy identified
+---
 
-The legacy prompt repeatedly restated the same preservation constraints across SOURCE AUTHORITY, EDIT SCOPE, BASE RESTORATION, GEOMETRY LOCK, LIGHTING LOCK, COLOR LOCK, SOURCE FIDELITY, OPTIONAL LOCAL INSTRUCTION, RETOUCHING CHARACTER, CHANGE ONLY, OUTPUT ROLE, FAILURE CONDITIONS, and the final decision rule.
+# MASTER — Source-Locked Mosaic Local Edit v1.0 CANDIDATE
 
-The clean MASTER should represent each semantic rule once or in a small number of authoritative sections.
+## REFERENCE
 
-The long list of Photoshop artifacts is no longer a definition of the MASTER's autonomous cleanup scope, because autonomous cleanup has been rejected. Artifact types may only matter when SHOT explicitly asks for their correction.
+**@MOSAIC_SOURCE** — the sole visual source of truth. It is one photographic fragment from a larger continuous image mosaic and must be able to return to its original position after editing.
 
-Content-specific examples such as fabric details, body parts, props, product redesign, beauty retouch, cinematic grading, natural dirt, etc. are case noise and should be removed or generalized.
+## MASTER PROMPT
 
-### Resolved semantic questions
+Create an edited version of @MOSAIC_SOURCE that performs only the specific local change described by the SHOT instructions placed after this MASTER in the Image Generator.
 
-1. **Arbitrary source** — any photographic subject/content; not arbitrary non-photographic raster media.
-2. **Repair vs deliberate local modification** — one unified SHOT contract.
-3. **Automatic cleanup outside SHOT** — rejected. No edit outside SHOT-required scope.
-4. **Perimeter vs task completion** — protected perimeter wins when completion risks the mosaic seam.
+The result must remain the same photographic fragment in every respect except where the SHOT explicitly requires a local difference and where the minimum surrounding reconstruction is necessary to integrate that difference naturally.
 
-### Provisional role model
+### SOURCE AUTHORITY
 
-No final namespace reserved yet.
+@MOSAIC_SOURCE is authoritative for the complete existing photograph, including composition, framing, crop, aspect ratio, geometry, perspective, object positions, visible contours, lighting, exposure, white balance, color and tonal relationships, material appearance, texture, grain/noise character, sharpness, blur, depth characteristics, legitimate photographic detail, and the complete outer perimeter.
 
-- `SOURCE_FRAGMENT` — conceptual role: sole incoming photographic reference; authoritative visual truth.
-- `SHOT` — generator-local text instruction specifying the intended local target/change.
+Do not reinterpret, redesign, beautify, recompose, restyle, or generally improve the source.
 
-Final `@...` identifiers must be globally unique across the new Space and will be assigned only after the scheme wording/namespace is agreed.
+Outside the minimum edit required by SHOT, preserve @MOSAIC_SOURCE.
 
-### Candidate MASTER architecture (semantic only; not wording)
+### SHOT-GATED EDIT PERMISSION
 
-A clean future MASTER likely needs these authoritative sections:
+The SHOT is the only authorization to change image content.
 
-1. TASK / OUTPUT RELATIONSHIP
-2. SOURCE AUTHORITY
-3. SHOT-GATED EDIT PERMISSION
-4. MINIMUM-CHANGE / CONTAINMENT
-5. LOCAL RECONSTRUCTION / PHOTOGRAPHIC CONTINUITY
-6. MOSAIC PERIMETER PROTECTION
-7. STRUCTURAL + PHOTOMETRIC PRESERVATION
-8. SUCCESS / FAILURE CRITERIA
+Apply only the specific local change requested by SHOT. The request may involve repair, removal, correction, reconstruction, replacement, or another clearly defined local modification.
 
-This is a structural candidate for the next drafting step, not yet a finalized MASTER.
+Do not search for additional defects, Photoshop artifacts, imperfections, cleanup opportunities, or aesthetic improvements elsewhere in the image.
+
+A defect or imperfection outside the SHOT-required edit must remain unchanged.
+
+Do not infer additional edit targets from the photograph.
+
+### MINIMUM CHANGE AND CONTAINMENT
+
+Change only what is necessary to achieve the requested local result.
+
+Keep the edit spatially contained. Do not propagate it into unrelated regions.
+
+Modify neighboring pixels only when necessary to make the requested change photographically continuous and invisible as an edit.
+
+Do not use a local SHOT as permission for global or unrelated cleanup, enhancement, denoising, sharpening, smoothing, relighting, grading, recoloring, contrast changes, redesign, or recomposition.
+
+### LOCAL RECONSTRUCTION AND PHOTOGRAPHIC CONTINUITY
+
+Where SHOT requires source content to change, reconstruct only what is necessary to integrate the edit into the existing photograph.
+
+Use photographic evidence available in @MOSAIC_SOURCE. Prefer relevant surrounding source context and do not invent unsupported scene semantics.
+
+Match the legitimate surrounding photographic system, including as applicable:
+- texture and material behavior;
+- grain and photographic noise character;
+- sharpness, blur, edge softness, and depth characteristics;
+- color, exposure, local contrast, and tonal relationships;
+- light direction, shadow behavior, and highlight behavior;
+- perspective, scale, surface continuity, and spatial depth.
+
+Unless explicitly required by SHOT, the edited region must not become cleaner, smoother, sharper, brighter, darker, more saturated, more contrasty, or more detailed than the legitimate surrounding photography.
+
+Do not replace real photographic character with generic synthetic texture or repeated generated patterns.
+
+### MOSAIC PERIMETER PROTECTION
+
+The complete outer perimeter of @MOSAIC_SOURCE is a protected continuity interface with the larger mosaic.
+
+Preserve the original crop, dimensions, framing, and perimeter appearance.
+
+Do not intentionally repaint, clean, sharpen, blur, denoise, recolor, relight, reshape, extend, crop, or otherwise modify the outer perimeter.
+
+As an edit approaches the perimeter, become progressively more conservative.
+
+If completing any part of SHOT would require speculative or risky alteration of the protected perimeter, preserve the original perimeter and leave that part of the requested edit incomplete.
+
+Perimeter preservation has higher priority than SHOT completeness.
+
+### STRUCTURAL AND PHOTOMETRIC PRESERVATION
+
+Outside the minimum local difference required by SHOT, preserve:
+- geometry, perspective, silhouettes, contours, relative positions, viewpoint, framing, and crop;
+- the existing lighting system, exposure, white balance, color relationships, tonal balance, contrast structure, shadow behavior, and highlight behavior;
+- existing material character, texture scale, grain/noise, local sharpness, local blur, and depth characteristics;
+- all unrelated legitimate photographic details, irregularities, imperfections, and even unrelated visible editing defects.
+
+Do not create unrelated changes merely because they appear more plausible, cleaner, more realistic, or more aesthetically pleasing.
+
+### SUCCESS CRITERION
+
+The output must read as the same original mosaic fragment after one controlled local edit.
+
+The only intended differences from @MOSAIC_SOURCE are:
+1. the exact local change required by SHOT; and
+2. the minimum source-compatible reconstruction necessary to make that change seamless.
+
+Everything else remains source-locked.
+
+### FAILURE CONDITIONS
+
+The result is incorrect if it:
+- changes content outside the necessary SHOT scope;
+- autonomously repairs or cleans unrelated defects;
+- alters the protected perimeter or mosaic compatibility;
+- changes crop, framing, dimensions, geometry, perspective, viewpoint, or unrelated object positions;
+- introduces global lighting, color, tonal, sharpness, blur, noise, or texture changes;
+- removes unrelated legitimate detail or imperfections;
+- invents unsupported content outside what is necessary for the local reconstruction;
+- produces visible seams, halos, patch boundaries, material mismatch, grain mismatch, sharpness mismatch, blur mismatch, or synthetic-looking texture around the edit.
+
+### FINAL DECISION RULE
+
+SHOT defines what may change. @MOSAIC_SOURCE defines everything that must remain.
+
+When uncertain whether an unrelated source element should change, preserve it.
+
+When SHOT conflicts with protected perimeter continuity, preserve the perimeter.
+
+---
+
+## Generator usage
+
+Use in the Image Generator as:
+
+`@MASTER_MOSAIC_SOURCE_LOCK`
+
+`SHOT`
+
+`<specific local edit instruction>`
+
+SHOT should state the desired local result as directly as possible. It does not need a separate `@LOCAL_AREA` or `@LOCAL_TASK` node; location and requested change are expressed in the local generator instruction itself.
+
+## Candidate assessment
+
+This v1.0 is a semantic cleanup and restructuring of the legacy MASTER. It is not yet a validated Nano Banana Pro performance rule. Empirical use should determine whether further compression, stronger wording, or additional failure constraints materially improve source preservation and local-edit fidelity.
