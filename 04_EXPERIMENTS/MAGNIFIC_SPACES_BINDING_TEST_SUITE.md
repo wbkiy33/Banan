@@ -1,6 +1,6 @@
 # MAGNIFIC SPACES BINDING TEST SUITE
 
-**Status:** PLANNED / foundational UI-semantics tests, not model-quality experiments  
+**Status:** IN PROGRESS / foundational UI-semantics tests, not model-quality experiments  
 **Created:** 2026-08-26  
 **Surface:** user's current Magnific Spaces account  
 **Model:** not required for MS-BIND-001..008  
@@ -39,6 +39,8 @@ Do not infer internal implementation (e.g. “uses UUID”) unless evidence supp
 
 ## MS-BIND-001 — Basic dynamic Text binding
 
+**Status:** PARTIAL RESULT 2026-08-26. Mention target selection and UI binding confirmed; source-content propagation still needs explicit verification.
+
 **Question:** does a resolved Text mention dynamically follow source content?
 
 **Fixed:** Page, Space, node names, destination text.  
@@ -55,7 +57,14 @@ Decision:
 - update confirmed → retain dynamic-binding fact for this surface/date;
 - no update → document exact behavior and investigate whether mention was truly resolved.
 
+Observed so far:
+- source Text appeared as selectable entity after typing `@`;
+- selection produced a distinct purple mention token and a visible purple relationship between source and destination;
+- content-update subtest not yet explicitly completed.
+
 ## MS-BIND-002 — Rename persistence
+
+**Status:** PARTIAL RESULT 2026-08-26. UI binding/display persistence confirmed; functional content propagation after rename still to verify.
 
 **Question:** does an existing mention survive source-node rename?
 
@@ -68,6 +77,15 @@ Procedure:
 3. Observe mention display and resolved content.
 4. Change source content once.
 5. Verify whether destination still follows it.
+
+Observed so far:
+- source was renamed to `CURRENT_4822`;
+- existing mention inside `MASTER_T7319` automatically updated its visible token label to `@CURRENT_4822`;
+- relation remained visually present;
+- no manual edit of the mention was reported;
+- this is evidence against naive one-time literal-string substitution, but does not establish an internal ID/UUID mechanism.
+
+Detailed record: `04_EXPERIMENTS/EXP-20260826-001_MAGNIFIC_TEXT_MENTION_RENAME.md`.
 
 ## MS-BIND-003 — Duplicate-name resolution
 
