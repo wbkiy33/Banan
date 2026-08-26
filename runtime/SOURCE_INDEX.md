@@ -4,50 +4,48 @@
 - `runtime/PROJECT_CARD.md`
 - `runtime/SOURCE_INDEX.md`
 - `runtime/INSTRUCTION_LIFECYCLE.md`
-- `runtime/REBUILD_ORCHESTRATOR_INSTRUCTIONS.md` — compact temporary Project Instructions during rebuild; superseded at P7
+- `runtime/REBUILD_ORCHESTRATOR_INSTRUCTIONS.md`
 
-## Governance / rebuild procedure
+## Governance / current decisions
 - `00_SYSTEM/AUTHORITY_AND_EVIDENCE.md`
 - `00_SYSTEM/WORKING_PROTOCOL.md`
 - `00_SYSTEM/CHANGE_CONTROL.md`
-- `00_SYSTEM/REBUILD_PROTOCOL.md` — detailed P1→P7 procedure kept outside Project Instructions
-- `00_SYSTEM/DECISIONS/DEC-20260826-001.md` — current exact surface = Magnific Spaces; surface semantics gate prompt experiments
+- `00_SYSTEM/REBUILD_PROTOCOL.md`
+- `00_SYSTEM/DECISIONS/DEC-20260826-001.md` — exact production surface = Magnific Spaces
+- `00_SYSTEM/DECISIONS/DEC-20260826-002.md` — stop low-value namespace microtesting as a general gate
+- `00_SYSTEM/DECISIONS/DEC-20260826-003.md` — active workflow: resolved `@MASTER` + local shot text in Image Generator Prompt
+- `00_SYSTEM/DECISIONS/DEC-20260826-004.md` — current representative case: trousers/SKU detail fidelity is priority #1
 
 ## Roadmap
 - `01_ROADMAP/MASTER_PLAN.md`
 - `01_ROADMAP/PROGRESS.md`
 
-## Empirical intake
-- `02_EMPIRICAL/README.md`
-- `02_EMPIRICAL/INBOX.md`
-- `02_EMPIRICAL/USER_OBSERVATIONS.md`
-- `02_EMPIRICAL/P2_MASTER_PROMPT_ANALYSIS.md` — load only for current MASTER analysis
+## Current empirical evidence
+- `02_EMPIRICAL/USER_OBSERVATIONS.md` — OBS-001..006
+- `02_EMPIRICAL/OBS-20260826-007_PRODUCT_PRIORITY.md` — current trousers/SKU priority
+- `02_EMPIRICAL/P2_MASTER_PROMPT_ANALYSIS.md` — load only for MASTER analysis
 
-## Current Magnific Spaces foundation
-Load for any task involving Text nodes, `@mentions`, node naming/binding, image references or Image Generator topology:
-- `03_RESEARCH/MAGNIFIC_SPACES_FOUNDATION_TEXT_REFERENCES_IMAGE_GENERATOR.md`
-- `03_RESEARCH/SOURCE_REGISTRY.md`
-- `03_RESEARCH/RESEARCH_BACKLOG.md` RQ-000/RQ-001/RQ-002
-
-Do not load deep research for Assistant/Upscaler/Video/etc unless the task reaches those node families.
-
-## Research
+## Current Magnific/Nano Banana Pro integration
+Load for Text/`@mention`/Reference/Image Generator questions:
+- `03_RESEARCH/MAGNIFIC_SPACES_CORE_INTEGRATION_CONTRACT.md`
+- `03_RESEARCH/MAGNIFIC_SPACES_FOUNDATION_TEXT_REFERENCES_IMAGE_GENERATOR.md` — deeper provenance/background
 - `03_RESEARCH/SOURCE_REGISTRY.md`
 - `03_RESEARCH/RESEARCH_BACKLOG.md`
+
+Do not deepen Assistant/Upscaler/Video/etc unless their turn is explicitly reached.
+
+## Active prompt/workflow pattern
+- `06_PATTERNS/MASTER_CONTINUOUS_ON_LOCATION_V1_2_GENERATOR_SHOT_CANDIDATE.md` — active candidate
+- `06_PATTERNS/MASTER_PLUS_SHOT.md` — topology comparison/provenance
+- `06_PATTERNS/MASTER_CONTINUOUS_ON_LOCATION_V1_1_CANDIDATE.md` — historical comparison candidate
 
 ## Experiments
 - `04_EXPERIMENTS/EXPERIMENT_PROTOCOL.md`
 - `04_EXPERIMENTS/EXPERIMENT_LOG.md`
+- `04_EXPERIMENTS/EXP-20260826-003_IMAGE_MENTION_VS_REFERENCE_PORT_PLAN.md` — planned reference-role test; product/SKU fidelity must be primary QC for the current case
 
 ## Knowledge
-Load only the domain needed from `05_KNOWLEDGE/`.
-
-## Patterns
-For current MASTER/SHOT work:
-- `06_PATTERNS/MASTER_PLUS_SHOT.md`
-- `06_PATTERNS/MASTER_CONTINUOUS_ON_LOCATION_V1_1_CANDIDATE.md`
-
-Load other patterns only when relevant.
+Load only the required domain from `05_KNOWLEDGE/`.
 
 ## Legacy
-Never load by default. Use only during migration/audit or when tracing provenance.
+Never load by default. Use only for migration/audit/provenance.
