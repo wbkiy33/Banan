@@ -47,6 +47,7 @@
 
 ## Active prompt/workflow pattern
 - `06_PATTERNS/MASTER_CONTINUOUS_ON_LOCATION_V1_4_THREE_TROUSER_REFS_CANDIDATE.md` — **active case-specific candidate**
+- `06_PATTERNS/TROUSERS_GHOST_MANNEQUIN_TRIPTYCH_V0_1_CANDIDATE.md` — candidate canonical garment-only three-view triptych prompt from four current trouser detail/on-body references
 - `06_PATTERNS/MASTER_CONTINUOUS_ON_LOCATION_V1_3_TROUSERS_PRODUCT_FIRST_CANDIDATE.md` — historical predecessor
 - `06_PATTERNS/MASTER_CONTINUOUS_ON_LOCATION_V1_2_GENERATOR_SHOT_CANDIDATE.md` — historical/general comparison
 - `06_PATTERNS/MASTER_CONTINUOUS_ON_LOCATION_V1_1_CANDIDATE.md` — historical comparison
