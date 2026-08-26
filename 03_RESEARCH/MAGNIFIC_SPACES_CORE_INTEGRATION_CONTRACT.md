@@ -4,7 +4,7 @@
 **Verified:** 2026-08-26  
 **Exact surface:** Magnific Spaces  
 **Current project model:** Nano Banana Pro, exact account feature tags/settings still partly UNKNOWN  
-**Decision:** `00_SYSTEM/DECISIONS/DEC-20260826-002.md`
+**Decisions:** `DEC-20260826-002`, `DEC-20260826-003`
 
 ## Purpose
 
@@ -26,15 +26,17 @@ This contract separates:
 
 Text has no input ports and produces one Text output. Its content can be connected to downstream nodes accepting Text.
 
-### C-002 — Text supports dynamic resolved `@mentions`
+### C-002 — Text and generator prompt surfaces support dynamic resolved `@mentions`
 
 **Type:** EXTERNAL_FACT + exact-surface EXPERIMENT_RESULT  
-**Official source:** https://www.magnific.com/ai/docs/text-nodes  
+**Official sources:**
+- https://www.magnific.com/ai/docs/text-nodes
+- https://www.magnific.com/ai/docs/image-nodes
 **Experiment:** `EXP-20260826-001`
 
-Typing `@` and selecting another node creates a dynamic reference to that node's output. Magnific documents that referenced content updates when the source changes.
+Typing `@` and selecting another node creates a dynamic reference to that node's output. Magnific documents that referenced content updates when the source changes. The Image Generator's own Prompt field also supports `@mentions`.
 
-The user's current UI additionally confirms that a resolved mention appears as a distinct UI token and a visible relation between Text nodes; the token display survives source rename.
+The user's current UI additionally confirms that a resolved mention appears as a distinct UI token/relation and that the displayed token follows source rename.
 
 ### C-003 — Image Generator has distinct Prompt and Reference inputs
 
@@ -46,7 +48,7 @@ Image Generator accepts:
 - `Reference` — Image (multiple);
 - `Output` — Image.
 
-Therefore prompt text and visual reference images are distinct data inputs in the Spaces workflow.
+Therefore prompt text/dynamic mentions and visual reference images are distinct documented data mechanisms in Spaces.
 
 ### C-004 — Reference input limit is model-specific
 
@@ -57,47 +59,12 @@ The model selector exposes feature tags. `Reference Images` indicates support an
 
 **Consequence:** the current Nano Banana Pro maximum in the user's Spaces account must be read from that actual model tooltip/feature tag; public Magnific Image Generator or API limits are not substitutes.
 
-### C-005 — Reference images are guidance, not documented strict templates
+### C-005 — Reference images are documented visual guidance
 
 **Type:** EXTERNAL_FACT / vendor guidance  
 **Official source:** https://www.magnific.com/ai/docs/image-nodes
 
-Magnific describes connected references as visual guidance/anchors and recommends combining them with a clear prompt. The docs do not claim deterministic source-role locking.
-
----
-
-## 2. Current technically correct MASTER topology
-
-For the present project, the most defensible workflow topology is:
-
-```text
-CURRENT_SHOT Text
-        │
-        │ actual UI-resolved @mention inside MASTER
-        ▼
-MASTER Text
-        │
-        │ Text output
-        ▼
-Image Generator: Prompt
-
-BASE / outfit-body image source(s) ─┐
-MODEL_ID image source(s) ────────────┼──> Image Generator: Reference
-LOCATION image source(s) ────────────┘
-```
-
-### Meaning
-
-- `CURRENT_SHOT` stays independent as a Text node.
-- MASTER contains an actual resolved mention to that Text node.
-- MASTER's Text output supplies the generator Prompt input.
-- visual sources supply the generator Reference input as images.
-
-This is a **surface/dataflow contract**, not proof that Nano Banana Pro will honor the semantic role hierarchy written in the MASTER.
-
----
-
-## 3. Node names: bounded conclusion
+Magnific instructs users to connect reference images to the Image Generator `Reference` input to guide style/composition and describes them as visual guidance/anchors combined with a clear prompt. The docs do not claim deterministic source-role locking.
 
 ### C-006 — visible node names are workflow labels, not unique identifiers
 
@@ -110,29 +77,73 @@ Observed in the user's current Magnific Spaces UI:
 
 **Bounded conclusion:** visible names are not unique identifiers. There is no evidence that merely having the same visible name creates hidden semantic coupling between independent nodes.
 
-**Practical rule for experiments:** use clear names to avoid human picker mistakes, and record actual topology/bindings. Do not treat node names as model semantics unless the node is actually referenced/connected through a supported mechanism.
+### C-007 — resolved image mentions create a relation, but are not documented as equivalent to Reference input
 
-Cross-Page, cross-Space and duplication relinking edge cases remain UNKNOWN but are no longer general blockers unless those operations are used in the experiment.
+**Type:** USER_OBSERVATION + EXTERNAL_FACT boundary  
+**Observation:** `OBS-20260826-006`  
+**Official sources:**
+- https://www.magnific.com/ai/docs/text-nodes
+- https://www.magnific.com/ai/docs/image-nodes
+
+The user reports that when a visual reference is selected/referred to by node name while manually authoring MASTER, Magnific establishes a relation to that visual node. This is consistent with the documented `@mention` mechanism.
+
+However, current official documentation separately defines Image Generator `Reference` as the Image input for visual guidance and does **not** state that an image-node `@mention` inside Text is equivalent to connecting that image to `Reference`.
+
+**Current bounded stance:**
+- physical visual references should be connected to the Image Generator `Reference` input when they are intended to guide Nano Banana Pro;
+- resolved image mentions inside MASTER may be retained as a prompt-side role-binding candidate;
+- do not assume that a mention replaces `Reference`, duplicates it, or improves role assignment until tested.
 
 ---
 
-## 4. What remains UNKNOWN — highest priority
+## 2. Current accepted MASTER + shot topology
+
+Per `DEC-20260826-003`, ordinary one-generator production uses:
+
+```text
+MASTER Text
+      │
+      │ one actual UI-resolved @mention inside Image Generator local Prompt
+      ▼
+Image Generator local Prompt:
+
+@MASTER
+
+КАДР
+<current shot text written directly here>
+
+BASE / outfit-body image source(s) ─┐
+MODEL_ID image source(s) ────────────┼──> Image Generator: Reference
+LOCATION image source(s) ────────────┘
+```
+
+### Meaning
+
+- MASTER contains stable series/reference/continuity rules only.
+- A separate CURRENT_SHOT Text node is not required in the active one-generator architecture.
+- The Image Generator local Prompt contains one resolved mention to MASTER plus the changing shot request.
+- visual sources are connected as images to the generator `Reference` input.
+- resolved image mentions such as `@BASE`, `@MODEL_ID`, `@LOCATION` inside MASTER remain an experimental prompt-side role-binding mechanism, not a substitute for Reference input.
+
+This is a **surface/dataflow architecture-to-test**, not proof that Nano Banana Pro will honor the semantic role hierarchy.
+
+---
+
+## 3. Highest-priority UNKNOWNs
 
 ### U-001 — semantic role binding among multiple Reference images
 
-Current Magnific Spaces documentation does not establish how a model such as Nano Banana Pro maps several connected images to semantic roles described in text, for example:
+Current Magnific Spaces documentation does not establish how Nano Banana Pro maps several connected images to semantic roles such as:
 - body/outfit truth;
 - face/head identity truth;
 - location truth.
 
 Unknowns include:
-- whether connection/order of references matters;
+- whether reference connection/order matters;
 - whether prompt wording can reliably distinguish the inputs by role;
-- whether an image-node `@mention` adds useful/meaningful binding beyond the physical Reference connection;
-- whether Nano Banana Pro internally exposes per-reference roles on this exact Spaces surface;
+- whether a resolved image-node `@mention` adds useful role binding beyond the physical Reference connection;
+- whether using both mechanisms causes duplication/overweighting or is merely two views of one underlying object;
 - whether one reference tends to dominate or conflict with another under this task.
-
-This is the next high-value research/experiment family.
 
 ### U-002 — exact Nano Banana Pro Spaces feature set in user's account
 
@@ -145,31 +156,32 @@ Need direct UI capture of the selected Nano Banana Pro model tooltip/inspector, 
 - Image Prompt Strength, Guidance Scale, or other relevant reference controls if exposed;
 - Number of Generations behavior/cost.
 
-The generic Spaces docs list these as model-dependent options; presence for Nano Banana Pro must not be inferred without the current tooltip/inspector.
+### U-003 — exact serialized prompt/multimodal representation
 
-### U-003 — exact serialized text reaching model
+Current reviewed docs do not expose the exact serialized request delivered to Nano Banana Pro when a Text/prompt contains a resolved mention to an Image node.
 
-Rich formatting and resolved mention output are supported by Text, but current reviewed docs do not specify the exact serialized prompt string delivered to Nano Banana Pro.
+Therefore we cannot currently say whether the model receives:
+- textual metadata/placeholder only;
+- the image as multimodal prompt content;
+- an internal object/reference token;
+- or another representation.
 
-This is lower priority unless formatting or mention boundaries appear to affect results.
-
----
-
-## 5. Immediate consequence for MASTER v1.1
-
-Do **not** redesign the semantic MASTER merely because Magnific uses `@mentions`.
-
-Current integration change is only:
-- replace the historical placeholder for CURRENT_SHOT with an actual resolved mention token to the intended CURRENT_SHOT Text node.
-
-`@BASE`, `@MODEL_ID`, `@LOCATION` remain prompt-language candidates inherited from the working MASTER. Their effectiveness/meaning must be evaluated under the physical Reference topology above rather than assumed from node naming alone.
-
-The separate v1.2 branch that removed these aliases is not the active candidate.
+This question matters only insofar as it changes reference-role fidelity or duplicates the physical Reference input; test outcome is more valuable than guessing implementation.
 
 ---
 
-## 6. Next execution step
+## 4. Practical rule during P2
 
-Before generating comparative MASTER outputs, capture the current Nano Banana Pro model tooltip/inspector in Magnific Spaces. This is the smallest remaining UI fact needed to freeze the experimental surface.
+Until `EXP-20260826-003` or equivalent evidence resolves the distinction:
 
-After that, run a dedicated reference-role experiment under one fixed shot rather than more namespace tests.
+1. **Always use the Image Generator `Reference` input for visual truth images.** This is the documented image-guidance mechanism.
+2. `@BASE`, `@MODEL_ID`, `@LOCATION` inside MASTER may remain as resolved image mentions if that matches the current working workflow, but classify their added value as HYPOTHESIS.
+3. Do not remove them from the working candidate merely on theory if successful historical/current cases used them; doing so would change another variable before comparison.
+4. Do not claim they are required.
+5. Compare Reference-only vs Reference+resolved-mentions under matched conditions before promotion.
+
+---
+
+## 5. Next execution step
+
+Freeze current Nano Banana Pro model tooltip/inspector settings, then run the planned reference-role comparison `EXP-20260826-003` under one fixed shot and identical visual refs.
