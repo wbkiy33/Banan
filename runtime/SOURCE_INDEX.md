@@ -36,9 +36,11 @@ Do not deepen Assistant/Upscaler/Video/etc unless their turn is explicitly reach
 
 ## Product/SKU fidelity — current priority track
 Load for apparel product truth, reference roles/count, prompt preservation and QC:
-- `03_RESEARCH/NANO_BANANA_PRO_APPAREL_SKU_FIDELITY_20260826.md` — current evidence map; no promoted rule
+- `03_RESEARCH/NANO_BANANA_PRO_APPAREL_SKU_FIDELITY_20260826.md` — broad product-first evidence map; no promoted rule
+- `03_RESEARCH/NANO_BANANA_PRO_PRODUCT_REFERENCE_PRESENTATION_20260826.md` — focused evidence on separate refs vs contact sheet, role labels, image quality and truth-view architecture
 - `04_EXPERIMENTS/PRODUCT_FIRST_APPAREL_QC_V0_1.md` — predefined product-first experiment QC
 - `04_EXPERIMENTS/EXP-20260826-004_PRODUCT_TRUTH_REFERENCE_PACK_PLAN.md` — view/detail/reference-pack test
+- `04_EXPERIMENTS/EXP-20260826-007_SEPARATE_REFERENCES_VS_CONTACT_SHEET_PLAN.md` — separate product refs vs contact sheet (+ optional embedded labels)
 - `04_EXPERIMENTS/EXP-20260826-003_IMAGE_MENTION_VS_REFERENCE_PORT_PLAN.md` — Reference-only vs Reference+resolved image mentions
 - `04_EXPERIMENTS/EXP-20260826-005_REFERENCE_ORDER_SENSITIVITY_PLAN.md` — physical Reference order test
 - `04_EXPERIMENTS/EXP-20260826-006_PRODUCT_PRESERVATION_PROMPT_CONTRACT_PLAN.md` — compact vs explicit invariant prompt contract
@@ -46,6 +48,11 @@ Load for apparel product truth, reference roles/count, prompt preservation and Q
 Immediate generation prerequisites:
 - actual authoritative trousers/SKU refs + product truth manifest;
 - exact current Nano Banana Pro Spaces model tooltip/inspector settings and Reference cap.
+
+Current reference-presentation stance is **HYPOTHESIS / experiment candidate**, not rule:
+- strongest official guidance favors separate clear high-resolution inputs with explicit semantic roles;
+- a dense contact sheet has no official evidence of superiority and is treated as a slot-pressure fallback candidate pending `EXP-007`;
+- prompt-side image role/index labels have official Google support; embedded visual labels inside a contact sheet remain UNKNOWN.
 
 ## Active prompt/workflow pattern
 - `06_PATTERNS/MASTER_CONTINUOUS_ON_LOCATION_V1_2_GENERATOR_SHOT_CANDIDATE.md` — active candidate; do not rewrite merely from research hypotheses
