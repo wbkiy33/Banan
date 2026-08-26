@@ -1,6 +1,6 @@
 # SOURCE_REGISTRY
 
-**Status:** active; foundational current-surface sources populated 2026-08-26
+**Status:** active; foundational current-surface and apparel-SKU sources populated 2026-08-26
 
 ## Source classes
 
@@ -8,13 +8,13 @@
 - `OF` — Official Freepik historical/pre-rebrand source
 - `OG` — Official Google/Gemini
 - `PR` — Peer-reviewed research
-- `PS` — Professional secondary source
+- `PS` — Professional / industry secondary or standards source
 - `CM` — Community/anecdotal
 - `LS` — Legacy project source
 
 ## Authority note
 
-For current Magnific Spaces behavior, prefer current official Magnific sources plus exact user-account UI evidence. Do not transfer standalone Magnific Image Generator or API limits to Spaces without exact-surface evidence.
+For current Magnific Spaces behavior, prefer current official Magnific sources plus exact user-account UI evidence. Do not transfer standalone Magnific Image Generator, Magnific API or Google API limits/serialization directly to Spaces without exact-surface evidence.
 
 ---
 
@@ -53,7 +53,7 @@ For current Magnific Spaces behavior, prefer current official Magnific sources p
 - Verified: 2026-08-26
 - Surface/scope: Magnific Spaces / Image Generator and image nodes
 - Supports: prompt can be typed on generator card or supplied from Text/Assistant; Prompt supports `@mentions`; dedicated multi-image `Reference` input; generic model-dependent controls; generic 1–10 generations.
-- Limitation: not all listed controls apply to Nano Banana Pro; reference maximum varies by model.
+- Limitation: not all listed controls apply to Nano Banana Pro; reference maximum varies by model; docs describe references as visual guidance, not strict templates or role locks.
 - Freshness: high.
 
 ### OM-20260826-005 — Image models & modes in Spaces
@@ -107,7 +107,7 @@ For current Magnific Spaces behavior, prefer current official Magnific sources p
 - Verified: 2026-08-26
 - Surface/scope: public Magnific platform / standalone Image Generator presentation, not exact Spaces node contract
 - Supports: current public description of Nano Banana Pro includes generation/editing, up to 4K and combining up to 14 reference images in a request.
-- Limitation: `14` must not be assumed to be the current Magnific Spaces reference maximum.
+- Limitation: `14` must not be assumed to be the current Magnific Spaces reference maximum or optimum.
 - Freshness: high.
 
 ### OM-20260826-011 — Magnific API Nano Banana Pro
@@ -115,8 +115,8 @@ For current Magnific Spaces behavior, prefer current official Magnific sources p
 - URL: https://docs.magnific.com/api-reference/text-to-image/post-nano-banana-pro
 - Verified: 2026-08-26
 - Surface/scope: API, not Spaces
-- Supports: API `reference_images` array maximum 3; PNG/JPEG/WebP; 1K/2K/4K options.
-- Limitation: API implementation is a separate surface and does not set the Spaces UI cap.
+- Supports: API `reference_images` array maximum 3; each image object can include associated text; PNG/JPEG/WebP; 1K/2K/4K options.
+- Limitation: API implementation is a separate surface and does not set the Spaces UI cap or prove Spaces role metadata.
 - Freshness: high.
 
 ### OM-20260826-012 — Nano Banana Pro use cases / reference recommendation
@@ -126,8 +126,80 @@ For current Magnific Spaces behavior, prefer current official Magnific sources p
 - Verified: 2026-08-26
 - Surface/scope: Magnific AI Image Generator use-case guidance, not exact Spaces technical cap
 - Supports: vendor recommendation to use no more than 3 image references for best results; examples use textual image mentions such as `@img1` in that surface.
-- Limitation: recommendation ≠ hard limit; standalone Generator mention/reference syntax must not be assumed identical to Spaces node semantics.
+- Limitation: recommendation ≠ hard limit ≠ task-specific optimum; standalone Generator mention/reference syntax must not be assumed identical to Spaces node semantics.
 - Freshness: medium/high; refresh when model guidance changes.
+
+### OG-20260826-001 — Gemini image generation / Nano Banana Pro multi-image and prompting guide
+- Authority: official Google AI for Developers documentation
+- URL: https://ai.google.dev/gemini-api/docs/image-generation?hl=en
+- Verified: 2026-08-26
+- Surface/scope: Gemini API / underlying model family, not Magnific Spaces serialization
+- Supports: Gemini 3 Pro Image is a professional image-generation/editing model; up to 14 reference images total; category table lists up to 6 object images for high-fidelity inclusion, up to 5 character images for character consistency, and up to 3 style references; advanced-composition example combines an isolated dress image with a separate person image using ordinal “first/second image” role wording; high-fidelity-detail guidance recommends describing critical features in detail and keeping protected features unchanged; best practices include hyper-specific descriptions, small change-only iterations and semantically positive desired-state descriptions.
+- Limitation: same page's limitations section says `gemini-3-pro-image` supports 5 images with high fidelity and up to 14 total, creating an internal `5` vs `6 object images` ambiguity; API input order/role semantics are not proof of Magnific Spaces Reference ordering.
+- Freshness: very high.
+
+### OG-20260826-002 — Gemini 3 Pro Image model page
+- Authority: official Google AI for Developers documentation
+- URL: https://ai.google.dev/gemini-api/docs/models/gemini-3-pro-image
+- Verified: 2026-08-26
+- Surface/scope: model identity/capability
+- Supports: `gemini-3-pro-image` = Nano Banana Pro; positioned for professional-grade editing/generation, high-fidelity product mockups and complex visual tasks; supports Image+Text inputs and Image+Text outputs; stable model code.
+- Limitation: capability positioning does not establish Magnific Spaces controls or product-SKU accuracy rate.
+- Freshness: high.
+
+### PR-20260826-001 — ReWeaver: topology-accurate garment reconstruction
+- Authority: peer-reviewed CVPR 2026
+- URL: https://openaccess.thecvf.com/content/CVPR2026/html/Li_ReWeaver_Towards_Simulation-Ready_and_Topology-Accurate_Garment_Reconstruction_CVPR_2026_paper.html
+- Verified: 2026-08-26
+- Scope: adjacent garment reconstruction, not Nano Banana Pro
+- Supports: sparse multi-view RGB can provide complementary information for garment panels, seams, connectivity/topology; reported reconstruction from as few as four views.
+- Limitation: does not imply four views are optimal references for a generative image model.
+- Freshness: low/medium; methodological evidence is stable.
+
+### PR-20260826-002 — Characteristic/detail-preserving virtual try-on evidence
+- Authority: peer-reviewed ECCV 2018 + ICCV 2023
+- URLs:
+  - https://openaccess.thecvf.com/content_ECCV_2018/html/Bochao_Wang_Toward_Characteristic-Preserving_Image-based_ECCV_2018_paper.html
+  - https://openaccess.thecvf.com/content/ICCV2023/html/Li_Virtual_Try-On_with_Pose-Garment_Keypoints_Guided_Inpainting_ICCV_2023_paper.html
+- Verified: 2026-08-26
+- Scope: adjacent VTON methods
+- Supports: garment identity/detail preservation (including texture/logo/embroidery) is a distinct objective from realism; garment shape and pattern details can fail under pose transfer and should be evaluated separately.
+- Limitation: architectures differ from Nano Banana Pro; does not establish prompt/reference rules for our stack.
+- Freshness: low; conceptual evidence is stable.
+
+### PR-20260826-003 — DeepDraper fit/drape dependence
+- Authority: peer-reviewed ICCV Workshops 2021
+- URL: https://openaccess.thecvf.com/content/ICCV2021W/Diff3D/html/Tiwari_DeepDraper_Fast_and_Accurate_3D_Garment_Draping_Over_a_3D_ICCVW_2021_paper.html
+- Verified: 2026-08-26
+- Scope: adjacent garment draping/simulation
+- Supports: garment deformation/folds depend on body shape, pose, measurements and garment style; high-frequency wrinkles are a separate deformation target.
+- Limitation: not Nano Banana Pro; used only to justify separating stable garment invariants from pose-dependent folds/drape.
+- Freshness: low.
+
+### PS-20260826-001 — GS1 Product Image Specification Standard
+- Authority: industry standard
+- URL: https://www.gs1.org/standards/gs1-product-image-specification-standard/current-standard
+- Verified: 2026-08-26
+- Scope: product-image truth capture, not generative model behavior
+- Supports: explicit front/left/back/right product views; additional side/back views when relevant; product states include “worn”; controlled imaging is used to expose product information.
+- Limitation: does not establish which references help Nano Banana Pro.
+- Freshness: medium.
+
+### PS-20260826-002 — Clothing photography alternate views and close-ups
+- Authority: professional secondary source (Shopify)
+- URL: https://www.shopify.com/blog/clothing-photography
+- Verified: 2026-08-26
+- Scope: apparel product photography
+- Supports: front/back/side views for fuller product representation and close-ups for details such as pockets, fabric texture and stitching.
+- Limitation: professional capture guidance, not causal generative-model evidence.
+- Freshness: medium.
+
+---
+
+## Current synthesis records
+
+- `03_RESEARCH/MAGNIFIC_SPACES_CORE_INTEGRATION_CONTRACT.md`
+- `03_RESEARCH/NANO_BANANA_PRO_APPAREL_SKU_FIDELITY_20260826.md`
 
 ---
 
@@ -137,19 +209,21 @@ For current Magnific Spaces behavior, prefer current official Magnific sources p
 - Nano Banana Pro model-selector tooltip/feature tags;
 - exact max Reference Images tag;
 - actual exposed resolutions/settings;
-- Image Generator ports in current account;
-- dynamic `@mention` namespace/binding tests.
+- Seed availability;
+- Smart Prompt / Negative Prompt availability and state;
+- Image Prompt Strength / Guidance Scale or equivalent if exposed;
+- generation-count control.
 
-### Official Google — later P3
-- current Nano Banana Pro / Gemini image model docs;
-- multi-image input/reference behavior;
-- editing/generation guidance;
-- identity/subject preservation guidance;
-- resolution and documented input constraints.
+### Controlled product evidence
+- actual authoritative trousers/SKU references;
+- product truth manifest and critical invariants;
+- current successful/failed output cases;
+- reference role/count behavior under product-first QC;
+- sequential degradation cases/counterexamples.
 
-### Research — later P3/P5
-- reference-conditioned generation;
+### Later P3/P5 research/testing
+- exact-stack reference-conditioned generation behavior;
 - subject identity preservation;
 - image editing drift / repeated resynthesis;
 - instruction framing / target-state description;
-- apparel/product visual fidelity.
+- broader apparel/product visual fidelity validation.
