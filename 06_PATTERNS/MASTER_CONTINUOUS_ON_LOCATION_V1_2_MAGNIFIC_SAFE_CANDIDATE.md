@@ -1,24 +1,34 @@
 # MASTER v1.2 MAGNIFIC-SAFE CANDIDATE — Continuous On-Location Fashion Photoshoot
 
-**Status:** CANDIDATE / not validated  
+**Status:** DEPRECATED / premature analytical branch / not validated  
 **Created:** 2026-08-26  
-**Derived from:** user MASTER → v1.1 analytical correction → Magnific Spaces binding research  
+**Deprecated:** 2026-08-26 by `DEC-20260826-002`  
+**Derived from:** user MASTER → v1.1 analytical correction → early Magnific Spaces binding research  
 **Exact surface:** Magnific Spaces + Nano Banana Pro  
-**Evidence class:** prompt/workflow candidate; performance effectiveness remains HYPOTHESIS
+**Evidence class:** historical prompt/workflow hypothesis; no performance evidence
 
-## Why v1.2 exists
+## Deprecation note
 
-v1.1 used textual aliases such as `@BASE`, `@MODEL_ID`, `@LOCATION` while Magnific Spaces uses `@mention` as a real dynamic node-binding mechanism. Current evidence does not establish that an image-node `@mention` is equivalent to supplying that image through Image Generator's physical `Reference` input, nor that arbitrary textual aliases bind connected reference images to semantic roles.
+This branch was created too early. It removed `@BASE`, `@MODEL_ID`, `@LOCATION` because Magnific uses `@mention` as a real node-binding mechanism. That reasoning overreached the available evidence: current research establishes the Text/Prompt/Reference dataflow but does **not** show that the v1.1 aliases are harmful, nor that removing them improves visual-reference role binding.
 
-Therefore v1.2 separates:
-- **workflow-facing node labels** — human organization inside Magnific Space;
-- **visual reference inputs** — images physically connected to Image Generator `Reference`;
-- **model-facing role descriptions** — semantic descriptions inside the MASTER;
-- **dynamic CURRENT_SHOT binding** — actual UI-resolved Text-node `@mention`, the mechanism already confirmed at UI-binding level.
+The active candidate is again:
+- `06_PATTERNS/MASTER_CONTINUOUS_ON_LOCATION_V1_1_CANDIDATE.md`
 
-This revision does not claim that the model deterministically distinguishes connected visual references by role. That remains a dedicated research/experiment question.
+v1.2 is preserved for provenance and may later become a comparison condition if role-binding research justifies it. It is not the current recommended MASTER.
 
-## Recommended Magnific topology
+## Historical rationale
+
+v1.1 used textual aliases such as `@BASE`, `@MODEL_ID`, `@LOCATION` while Magnific Spaces uses `@mention` as a real dynamic node-binding mechanism. At the time, current evidence did not establish that an image-node `@mention` is equivalent to supplying that image through Image Generator's physical `Reference` input, nor that arbitrary textual aliases bind connected reference images to semantic roles.
+
+v1.2 therefore attempted to separate:
+- workflow-facing node labels;
+- visual reference inputs;
+- model-facing role descriptions;
+- dynamic CURRENT_SHOT binding.
+
+That separation remains conceptually interesting but was not evidence-backed enough to supersede v1.1.
+
+## Historical candidate topology
 
 ```text
 Text node: CURRENT_SHOT
@@ -36,16 +46,7 @@ identity image source(s) ─────────┼──> Image Generator: 
 location image source(s) ─────────┘
 ```
 
-### Workflow labels
-
-The visual source nodes may be named for human clarity, e.g.:
-- `BASE`
-- `MODEL_ID`
-- `LOCATION`
-
-These names are **workflow labels**, not currently validated model aliases.
-
-## Candidate MASTER text
+## Historical candidate MASTER text
 
 ```text
 MASTER — Continuous On-Location Fashion Photoshoot v1.2
@@ -83,21 +84,6 @@ SHOT-SPECIFIC INSTRUCTIONS
 [INSERT THE ACTUAL UI-RESOLVED @MENTION TO THE CURRENT_SHOT TEXT NODE HERE]
 ```
 
-## Important integration rule
+## Historical unresolved issue
 
-The final placeholder above is documentation notation only. In the actual Magnific MASTER Text node, replace it with the **resolved UI mention token** created by typing `@` and selecting the intended CURRENT_SHOT Text node from Magnific's picker. Do not rely on a pasted literal string `@CURRENT_SHOT` as equivalent unless Magnific resolves it to a real mention token.
-
-## What changed from v1.1
-
-1. Removed `@BASE`, `@MODEL_ID`, `@LOCATION` as model-facing pseudo-aliases.
-2. Kept `BASE / MODEL_ID / LOCATION` only as optional workflow labels for human organization.
-3. Visual references are explicitly treated as physical Image Generator `Reference` inputs.
-4. Model-facing reference roles are described semantically by reference content rather than assumed alias binding.
-5. CURRENT_SHOT remains separate and is inserted through a real resolved Text-node `@mention`.
-6. Preserved the v1.1 corrections around garment invariants vs pose-dependent silhouette/drape, skin authority, location extrapolation, lighting continuity and fixed-state priority.
-
-## Known unresolved issue
-
-The largest remaining integration uncertainty is **visual-reference role binding**: when multiple images are connected to the Image Generator Reference input, current evidence does not yet establish how reliably Nano Banana Pro / Magnific Spaces associates each connected image with a semantic role described in prompt text, nor whether connection order, image-node mention, or another mechanism improves role assignment.
-
-This must be researched/tested before promoting this MASTER as a production rule.
+The largest uncertainty remains visual-reference role binding: when multiple images are connected to the Image Generator Reference input, current evidence does not yet establish how reliably Nano Banana Pro / Magnific Spaces associates each connected image with a semantic role described in prompt text, nor whether connection order, image-node mention, or another mechanism improves role assignment.
