@@ -1,45 +1,55 @@
 # REPOSITORY_MAP
 
-**Status:** authoritative
+**Status:** authoritative  
+**Updated:** 2026-08-26
 
-## Карта
+## Layers
 
 ### `00_SYSTEM/`
-Нормативная архитектура репозитория: scope, evidence taxonomy, authority, change control, рабочий протокол.
+Governance: scope, evidence taxonomy, authority, change control and working/rebuild protocols. Cold unless governance/promotion is material.
 
 ### `01_ROADMAP/`
-План перезагрузки проекта, состояние фаз, критерии завершения.
+Rebuild plan and phase gates. `PROGRESS.md` is the sole current phase-state owner.
+
+### `cases/`
+Mutable production-case truth: requirements, supplied ground truth, current asset/preparation state, case-specific corrections and pointers to active artifacts/QC. One `CASE.md` owns current truth for each case.
+
+Case state is not evidence of general model behavior and is not a system decision.
 
 ### `02_EMPIRICAL/`
-Пользовательская практика: сырые замечания, observations, success/failure patterns. Здесь ничего не становится правилом автоматически.
+Observed production behavior and user experience. Observations are evidence of what happened under stated conditions, not automatic causal laws.
 
 ### `03_RESEARCH/`
-Внешние источники: official Freepik/Google, научные публикации, secondary sources. Каждый source имеет provenance, дату проверки и область применимости.
+External sources and research synthesis with provenance, verification date, exact surface/model scope and limitations.
 
 ### `04_EXPERIMENTS/`
-Контролируемые A/B/C тесты, протокол, результаты, confounders и решение по promotion/rejection.
+Controlled test plans/results, QC criteria and confounders. Avoid storing ordinary case ground truth here when it is only an experiment input/case requirement.
 
 ### `05_KNOWLEDGE/`
-Синтезированная модель поведения и validated/working rules. Файл здесь обязан ссылаться на evidence из empirical/research/experiments.
+Synthesized promoted/working knowledge traceable to evidence.
 
 ### `06_PATTERNS/`
-Повторно используемые prompt/workflow/QC patterns. Pattern не равен факту о модели; статус pattern фиксируется явно.
+Reusable non-authoritative prompt/workflow/QC candidates. `06_PATTERNS/active/` identifies candidates currently under active development; historical/superseded variants are cold by default.
 
 ### `runtime/`
-Минимальный производный контур для рабочего ChatGPT Project/agent. Это не место первичных доказательств. Любое runtime-правило должно быть трассируемо к `05_KNOWLEDGE/` и далее к evidence.
+Minimal current execution/router layer. Normal startup uses only `PROJECT_CARD.md` and `SOURCE_INDEX.md` together with `01_ROADMAP/PROGRESS.md`. Runtime is not a case store, evidence archive or prompt-history registry.
 
 ### `08_MIGRATION/`
-Миграция legacy ChatGPT Project и старых документов. Здесь хранится manifest и решения: retain / rewrite / split / deprecate / archive.
+Legacy migration/audit provenance.
 
 ### `legacy/`
-Неприкосновенный исторический слой. Не использовать как current truth без повторной валидации.
+Historical source layer. Never current truth by presence alone.
 
-## Правило маршрутизации нового материала
+## Routing
+- current production requirement / supplied truth -> `cases/<CASE_ID>/CASE.md`;
+- actual observed behavior -> `02_EMPIRICAL/`;
+- external fact -> `03_RESEARCH/`;
+- causal question/test -> `04_EXPERIMENTS/`;
+- sufficient evidence -> `05_KNOWLEDGE/`;
+- reusable candidate -> `06_PATTERNS/`;
+- minimal current project routing/state -> `runtime/`;
+- durable architecture/policy change -> `00_SYSTEM/DECISIONS/` through change control;
+- historical migration/provenance -> `08_MIGRATION/` / `legacy/`.
 
-- пользователь сказал наблюдение → `02_EMPIRICAL/INBOX.md` → observation record;
-- найден внешний факт → `03_RESEARCH/SOURCE_REGISTRY.md` + тематический research file;
-- возникло объяснение → hypothesis, не fact;
-- нужен причинный вывод → `04_EXPERIMENTS/`;
-- evidence достаточно → `05_KNOWLEDGE/`;
-- правило нужно в повседневной работе → `runtime/`;
-- старое правило опровергнуто → `DEPRECATED` + запись решения, не бесследное удаление.
+## Ownership principle
+A mutable fact must not have multiple current owners. Link to the canonical owner instead of copying its content into several layers.
