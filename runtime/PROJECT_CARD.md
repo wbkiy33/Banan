@@ -1,94 +1,43 @@
-# PROJECT_CARD — REBUILD RUNTIME
+# PROJECT_CARD — CURRENT STATE
 
-**Version:** vNext-rebuild-0.9  
-**Date:** 2026-08-26  
-**Status:** temporary rebuild runtime; not final production runtime
+**Updated:** 2026-08-26  
+**Status:** rebuild runtime; compact current-state owner
 
-## Mission
-Complete the controlled rebuild of `wbkiy33/Banan` with Git as durable source of truth.
-
-## Current scope
+## Scope
 - Magnific Spaces only;
 - Nano Banana Pro through Spaces Image Generator;
 - apparel high-fidelity;
-- garment/SKU identity preservation;
-- person identity continuity;
-- location/photographic continuity;
-- reproducible workflows.
+- garment/SKU, person identity and photographic continuity.
 
-## Current phase
-`P2 — Empirical intake`. Resolve phase only from `01_ROADMAP/PROGRESS.md`.
+Do not expand scope without change control.
 
-## Representative objective
-Continuous model fashion series with fixed model, location and clothing while individual shots change.
+## Phase
+Phase/gate status is owned only by `01_ROADMAP/PROGRESS.md`.
 
-Current product = specific trousers. Product/SKU fidelity is priority #1; model/location/shot/realism cannot compensate for product redesign.
+## Current case
+`cases/FASHION_CASE_001/CASE.md`
 
-## Accepted decisions
-- `DEC-20260826-003` — stable MASTER + shot-specific text in Image Generator local Prompt; no separate CURRENT_SHOT node.
-- `DEC-20260826-004` — trousers/SKU fidelity priority #1.
-- `DEC-20260826-006` — current MASTER must explicitly describe the three selected trouser truth references and their distinct authority roles. This supersedes DEC-005 for the active case-specific MASTER wording.
+That file is the sole owner of mutable case-specific production truth. Do not reconstruct current product/character requirements from historical decisions or prompt candidates when the case file exists.
 
-## Active workflow
-```text
-Visual truth images -> Image Generator / Reference
-MASTER Text -> resolved @MASTER in Image Generator local Prompt
+## Active reusable architecture
+SCHEME-002 five-role fashion synthesis is the current working candidate, not an OPERATIONAL_RULE.
 
-Image Generator local Prompt:
-@MASTER
-КАДР
-<shot-specific text>
-```
+Active index:
+`06_PATTERNS/active/UNIVERSAL_SCHEME_WORKING_SET.md`
 
-## Active MASTER candidate
-- `06_PATTERNS/MASTER_CONTINUOUS_ON_LOCATION_V1_4_THREE_TROUSER_REFS_CANDIDATE.md`
+## Highest-priority blockers
+- prepared PRODUCT/CHARACTER assets require explicit source-QC before becoming accepted authorities;
+- exact current Spaces reference budget/settings are not fully established;
+- nested/resolved Text-reference propagation vs direct generator mentions remains experiment-required;
+- reusable preparation formats are candidates, not proven universal optima.
 
-v1.4 explicitly defines:
-- `@TROUSERS_FRONT` — primary global front product identity / very-wide proportions;
-- `@TROUSERS_3Q` — side/three-quarter silhouette and side-pocket geometry;
-- `@TROUSERS_CUFF` — authoritative lower-cuff construction.
+## Next action
+Continue the current case from `cases/FASHION_CASE_001/CASE.md`; persist any case correction there immediately. Route evidence/research/experiments through `runtime/SOURCE_INDEX.md` only when the task requires them.
 
-`@BASE` remains body/outfit relationship truth and does not override clearer trouser construction truth from the three product refs. `@MODEL_ID` controls face/head identity. `@LOCATION` controls environment.
+## Startup contract
+Normal repository startup uses only:
+1. `01_ROADMAP/PROGRESS.md`
+2. `runtime/PROJECT_CARD.md`
+3. `runtime/SOURCE_INDEX.md`
 
-The three `@TROUSERS_*` mentions are a case-specific candidate contract requested by the user. The images also remain physical Image Generator `Reference` inputs. Added causal value of resolved image mentions vs Reference-only remains UNKNOWN and is tested by `EXP-003`.
-
-Historical candidates:
-- `MASTER_CONTINUOUS_ON_LOCATION_V1_3_TROUSERS_PRODUCT_FIRST_CANDIDATE.md`
-- `MASTER_CONTINUOUS_ON_LOCATION_V1_2_GENERATOR_SHOT_CANDIDATE.md`
-
-## Current trousers truth
-Primary current selected basis:
-- `04_EXPERIMENTS/PRODUCT_TRUTH_MANIFEST_TROUSERS_CASE_001_3REF.md`
-
-Supporting earlier manifest:
-- `04_EXPERIMENTS/PRODUCT_TRUTH_MANIFEST_TROUSERS_CASE_001.md`
-
-Critical product invariants:
-- black very wide loose silhouette;
-- elastic waistband with multiple parallel horizontal stitch/seam rows;
-- exactly two slightly angled side pockets;
-- no back pockets;
-- ordinary shots do not expose drawstring/cord ends;
-- separate lower cuff/band exists; main leg is much wider and normally overhangs/partly hides it;
-- do not reinterpret bottom as stereotypical outwardly gathered elastic jogger casing;
-- soft, substantial black matte-to-low-sheen drape;
-- small side tab is non-gating.
-
-## Evidence status
-No new apparel SKU OPERATIONAL_RULE is promoted. v1.4 is a CANDIDATE requiring product-first QC and matched testing.
-
-Still UNKNOWN:
-- exact current Nano Banana Pro Spaces Reference cap/settings;
-- optimal reference count/order;
-- Reference-only vs Reference+resolved-image-mention effect;
-- separate refs vs contact sheet performance;
-- v1.4 performance vs matched alternatives.
-
-## Next high-value task
-1. Implement the three trouser image nodes with the v1.4 role names / resolved mentions.
-2. Physically connect the same truth images to Image Generator Reference subject to current Spaces cap.
-3. Capture exact Nano Banana Pro Spaces model tooltip/settings.
-4. Run matched product-first reference/prompt experiments.
-
-## Active instruction layer
-`runtime/REBUILD_ORCHESTRATOR_INSTRUCTIONS.md` until P7.
+Everything else is cold by default.
