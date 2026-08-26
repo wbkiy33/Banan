@@ -1,29 +1,27 @@
 # MASTER v1.1 CANDIDATE — Continuous On-Location Fashion Photoshoot
 
-**Status:** CANDIDATE / not validated / surface-integration blocker active  
+**Status:** HISTORICAL CANDIDATE / superseded for Magnific integration design by v1.2 / not validated  
 **Created:** 2026-08-26  
 **Source:** `OBS-20260826-003` + `02_EMPIRICAL/P2_MASTER_PROMPT_ANALYSIS.md`  
 **Current surface:** Magnific Spaces + Nano Banana Pro; continuous on-location apparel fashion-photo series  
 **Evidence class:** reusable prompt pattern candidate; effectiveness remains HYPOTHESIS pending matched tests
 
-## Surface integration notice — added 2026-08-26
+## Surface integration notice — updated 2026-08-26
 
-Per `DEC-20260826-001` and `OBS-20260826-004`, this candidate must not be treated as production-ready until Magnific Spaces Text/`@mention`/Reference binding semantics are characterized.
+Per `DEC-20260826-001` and subsequent Magnific Spaces binding tests, this version is retained for provenance but is no longer the preferred integration candidate.
 
-The final line:
+Two technical assumptions in v1.1 remain unvalidated:
+- model-facing aliases `@BASE`, `@MODEL_ID`, `@LOCATION` were written as if `@` were neutral prompt notation, while Magnific uses `@mention` as an actual node-binding mechanism;
+- the final `[connect separate CURRENT_SHOT text node here]` placeholder did not accurately describe Magnific Text composition.
 
-```text
-CURRENT_SHOT:
-[connect separate CURRENT_SHOT text node here]
-```
+The current Magnific-safe candidate is:
+- `06_PATTERNS/MASTER_CONTINUOUS_ON_LOCATION_V1_2_MAGNIFIC_SAFE_CANDIDATE.md`
 
-is preserved as part of the candidate history but is **not a validated Magnific Spaces integration instruction**. Current official docs indicate a more plausible topology: keep CURRENT_SHOT as an independent Text node and insert its output into MASTER through an actual resolved dynamic `@mention`, then connect MASTER Text output to Image Generator Prompt. Visual references remain explicit Image Generator `Reference` inputs unless exact-surface testing establishes another equivalent mechanism.
-
-Do not replace the placeholder inside the historical candidate silently. Surface integration is tracked separately in `03_RESEARCH/MAGNIFIC_SPACES_FOUNDATION_TEXT_REFERENCES_IMAGE_GENERATOR.md` and `06_PATTERNS/MASTER_PLUS_SHOT.md`.
+v1.2 removes pseudo-alias dependence for visual references and uses an actual UI-resolved Text-node mention for CURRENT_SHOT. This supersession is an integration-design correction, **not evidence that v1.2 produces better images**.
 
 ## Design intent
 
-This is a minimally corrected revision of the user's working MASTER. It preserves the original architecture:
+This was the first minimally corrected revision of the user's working MASTER. It preserved the original architecture:
 - one shared continuous-photoshoot world premise;
 - three role-separated references;
 - explicit authority priority;
@@ -31,9 +29,7 @@ This is a minimally corrected revision of the user's working MASTER. It preserve
 - explicit non-locking of source composition;
 - physical/photographic realism constraints.
 
-Changes are limited to boundary precision identified during P2 analysis. This file is not an OPERATIONAL_RULE and does not replace the exact original prompt preserved in `USER_OBSERVATIONS.md`.
-
-## Candidate prompt
+## Historical candidate prompt
 
 ```text
 MASTER — Continuous On-Location Fashion Photoshoot v1.1
@@ -74,7 +70,7 @@ CURRENT_SHOT:
 [connect separate CURRENT_SHOT text node here]
 ```
 
-## Key changes from supplied MASTER
+## Key analytical changes from supplied MASTER
 
 1. `overall styling` narrowed so BASE does not compete with MODEL_ID for head/hair identity.
 2. Skin authority clarified: MODEL_ID owns intrinsic person/skin identity; reference lighting/color cast is not copied.
@@ -85,17 +81,8 @@ CURRENT_SHOT:
 7. `photographic decision` replaced conceptually by broader `shot-specific variables`.
 8. Added conservative handling for unseen location geometry.
 9. Added explicit conflict rule: fixed state wins over an incompatible CURRENT_SHOT.
-10. Rendering target changed from potentially prestige/AI-polish-prone wording toward natural lens-resolved detail; negative constraints separated by failure class.
+10. Rendering target shifted toward natural lens-resolved detail; negative constraints separated by failure class.
 
-## Validation requirement
+## Validation status
 
-First resolve the Magnific Spaces binding foundation. Then compare original vs v1.1 using the same refs, same CURRENT_SHOT cases, same actual topology and same available generation settings. Score at minimum:
-- face/person identity;
-- body proportions;
-- garment/SKU identity and construction;
-- fit/material realism;
-- location fidelity;
-- CURRENT_SHOT compliance;
-- anatomy/contact/perspective;
-- skin/fabric synthetic artifacts;
-- overall photographic plausibility.
+No performance promotion. Historical v1.1 may remain useful as a matched comparison condition, but current Magnific integration work should use v1.2 as the safer test candidate.
