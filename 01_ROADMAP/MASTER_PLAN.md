@@ -58,15 +58,21 @@ Tasks:
 - [ ] separate observations from explanations;
 - [ ] create experiment candidates.
 
-Exit criterion: major recurring practices/failures are represented as structured OBS records with known conditions and open questions.
+### Active foundational blocker
+
+Per `DEC-20260826-001`, current production is exclusively **Magnific Spaces** (formerly Freepik Spaces). Before prompt-quality comparisons are treated as clean experiments, resolve the narrow surface-semantics blocker around Text nodes, dynamic `@mentions`, node naming/binding scope, Reference inputs and the Nano Banana Pro Image Generator feature surface. This does not close P2 or make P3 generally active; it prevents a higher-order workflow confounder from contaminating P2/P5 evidence.
+
+Foundation record: `03_RESEARCH/MAGNIFIC_SPACES_FOUNDATION_TEXT_REFERENCES_IMAGE_GENERATOR.md`.
+
+Exit criterion: major recurring practices/failures are represented as structured OBS records with known conditions and open questions, and no known foundational surface-binding confounder makes the captured prompt/reference conditions uninterpretable.
 
 ## P3 — Fresh external research
 
-Goal: обновить модель Freepik Spaces + Nano Banana Pro на актуальные данные.
+Goal: обновить модель **Magnific Spaces + Nano Banana Pro** на актуальные данные.
 
 Research tracks:
-- [ ] Freepik Spaces current UI and node behavior;
-- [ ] Nano Banana Pro current capabilities/limits in Freepik;
+- [ ] Magnific Spaces current UI and node behavior, researched sequentially by node family;
+- [ ] Nano Banana Pro current capabilities/limits in Magnific Spaces, distinct from standalone Magnific/API surfaces;
 - [ ] Google official Gemini/Nano Banana Pro documentation where applicable;
 - [ ] multi-reference semantics and instruction framing;
 - [ ] identity/subject preservation literature;
@@ -97,6 +103,8 @@ Priority experiment families (provisional):
 - [ ] linear edit chain vs sibling branches from trusted anchor;
 - [ ] reference hierarchy formulations;
 - [ ] photograph restoration/re-photograph framing after synthetic degradation.
+
+Surface-binding tests required to make these experiments interpretable are handled first under the P2 foundational blocker, not counted as prompt/model-effect evidence.
 
 ## P6 — Knowledge synthesis
 
