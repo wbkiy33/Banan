@@ -12,10 +12,10 @@ Current phase: `P2 Empirical intake`
 |---|---|---|
 | P0 Bootstrap | COMPLETE | Architecture, governance, roadmap, domain shells and bootstrap runtime established |
 | P1 Legacy migration | COMPLETE | Nine available legacy files frozen; integrity, missing-reference decisions, claim-level audit, context extraction, contradiction inventory and P3 refresh routing complete |
-| P2 Empirical intake | IN PROGRESS | Current MASTER + CURRENT_SHOT observation captured; Magnific Spaces surface/binding semantics identified as a foundational blocker that must be resolved before prompt-quality experiments are interpretable |
+| P2 Empirical intake | IN PROGRESS | Current MASTER + CURRENT_SHOT observation captured; Magnific Spaces surface/binding semantics identified as a foundational blocker; first same-Page Text mention/rename result now captured |
 | P3 Fresh research | NOT STARTED | General P3 not started; a narrow current-surface foundation research record was performed during P2 solely to resolve the blocker under `DEC-20260826-001` |
 | P4 Contradiction audit | NOT STARTED | P1 contradiction/authority inventory exists; full audit deferred |
-| P5 Controlled experiments | NOT STARTED | provisional candidates only; prompt/model experiments blocked until Magnific binding foundation is characterized |
+| P5 Controlled experiments | NOT STARTED | prompt/model experiments remain blocked until Magnific binding foundation is characterized; foundational UI-semantics tests are running during P2 blocker resolution |
 | P6 Knowledge synthesis | NOT STARTED | placeholders only |
 | P7 Runtime vNext | NOT STARTED | bootstrap runtime only; final Instructions not yet written |
 
@@ -63,6 +63,12 @@ Current foundation research persisted in:
 - `03_RESEARCH/SOURCE_REGISTRY.md` current Magnific source records;
 - `03_RESEARCH/RESEARCH_BACKLOG.md` RQ-000.
 
+Foundational test suite:
+- `04_EXPERIMENTS/MAGNIFIC_SPACES_BINDING_TEST_SUITE.md`.
+
+First experiment result:
+- `EXP-20260826-001` / partial `MS-BIND-001..002` — a Text node is selectable through the `@mention` picker; selection creates a distinct mention token and visible relationship; when the source Text is renamed, the existing mention survives and its displayed label automatically updates to the new source name. This supports a persistent-binding interpretation and is inconsistent with naive one-time literal-string substitution, but does not establish an internal ID/UUID mechanism. Source-content propagation after rename remains unverified.
+
 Established so far:
 - current platform terminology is Magnific Spaces (Freepik rebrand); current project uses Magnific Spaces only;
 - Text is an independent source node with no input ports;
@@ -71,11 +77,13 @@ Established so far:
 - normal input ports accept one connection by default;
 - normal port connections cannot cross Pages;
 - current Spaces model-selector feature tags are the documented place to see a model's max `Reference Images` value;
-- public Magnific Nano Banana Pro, Magnific API, and vendor recommendations currently expose different reference-count claims and therefore cannot substitute for the exact Spaces feature tag.
+- public Magnific Nano Banana Pro, Magnific API, and vendor recommendations currently expose different reference-count claims and therefore cannot substitute for the exact Spaces feature tag;
+- same-Page resolved Text mentions survive source rename at the UI binding/display level and automatically refresh the visible mention label.
 
 Still UNKNOWN and blocking clean prompt experiments:
+- source-content propagation after source rename;
 - node-name uniqueness and duplicate-name behavior;
-- mention binding under rename/delete/recreate;
+- delete/recreate semantics;
 - copy/paste and duplicate-node relinking;
 - mention scope across Pages and Spaces;
 - whole-Space duplication relinking;
@@ -85,13 +93,14 @@ Still UNKNOWN and blocking clean prompt experiments:
 
 ## Still required before P2 gate
 
-1. resolve the high-priority zero/low-cost Magnific Spaces binding tests documented as `MS-BIND-001..008`;
-2. capture current Nano Banana Pro model-selector tooltip/feature tags and actual exposed generator settings/ports;
-3. then resume matched successful/failed MASTER + CURRENT_SHOT cases under a known topology;
-4. sequential degradation cases and counterexamples;
-5. reference-count/reference-role behavior across representative runs;
-6. representative apparel transfer successes/failures;
-7. current confirmation/correction of legacy production flow where relevant.
+1. complete the open content-propagation check for `MS-BIND-001/002`;
+2. resolve high-priority Magnific binding tests, especially `MS-BIND-005`, `007`, `008`, with duplicate/delete tests as supporting namespace evidence;
+3. capture current Nano Banana Pro model-selector tooltip/feature tags and actual exposed generator settings/ports;
+4. then resume matched successful/failed MASTER + CURRENT_SHOT cases under a known topology;
+5. sequential degradation cases and counterexamples;
+6. reference-count/reference-role behavior across representative runs;
+7. representative apparel transfer successes/failures;
+8. current confirmation/correction of legacy production flow where relevant.
 
 ## Bootstrap gate
 
