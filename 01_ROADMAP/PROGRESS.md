@@ -12,10 +12,10 @@ Current phase: `P2 Empirical intake`
 |---|---|---|
 | P0 Bootstrap | COMPLETE | governance/runtime bootstrap established |
 | P1 Legacy migration | COMPLETE | legacy freeze, audit, context extraction and refresh routing complete |
-| P2 Empirical intake | IN PROGRESS | Magnific workflow clarified; active MASTER v1.2 candidate exists; current focus shifts to trousers/SKU fidelity |
-| P3 Fresh research | NOT STARTED | only narrow exact-surface research performed during P2 blocker resolution |
+| P2 Empirical intake | IN PROGRESS | Magnific workflow clarified; active MASTER v1.2 candidate exists; product-first trousers/SKU evidence map, QC and controlled experiment plans now captured |
+| P3 Fresh research | NOT STARTED | only narrow exact-surface/product research performed during P2 blocker/current-priority resolution |
 | P4 Contradiction audit | NOT STARTED | deferred |
-| P5 Controlled experiments | NOT STARTED | candidates/plans only |
+| P5 Controlled experiments | NOT STARTED | candidates/plans only; no product-fidelity generation experiment executed yet |
 | P6 Knowledge synthesis | NOT STARTED | placeholders only |
 | P7 Runtime vNext | NOT STARTED | bootstrap runtime only |
 
@@ -34,7 +34,30 @@ COMPLETE. No current vNext rule depends on uncatalogued legacy material; migrate
 - `OBS-20260826-007` — current representative product is trousers/pants; real SKU-detail fidelity is priority #1;
 - `EXP-20260826-001` — resolved Text mention survives source rename at UI binding/display level;
 - `EXP-20260826-002` — duplicate naming characterized sufficiently for ordinary workflow;
-- `EXP-20260826-003` — planned Reference-only vs Reference+image-mentions comparison.
+- `EXP-20260826-003` — planned Reference-only vs Reference+image-mentions comparison;
+- `EXP-20260826-004` — planned product truth reference-role / pack-size comparison;
+- `EXP-20260826-005` — planned physical Reference-order sensitivity test;
+- `EXP-20260826-006` — planned compact vs explicit product-preservation prompt-contract test.
+
+## Narrow product-first research captured during P2
+
+Record:
+- `03_RESEARCH/NANO_BANANA_PRO_APPAREL_SKU_FIDELITY_20260826.md`
+
+Predefined QC:
+- `04_EXPERIMENTS/PRODUCT_FIRST_APPAREL_QC_V0_1.md`
+
+Current bounded findings:
+- physical Image Generator `Reference` is still the documented Spaces visual-guidance mechanism;
+- Google model-level docs support multi-image garment/person composition and explicit high-fidelity critical-detail preservation prompting;
+- alternate product views/detail crops are supported as truth-documentation roles but are not yet proven optimal Nano Banana Pro inputs;
+- fit/drape and pose-dependent folds must be evaluated separately from stable garment construction/SKU identity;
+- no fixed optimum reference count is established;
+- Google model-level docs, Magnific standalone, Magnific API and Magnific vendor guidance expose different cap/recommendation numbers and must remain surface/claim-type separated;
+- exact Magnific Spaces Nano Banana Pro Reference cap and settings remain account-UI UNKNOWN;
+- physical Reference order and resolved-image-mention benefit remain UNKNOWN pending controlled experiments.
+
+No new apparel SKU OPERATIONAL_RULE was promoted.
 
 ## Current accepted decisions
 
@@ -76,22 +99,22 @@ Historical comparison:
 ## Highest-value next question
 
 Continue with **Nano Banana Pro product/SKU fidelity** using the current trousers case:
-1. establish authoritative trousers/SKU truth and exact product-defining details from evidence;
-2. define product-first QC before generation experiments;
-3. determine which reference views/detail crops/count/roles best preserve those details;
-4. determine whether `Reference` only vs `Reference + resolved image mentions` changes product-role fidelity (`EXP-20260826-003`);
-5. freeze exact current Nano Banana Pro Spaces controls/settings where required for controlled tests.
+1. obtain/review authoritative trousers/SKU truth references and build the product truth manifest without inventing details;
+2. capture the exact current Nano Banana Pro Spaces model tooltip/inspector and Reference cap/settings;
+3. run product-first reference-role/pack experiment `EXP-20260826-004` with predefined QC;
+4. then run `EXP-20260826-003` for Reference-only vs Reference+resolved mentions on a fixed product pack;
+5. test order sensitivity (`EXP-005`) and prompt-contract framing (`EXP-006`) only as separate controlled variables.
 
-Do not invent garment details or promote a fixed reference count/workflow before evidence.
+Do not rewrite MASTER v1.2 from research hypotheses before matched evidence.
 
 ## Still required before P2 gate
 
 - representative successful/failed current cases;
-- reference-count/reference-role behavior;
+- reference-count/reference-role behavior from actual product tests;
 - sequential degradation cases/counterexamples;
 - apparel transfer successes/failures;
 - current confirmation/correction of relevant legacy flow;
-- experiment candidates with predefined QC.
+- execution results for at least the foundational/current product experiment candidates sufficient to make captured conditions interpretable.
 
 ## Execution order
 
