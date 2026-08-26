@@ -1,10 +1,25 @@
 # MASTER v1.1 CANDIDATE — Continuous On-Location Fashion Photoshoot
 
-**Status:** CANDIDATE / not validated  
+**Status:** CANDIDATE / not validated / surface-integration blocker active  
 **Created:** 2026-08-26  
 **Source:** `OBS-20260826-003` + `02_EMPIRICAL/P2_MASTER_PROMPT_ANALYSIS.md`  
-**Scope:** Freepik Spaces + Nano Banana Pro project context; continuous on-location apparel fashion-photo series  
+**Current surface:** Magnific Spaces + Nano Banana Pro; continuous on-location apparel fashion-photo series  
 **Evidence class:** reusable prompt pattern candidate; effectiveness remains HYPOTHESIS pending matched tests
+
+## Surface integration notice — added 2026-08-26
+
+Per `DEC-20260826-001` and `OBS-20260826-004`, this candidate must not be treated as production-ready until Magnific Spaces Text/`@mention`/Reference binding semantics are characterized.
+
+The final line:
+
+```text
+CURRENT_SHOT:
+[connect separate CURRENT_SHOT text node here]
+```
+
+is preserved as part of the candidate history but is **not a validated Magnific Spaces integration instruction**. Current official docs indicate a more plausible topology: keep CURRENT_SHOT as an independent Text node and insert its output into MASTER through an actual resolved dynamic `@mention`, then connect MASTER Text output to Image Generator Prompt. Visual references remain explicit Image Generator `Reference` inputs unless exact-surface testing establishes another equivalent mechanism.
+
+Do not replace the placeholder inside the historical candidate silently. Surface integration is tracked separately in `03_RESEARCH/MAGNIFIC_SPACES_FOUNDATION_TEXT_REFERENCES_IMAGE_GENERATOR.md` and `06_PATTERNS/MASTER_PLUS_SHOT.md`.
 
 ## Design intent
 
@@ -74,7 +89,7 @@ CURRENT_SHOT:
 
 ## Validation requirement
 
-Do not replace the original working MASTER on evidence grounds yet. Compare original vs v1.1 using the same refs, same CURRENT_SHOT cases and same available generation settings. Score at minimum:
+First resolve the Magnific Spaces binding foundation. Then compare original vs v1.1 using the same refs, same CURRENT_SHOT cases, same actual topology and same available generation settings. Score at minimum:
 - face/person identity;
 - body proportions;
 - garment/SKU identity and construction;
