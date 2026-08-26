@@ -29,7 +29,8 @@ Active index:
 - prepared PRODUCT/CHARACTER assets require explicit source-QC before becoming accepted authorities;
 - exact current Spaces reference budget/settings are not fully established;
 - nested/resolved Text-reference propagation vs direct generator mentions remains experiment-required;
-- reusable preparation formats are candidates, not proven universal optima.
+- reusable preparation formats are candidates, not proven universal optima;
+- repository-side rebuild instructions are compressed, but the external ChatGPT Project Instructions setting must be synchronized to `runtime/REBUILD_ORCHESTRATOR_INSTRUCTIONS.md` if it still contains the older eight-file startup. Git edits do not automatically change that product setting.
 
 ## Next action
 Continue the current case from `cases/FASHION_CASE_001/CASE.md`; persist any case correction there immediately. Route evidence/research/experiments through `runtime/SOURCE_INDEX.md` only when the task requires them.
