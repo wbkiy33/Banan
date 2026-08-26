@@ -5,77 +5,82 @@
 ## Overall
 Current phase: `P2 Empirical intake`
 
-## Architecture review — 2026-08-26
-A user-requested architecture review identified material execution-complexity risks: oversized/redundant startup context, duplicated mutable state with observed drift, case-specific state leaking into governance/runtime, split decision namespace, prompt-version proliferation, and a mismatch between the strict P2→P5 waterfall and the iterative evidence process already occurring.
+## Architecture review / applied working decisions — 2026-08-26
+A user-requested architecture review identified material execution-complexity risks. Review record: `00_SYSTEM/ARCHITECTURE_REVIEW_20260826.md`.
 
-Review record: `00_SYSTEM/ARCHITECTURE_REVIEW_20260826.md`.
-
-**No architecture/phase/workflow change has been applied by the review.** The current plan remains authoritative until a change-control decision accepts, rejects or modifies the proposed simplification package.
+The roadmap phase order remains unchanged, but subsequent change-control decisions have established a new **working SCHEME-002 candidate architecture** for final fashion synthesis. This is not a promoted OPERATIONAL_RULE and does not close P2.
 
 ## Phase status
 | Phase | Status | Notes |
 |---|---|---|
 | P0 Bootstrap | COMPLETE | governance/runtime bootstrap established |
 | P1 Legacy migration | COMPLETE | migration/audit complete |
-| P2 Empirical intake | IN PROGRESS | three selected trousers truth refs now explicitly role-defined; MASTER v1.4 active candidate; product/reference behavior still requires controlled testing |
-| P3 Fresh research | NOT STARTED | only narrow P2 blocker/product research performed |
+| P2 Empirical intake | IN PROGRESS | SCHEME-002 five-role synthesis architecture now active as working candidate; current trousers are being consolidated into persistent `@FASHION_PRODUCT`; product/reference behavior still requires controlled testing |
+| P3 Fresh research | NOT STARTED | only narrow P2 blocker/product/reference research performed |
 | P4 Contradiction audit | NOT STARTED | deferred |
 | P5 Controlled experiments | NOT STARTED | plans/candidates only |
 | P6 Knowledge synthesis | NOT STARTED | placeholders only |
 | P7 Runtime vNext | NOT STARTED | bootstrap runtime only |
 
-## Current accepted decisions
+## Current accepted working decisions
 - `DEC-20260826-001` — exact production surface = Magnific Spaces only.
 - `DEC-20260826-002` — low-value namespace edge cases are not a general blocker.
-- `DEC-20260826-003` — stable MASTER + shot-specific text in Image Generator local Prompt; no separate CURRENT_SHOT Text node.
+- `DEC-20260826-003` — stable MASTER + generator-local shot text for the earlier workflow track.
 - `DEC-20260826-004` — trousers/SKU fidelity is primary optimization/QC target.
-- `DEC-20260826-006` — active MASTER must explicitly describe the three selected trouser truth references with distinct authority roles; supersedes DEC-005 for active case-specific MASTER wording.
+- `DEC-20260826-006` — historical case-specific MASTER explicitly role-maps selected trouser truth refs.
+- `DEC-20260826-007` — SCHEME-002 uses five semantic authorities: `@FASHION_PRODUCT`, `@FASHION_CHARACTER`, `@FASHION_ENVIRONMENT`, `@FASHION_STYLE`, `@FASHION_POSE`.
+- `DEC-20260826-008` — `@FASHION_PRODUCT` is a persistent prepared authority; raw `@FPROD_SRC_*` references and the product-build prompt are temporary upstream preparation only.
 
-## Current empirical/product evidence
-- `OBS-20260826-007` — product/SKU priority #1.
-- `OBS-20260826-008` — high-leverage trouser invariants and known cuff failure.
-- `OBS-20260826-009` — user correction: the three supplied trouser images must be explicitly described in MASTER.
-- `PRODUCT_TRUTH_MANIFEST_TROUSERS_CASE_001_3REF` — current selected three-reference product basis.
+## Current SCHEME-002 working owner
+- `runtime/UNIVERSAL_SCHEME_WORKING_SET.md`
+- current final-synthesis MASTER: `06_PATTERNS/MASTER_FASHION_SYNTHESIS_FIVE_ROLE_V0_1_CANDIDATE.md`
 
-## Active MASTER candidate
-- `06_PATTERNS/MASTER_CONTINUOUS_ON_LOCATION_V1_4_THREE_TROUSER_REFS_CANDIDATE.md`
+### Five authorities
+- `@FASHION_PRODUCT` — product/SKU truth.
+- `@FASHION_CHARACTER` — person identity/body truth.
+- `@FASHION_ENVIRONMENT` — environment + lighting truth.
+- `@FASHION_STYLE` — photographic capture + all camera specification.
+- `@FASHION_POSE` — current pose/performance.
 
-Historical comparison:
-- v1.3 product-first generic-detail wording;
-- v1.2 generator-local-shot candidate;
-- v1.1 historical candidate.
+## Current FASHION_PRODUCT work
+The current black very-wide trousers are being consolidated upstream into one canonical persistent `@FASHION_PRODUCT` asset.
 
-## Active three-reference trouser truth
-- `@TROUSERS_FRONT` — primary global front identity, very-wide silhouette/proportions, waistband/front pocket structure and ordinary lower-leg drape.
-- `@TROUSERS_3Q` — complementary side/three-quarter silhouette, side-pocket geometry and ordinary cuff concealment.
-- `@TROUSERS_CUFF` — authoritative lower-cuff construction: separate attached cuff/band with much wider main trouser fabric above it; cuff may become clearly visible under tension/lift but is normally partly hidden by overhanging leg volume.
+Active temporary build artifact:
+- `04_EXPERIMENTS/FASHION_PRODUCT_TROUSERS_CASE_001_TEMP_BUILD.md`
 
-Additional stable constraints:
-- black very wide loose trousers;
-- elastic waistband with multiple parallel horizontal stitch/seam rows;
-- exactly two slightly angled side pockets;
+Current chosen case target:
+- one product-only horizontal triptych;
+- exact front / true 90-degree side / exact rear;
+- white neutral background;
+- realistic three-dimensional garment volume on an invisible form;
+- no visible person/mannequin/shoes/other clothing/environment;
+- same identical SKU across all three views.
+
+Important architecture boundary: the raw product references and their synthesis prompt do **not** remain in final SCHEME-002 synthesis after an accepted `@FASHION_PRODUCT` exists. They remain repository provenance only.
+
+This does not establish triptych as the universally optimal product-reference format; that remains UNKNOWN / experiment-required.
+
+## Current trousers product truth
+Empirical provenance includes `OBS-20260826-011`.
+
+Critical current-case constraints:
+- black very wide loose sports trousers;
+- extreme leg width/volume must not collapse into standard joggers;
+- elastic multi-channel waistband;
+- two side-entry/slightly angled pockets;
 - no back pockets;
-- no exposed drawstring/cord ends in ordinary series shots;
-- do not reinterpret lower finish as stereotypical outwardly gathered elastic jogger casing;
-- small side tab is non-gating.
-
-## Active workflow
-```text
-Visual truth images -> Image Generator / Reference
-MASTER Text -> resolved @MASTER mention
-
-Image Generator local Prompt:
-@MASTER
-КАДР
-<shot-specific text>
-```
-
-For v1.4 mention-treatment candidate, the three trouser image nodes are named/resolved as `@TROUSERS_FRONT`, `@TROUSERS_3Q`, `@TROUSERS_CUFF` while remaining physical Reference inputs.
+- **no drawstring or cord at all** and no related eyelets/grommets/tips;
+- separate plain lower cuff/band;
+- main leg is much wider than the cuff and normally hangs/blouses over it;
+- do not reinterpret the bottom as gathered jogger elastic;
+- small side tag is lower-priority product detail.
 
 ## Evidence boundary
-Explicit semantic role descriptions are now the user-required active candidate contract. This does **not** prove that resolved image mentions improve fidelity beyond physical Reference input; `EXP-003` remains required.
-
-No fixed optimal reference count/order is established. Exact current Nano Banana Pro Spaces Reference cap/settings remain UNKNOWN.
+- SCHEME-002 and the exact preparation formats are working architecture/candidates, not promoted operational rules.
+- No fixed optimal reference count/order is established.
+- Exact benefit of resolved image mentions vs physical Reference inputs remains UNKNOWN.
+- Exact general optimum of single product view vs triptych/contact-sheet remains UNKNOWN.
+- Exact current Nano Banana Pro Spaces Reference cap/settings remains UNKNOWN unless directly captured from the current UI.
 
 No new apparel SKU OPERATIONAL_RULE was promoted.
 
@@ -83,14 +88,15 @@ No new apparel SKU OPERATIONAL_RULE was promoted.
 - `EXP-003` — Reference-only vs Reference+resolved image mentions.
 - `EXP-004` — product truth role/pack behavior.
 - `EXP-005` — Reference order sensitivity.
-- `EXP-006` — prompt-contract framing.
+- `EXP-006` — product-preservation prompt contract.
 - `EXP-007` — separate refs vs contact sheet.
+- SCHEME-002 backlog in `runtime/UNIVERSAL_SCHEME_WORKING_SET.md`.
 
 ## Highest-value next task
-1. Implement the three trouser references as separate Magnific image nodes with the v1.4 role names/mentions.
-2. Physically connect them to Image Generator Reference with BASE/MODEL_ID/LOCATION subject to the exact current Spaces cap.
-3. Capture current Nano Banana Pro model tooltip/settings.
-4. Execute matched product-first tests; record rejects and winners.
+1. Generate the current trousers triptych from the temporary product-build layer.
+2. QC it against raw source truth; reject any SKU redesign.
+3. If it passes, name/use that accepted image as persistent `@FASHION_PRODUCT`.
+4. Continue preparation of the other SCHEME-002 authorities and execute matched exact-stack tests.
 
 ## Still required before P2 gate
 - representative successful/failed current cases;
