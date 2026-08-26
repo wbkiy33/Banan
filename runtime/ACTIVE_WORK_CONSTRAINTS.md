@@ -31,18 +31,24 @@ First-pass analysis must **not** immediately rewrite the prompt. It must:
 
 Only after this semantic analysis do user and assistant refine the intended behavior and assemble a new clean prompt.
 
-## U3 — Reference namespace for the new Space
+## U3 — Space-wide namespace
 
-All reference/input identifiers used anywhere in the new Magnific Space must be **globally unique within that Space**.
+All identifiers used anywhere in the new Magnific Space for nodes that may be addressed through `@...` must be **globally unique within that Space**.
+
+This includes at minimum:
+- image/reference inputs;
+- MASTER text nodes;
+- intermediate generated outputs when they are later reused as referenced inputs;
+- any other named node that can participate in resolved mention/binding.
 
 Requirements:
-- no two different reference roles may share the same name;
+- no two different roles/nodes may share the same addressable name;
 - names must be semantic, reusable, and content-neutral;
 - names must remain interpretable when schemes are viewed together in one Space;
 - a scheme must not rely on local naming collisions or on context to disambiguate two different inputs;
 - before finalizing a new scheme, check proposed names against names already assigned in this workstream.
 
-The exact naming convention may evolve while schemes are assembled, but global uniqueness is a fixed workstream requirement.
+Use a **scheme-specific prefix plus semantic role** when necessary to guarantee Space-wide uniqueness. The exact prefix convention may evolve while the first schemes are assembled; global uniqueness is fixed.
 
 ## U4 — Scheme prompt topology
 
@@ -83,7 +89,7 @@ For the scheme itself also define:
 5. **OPEN POINTS** — identify only ambiguities that materially affect the reusable scheme; mark nonessential gaps UNKNOWN instead of blocking work.
 6. **JOINT REFINEMENT** — refine intended behavior with the user.
 7. **CLEAN BUILD** — produce the new universal MASTER and the SHOT contract/example structure.
-8. **NAMESPACE CHECK** — ensure all reference names are globally unique in the new Space.
+8. **NAMESPACE CHECK** — ensure all addressable names are globally unique in the new Space.
 9. **UNIVERSALITY CHECK** — verify no current-case details leaked into the reusable contract.
 10. **TEST CANDIDATE** — treat the resulting prompt as a candidate until empirical use supports stronger status.
 
