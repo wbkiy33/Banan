@@ -132,3 +132,39 @@ CURRENT_SHOT:
 - Possible interpretation (INFERENCE, not observation): naming/binding semantics could contaminate prompt experiments if aliases are assumed to be inert labels when the surface instead treats them as dynamic node references. This is methodologically plausible but not yet proven for the suspected cross-Page/cross-Space cases.
 - Experiment candidate: zero/low-cost Magnific Spaces binding suite covering actual `@mention` insertion, source edit propagation, rename, duplicate names, delete/recreate, copy/paste, Page boundary, separate-Space boundary, and duplicated-Space relinking before image-quality experiments.
 - Related records: `00_SYSTEM/DECISIONS/DEC-20260826-001.md`; `03_RESEARCH/MAGNIFIC_SPACES_FOUNDATION_TEXT_REFERENCES_IMAGE_GENERATOR.md`; `06_PATTERNS/MASTER_CONTINUOUS_ON_LOCATION_V1_1_CANDIDATE.md`
+
+### OBS-20260826-005 — Image Generator exposes local shot-prompt surface
+
+- Status: captured
+- Provenance: direct current user report plus supplied current Magnific Spaces Image Generator screenshot on 2026-08-26
+- Surface: Magnific Spaces / Image Generator
+- Model: visible card shows Google Nano Banana-family selection; exact full model tooltip/settings still to be frozen separately
+- Task: simplify stable MASTER + per-shot composition
+- Inputs: current Image Generator card screenshot showing the local description field `Describe the image you want to generate...`
+- Prompt structure: user proposes keeping MASTER stable while writing the changing shot instructions directly in the Image Generator card rather than maintaining a separate CURRENT_SHOT Text node
+- Observation: the current Image Generator card visibly exposes a local prompt/description field and the user prefers evaluating a workflow where the per-shot request is authored there.
+- Repetition count / qualitative frequency: current UI observation; workflow preference stated once explicitly and then accepted as the architecture-to-test
+- Baseline/comparison: prior topology used a separate CURRENT_SHOT Text concept
+- Known confounders: exact prompt serialization and any merge semantics between a connected Prompt input and simultaneous local text are not documented
+- User confidence: explicit workflow preference / design decision
+- Possible interpretation (INFERENCE, not observation): composing one resolved MASTER mention plus local shot text in the generator may reduce workflow complexity without changing the intended stable-vs-variable semantic split.
+- Experiment candidate: matched comparison of generator-local shot composition vs historical separate-CURRENT_SHOT topology after exact Nano Banana Pro settings are frozen.
+- Related records: `00_SYSTEM/DECISIONS/DEC-20260826-003.md`; `06_PATTERNS/MASTER_CONTINUOUS_ON_LOCATION_V1_2_GENERATOR_SHOT_CANDIDATE.md`
+
+### OBS-20260826-006 — Referencing an image node by name inside MASTER creates a Magnific relation
+
+- Status: captured
+- Provenance: direct current user report during P2 on 2026-08-26
+- Surface: Magnific Spaces / Text MASTER
+- Model: not required for the UI observation; downstream model context is Nano Banana Pro
+- Task: determine whether visual reference nodes should also be dynamically referenced from MASTER text in addition to being connected to Image Generator Reference
+- Inputs: Text MASTER plus visual reference nodes such as BASE / MODEL_ID / LOCATION
+- Prompt structure: when the user manually authors the MASTER rather than merely pasting supplied prose, referring to a visual reference by its node name causes Magnific to establish a visible/dynamic relation to that node.
+- Observation: the user reports that naming/selecting a reference from within the MASTER text automatically establishes a connection/relation in the Space. This is consistent with Magnific's documented dynamic `@mention` mechanism, but the exact downstream data semantics for an image-node mention are not directly exposed by the UI observation.
+- Repetition count / qualitative frequency: described as normal current behavior; exact count not recorded
+- Baseline/comparison: no controlled comparison yet between Reference-port-only and Reference-port-plus-image-mentions
+- Known confounders: whether the action always uses a resolved `@mention` token; exact serialization of image-node mentions into the generator prompt; whether the image is passed as multimodal data, metadata/object reference, or another internal representation; whether the same image is also connected to the Image Generator `Reference` port
+- User confidence: direct current UI observation
+- Possible interpretation (INFERENCE, not observation): a resolved image mention may provide an explicit prompt-side association between a semantic role label and a concrete image node, but it is not yet established as equivalent to, required in addition to, or beneficial beyond the documented Image Generator `Reference` input.
+- Experiment candidate: compare (A) physical Reference inputs only, (B) the same physical Reference inputs plus resolved image-node mentions in MASTER, and optionally (C) resolved image-node mentions without Reference-port connections, under identical refs/shot/settings. Predefine QC for identity, garment/SKU role fidelity, location fidelity, shot compliance, and conflict/drift.
+- Related records: `03_RESEARCH/MAGNIFIC_SPACES_CORE_INTEGRATION_CONTRACT.md`; planned `EXP-20260826-003`.
