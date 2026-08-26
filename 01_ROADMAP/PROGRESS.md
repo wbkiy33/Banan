@@ -12,7 +12,7 @@ Current phase: `P2 Empirical intake`
 |---|---|---|
 | P0 Bootstrap | COMPLETE | governance/runtime bootstrap established |
 | P1 Legacy migration | COMPLETE | legacy freeze, audit, context extraction and refresh routing complete |
-| P2 Empirical intake | IN PROGRESS | Magnific workflow clarified; active MASTER v1.2 candidate exists; product-first trousers/SKU evidence map, QC and controlled experiment plans now captured |
+| P2 Empirical intake | IN PROGRESS | Magnific workflow clarified; active MASTER v1.2 candidate exists; product-first trousers/SKU evidence maps, QC and controlled experiment plans now captured |
 | P3 Fresh research | NOT STARTED | only narrow exact-surface/product research performed during P2 blocker/current-priority resolution |
 | P4 Contradiction audit | NOT STARTED | deferred |
 | P5 Controlled experiments | NOT STARTED | candidates/plans only; no product-fidelity generation experiment executed yet |
@@ -37,12 +37,14 @@ COMPLETE. No current vNext rule depends on uncatalogued legacy material; migrate
 - `EXP-20260826-003` — planned Reference-only vs Reference+image-mentions comparison;
 - `EXP-20260826-004` — planned product truth reference-role / pack-size comparison;
 - `EXP-20260826-005` — planned physical Reference-order sensitivity test;
-- `EXP-20260826-006` — planned compact vs explicit product-preservation prompt-contract test.
+- `EXP-20260826-006` — planned compact vs explicit product-preservation prompt-contract test;
+- `EXP-20260826-007` — planned separate product references vs same-information contact sheet comparison.
 
 ## Narrow product-first research captured during P2
 
-Record:
+Records:
 - `03_RESEARCH/NANO_BANANA_PRO_APPAREL_SKU_FIDELITY_20260826.md`
+- `03_RESEARCH/NANO_BANANA_PRO_PRODUCT_REFERENCE_PRESENTATION_20260826.md`
 
 Predefined QC:
 - `04_EXPERIMENTS/PRODUCT_FIRST_APPAREL_QC_V0_1.md`
@@ -50,6 +52,13 @@ Predefined QC:
 Current bounded findings:
 - physical Image Generator `Reference` is still the documented Spaces visual-guidance mechanism;
 - Google model-level docs support multi-image garment/person composition and explicit high-fidelity critical-detail preservation prompting;
+- Google Nano Banana Pro guidance explicitly recommends defining the semantic role of each uploaded reference;
+- Google multimodal guidance recommends indexing separate images when referring to them and using clear, non-blurry, high-resolution source images;
+- higher image-processing resolution improves identification of small/intricate details on Google model surfaces, but this control is not documented as exposed in Magnific Spaces;
+- separate clear high-resolution product refs with prompt-side role assignment are therefore the strongest current **hypothesis-to-test**, not a promoted rule;
+- no reviewed official source establishes a dense multi-panel garment contact sheet as the preferred SKU-fidelity representation;
+- a contact sheet remains one image input and plausibly reduces per-detail salience/effective area; this is INFERENCE requiring `EXP-007`;
+- prompt-side image labels/indexes have official evidence; embedded visual labels inside a contact sheet remain UNKNOWN;
 - alternate product views/detail crops are supported as truth-documentation roles but are not yet proven optimal Nano Banana Pro inputs;
 - fit/drape and pose-dependent folds must be evaluated separately from stable garment construction/SKU identity;
 - no fixed optimum reference count is established;
@@ -101,9 +110,10 @@ Historical comparison:
 Continue with **Nano Banana Pro product/SKU fidelity** using the current trousers case:
 1. obtain/review authoritative trousers/SKU truth references and build the product truth manifest without inventing details;
 2. capture the exact current Nano Banana Pro Spaces model tooltip/inspector and Reference cap/settings;
-3. run product-first reference-role/pack experiment `EXP-20260826-004` with predefined QC;
-4. then run `EXP-20260826-003` for Reference-only vs Reference+resolved mentions on a fixed product pack;
-5. test order sensitivity (`EXP-005`) and prompt-contract framing (`EXP-006`) only as separate controlled variables.
+3. choose the smallest non-redundant product truth set from actual evidence;
+4. run `EXP-20260826-004` for product reference-role/pack behavior and `EXP-20260826-007` for separate refs vs contact sheet without mixing variables;
+5. then run `EXP-20260826-003` for Reference-only vs Reference+resolved mentions on a fixed product pack;
+6. test order sensitivity (`EXP-005`) and prompt-contract framing (`EXP-006`) only as separate controlled variables.
 
 Do not rewrite MASTER v1.2 from research hypotheses before matched evidence.
 
@@ -111,6 +121,7 @@ Do not rewrite MASTER v1.2 from research hypotheses before matched evidence.
 
 - representative successful/failed current cases;
 - reference-count/reference-role behavior from actual product tests;
+- separate-vs-contact-sheet behavior under actual SKU QC;
 - sequential degradation cases/counterexamples;
 - apparel transfer successes/failures;
 - current confirmation/correction of relevant legacy flow;
