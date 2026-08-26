@@ -19,6 +19,7 @@
 - `00_SYSTEM/DECISIONS/DEC-20260826-006.md` — three selected trouser refs explicitly role-described in historical case-specific MASTER
 - `00_SYSTEM/DECISIONS/DEC-20260826-007.md` — SCHEME-002 five-role fashion synthesis architecture
 - `00_SYSTEM/DECISIONS/DEC-20260826-008.md` — `@FASHION_PRODUCT` is persistent; raw product refs + build prompt are temporary upstream preparation
+- `00_SYSTEM/DECISIONS/DEC-20260826-009.md` — `@FASHION_CHARACTER` is persistent; raw person refs + triptych build prompt are temporary upstream preparation
 
 ## Roadmap
 - `01_ROADMAP/MASTER_PLAN.md`
@@ -50,6 +51,10 @@
 - current target asset: one product-only front / true-side / rear triptych on white with realistic 3D invisible-form volume
 - `06_PATTERNS/FASHION_PRODUCT_PREP_TROUSERS_V0_1_CANDIDATE.md` — historical preparation draft; active classification superseded by DEC-008
 - `06_PATTERNS/TROUSERS_GHOST_MANNEQUIN_TRIPTYCH_V0_1_CANDIDATE.md` — historical/misclassified preparation draft; active classification superseded by DEC-008
+
+### Current FASHION_CHARACTER build
+- `06_PATTERNS/FASHION_CHARACTER_TRIPTYCH_BUILD_TEMP.md` — **active temporary upstream build instruction**; output becomes persistent `@FASHION_CHARACTER` only after identity/body source-QC
+- current target asset: one front / true-side / rear full-body character triptych on neutral studio background with neutral close-fitting non-authoritative base clothing
 
 ## Product/SKU fidelity evidence / experiments
 - `03_RESEARCH/NANO_BANANA_PRO_APPAREL_SKU_FIDELITY_20260826.md`
