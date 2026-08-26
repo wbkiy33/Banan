@@ -5,6 +5,13 @@
 ## Overall
 Current phase: `P2 Empirical intake`
 
+## Architecture review — 2026-08-26
+A user-requested architecture review identified material execution-complexity risks: oversized/redundant startup context, duplicated mutable state with observed drift, case-specific state leaking into governance/runtime, split decision namespace, prompt-version proliferation, and a mismatch between the strict P2→P5 waterfall and the iterative evidence process already occurring.
+
+Review record: `00_SYSTEM/ARCHITECTURE_REVIEW_20260826.md`.
+
+**No architecture/phase/workflow change has been applied by the review.** The current plan remains authoritative until a change-control decision accepts, rejects or modifies the proposed simplification package.
+
 ## Phase status
 | Phase | Status | Notes |
 |---|---|---|
