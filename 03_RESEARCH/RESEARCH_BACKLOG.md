@@ -33,8 +33,19 @@ Assistant, Upscaler, Video Generator, List and other nodes remain orientation-on
 ## RQ-002 — Nano Banana Pro reference semantics
 What is officially documented about number/roles of references, preservation, identity consistency and edit/generate behavior, while keeping Magnific Spaces, standalone Magnific Image Generator, Magnific API and Google surfaces distinct?
 
+### Current bounded findings — 2026-08-26
+- Google identifies `gemini-3-pro-image` as Nano Banana Pro and positions it for professional asset production/high-fidelity product mockups.
+- Google documents up to 14 total image references for Gemini 3 image models and separately lists Gemini 3 Pro Image with up to 6 object images for high-fidelity inclusion, up to 5 character images, and up to 3 style references; the same guide's limitation text says 5 images with high fidelity, creating an internal documentation ambiguity.
+- Google demonstrates explicit ordinal role wording (`first image`, `second image`) in a garment+person fashion composition example.
+- This model/API evidence does not establish Magnific Spaces physical Reference ordering or role metadata.
+- Magnific standalone advertises up to 14, Magnific API caps `reference_images` at 3, Magnific vendor guidance recommends no more than 3, and Spaces exact cap remains account-tooltip-specific.
+
+**Status:** unresolved for exact Spaces optimum/order; experiments required.
+
 ## RQ-003 — Prompt framing
 Does evidence support a practical distinction between imperative operation framing and target-state/relational description for reference-conditioned tasks?
+
+Current product-specific subquestion: compact preserve/change-only wording vs explicit critical-invariant wording vs targeted anti-redesign clauses. Planned `EXP-20260826-006`.
 
 ## RQ-004 — Sequential degradation
 What evidence exists for degradation across repeated generative edits/resynthesis, and what variables confound the user's observed “plastic” effect?
@@ -42,8 +53,35 @@ What evidence exists for degradation across repeated generative edits/resynthesi
 ## RQ-005 — Trusted anchors and branching
 When does branching from a trusted source outperform linear reuse of generated outputs?
 
-## RQ-006 — Apparel SKU fidelity
-Which visual/reference/prompt practices best preserve construction, material, color, logos, seams and fit?
+## RQ-006 — Apparel SKU fidelity — ACTIVE PRODUCT-FIRST TRACK
+Which visual/reference/prompt practices best preserve construction, material, color/pattern, seams, fit and other product-defining details without redesign?
+
+### Current evidence map
+See `03_RESEARCH/NANO_BANANA_PRO_APPAREL_SKU_FIDELITY_20260826.md`.
+
+Current bounded conclusions:
+- physical Image Generator `Reference` remains the documented Spaces visual-guidance mechanism;
+- model-level Google evidence supports separate garment/person inputs and detailed critical-feature preservation prompting;
+- alternate product views and close-ups are supported as truth-documentation methods, not yet as proven Nano Banana Pro optimum inputs;
+- multi-view garment research supports complementary topology/seam information across views, but cannot set a Nano Banana Pro view count;
+- VTON research supports separating garment identity/detail preservation, garment shape and pose-dependent deformation in QC;
+- fit/drape must be separated from exact fold copying because deformation depends on body/pose;
+- fixed optimum reference count remains UNKNOWN;
+- resolved image mentions vs physical Reference remains experiment-required;
+- physical Reference order in Spaces remains UNKNOWN.
+
+### Planned controlled experiments
+- `EXP-20260826-004_PRODUCT_TRUTH_REFERENCE_PACK_PLAN.md` — product reference roles and marginal pack-size/conflict;
+- `EXP-20260826-003_IMAGE_MENTION_VS_REFERENCE_PORT_PLAN.md` — Reference only vs Reference + resolved image mentions;
+- `EXP-20260826-005_REFERENCE_ORDER_SENSITIVITY_PLAN.md` — physical Reference order;
+- `EXP-20260826-006_PRODUCT_PRESERVATION_PROMPT_CONTRACT_PLAN.md` — compact vs explicit critical-invariant preservation contract.
+
+Primary QC:
+- `04_EXPERIMENTS/PRODUCT_FIRST_APPAREL_QC_V0_1.md`.
+
+### Immediate blockers before generation
+- actual authoritative trousers/SKU refs and truth manifest;
+- current Nano Banana Pro Spaces tooltip/inspector settings and exact Reference cap.
 
 ## RQ-007 — Photography continuity
 How should lens/light/capture continuity be represented without unnecessarily locking pose/background?
@@ -80,6 +118,7 @@ Current known cross-surface example requiring strict separation:
 - public Magnific product/Image Generator presentation: up to 14 references for Nano Banana Pro;
 - Magnific API: maximum 3 `reference_images`;
 - official Magnific use-case article: recommendation to use no more than 3 for best results;
+- Google model-level docs: up to 14 total, with ambiguous 5-vs-6 high-fidelity wording/categories;
 - exact Magnific Spaces Nano Banana Pro max: still UNKNOWN pending current model-selector feature tag.
 
 Legacy claim IDs: NBP-001, NBP-008, NBP-009, NBP-011, NBP-016, NBP-022.
@@ -92,7 +131,10 @@ Investigate evidence for, without presuming a fixed optimum:
 - explicit preserve/change-only/anti-redesign language;
 - single dominant change vs multiple simultaneous transformations;
 - whether reference count has a task-specific sweet spot in the exact stack;
-- candidate QC dimensions: logo, seam, hardware, fabric/melange, trim, cuffs/hem, hood volume, fit/taper.
+- product truth manifest and critical invariant weighting;
+- conditional QC for pockets, seams/panels/stitching, waistband/closures/hardware, material, fit and other verified SKU-defining details.
+
+Current next step is controlled testing from the new evidence map, not further speculative prompt rewriting.
 
 Legacy claim IDs: POL-009, NBP-010, NBP-012, NBP-017, NBP-020, REF-001, REF-002, REF-003, REF-008.
 
