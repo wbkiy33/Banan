@@ -10,6 +10,11 @@ A user-requested architecture review identified material execution-complexity ri
 
 The roadmap phase order remains unchanged, but subsequent change-control decisions have established a new **working SCHEME-002 candidate architecture** for final fashion synthesis. This is not a promoted OPERATIONAL_RULE and does not close P2.
 
+## Architecture simplification proposal — 2026-08-26
+`DEC-20260826-010` is **PROPOSED**, not accepted or implemented. It proposes hot-layer compression, one mutable owner per current-state type, a dedicated production-case layer, and startup reduction to at most three small routing/state files. The proposal was opened after continued post-review state drift confirmed that new chats can reconstruct obsolete or mixed current state even when they read repository files correctly.
+
+No migration is applied by this proposal alone.
+
 ## Phase status
 | Phase | Status | Notes |
 |---|---|---|
@@ -30,6 +35,7 @@ The roadmap phase order remains unchanged, but subsequent change-control decisio
 - `DEC-20260826-006` — historical case-specific MASTER explicitly role-maps selected trouser truth refs.
 - `DEC-20260826-007` — SCHEME-002 uses five semantic authorities: `@FASHION_PRODUCT`, `@FASHION_CHARACTER`, `@FASHION_ENVIRONMENT`, `@FASHION_STYLE`, `@FASHION_POSE`.
 - `DEC-20260826-008` — `@FASHION_PRODUCT` is a persistent prepared authority; raw `@FPROD_SRC_*` references and the product-build prompt are temporary upstream preparation only.
+- `DEC-20260826-009` — `@FASHION_CHARACTER` is a persistent prepared authority; raw person references and the character-build prompt are temporary upstream preparation only.
 
 ## Current SCHEME-002 working owner
 - `runtime/UNIVERSAL_SCHEME_WORKING_SET.md`
