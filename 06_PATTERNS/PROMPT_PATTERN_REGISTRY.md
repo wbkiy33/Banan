@@ -2,7 +2,8 @@
 
 | Pattern | Status | Scope | Evidence |
 |---|---|---|---|
-| MASTER + CURRENT SHOT | candidate | continuous photo series / multi-ref | pending P2/P5 |
+| MASTER + CURRENT SHOT | candidate | continuous photo series / multi-ref | direct current `OBS-20260826-003`; intermittent usefulness reported; P5 validation pending |
+| MASTER Continuous On-Location v1.1 | candidate | same scope; minimally corrected contract | derived from `OBS-20260826-003` + P2 structural analysis; no comparative result yet |
 
 Allowed statuses: candidate / working / validated / deprecated.
 
