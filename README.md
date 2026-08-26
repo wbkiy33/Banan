@@ -4,11 +4,13 @@ Banan is a versioned knowledge and experimentation repository for high-fidelity 
 
 ## Current operating scope
 
-As of 2026-08-25, the active production stack is:
-- Freepik Spaces
-- Nano Banana Pro
-- apparel visuals
-- high-fidelity preservation of garment/SKU identity, person identity, photographic continuity, and reusable production workflows
+As of 2026-08-26, the active production stack is:
+- **Magnific Spaces only** (current name of the former Freepik Spaces surface);
+- Nano Banana Pro through the Spaces Image Generator;
+- apparel visuals;
+- high-fidelity preservation of garment/SKU identity, person identity, photographic continuity, and reusable production workflows.
+
+Standalone Magnific Image Generator, Magnific API, and other Magnific surfaces are adjacent research surfaces, not substitutes for exact Magnific Spaces behavior. Surface-specific limits and semantics must not be transferred without evidence.
 
 The repository name is intentionally model-agnostic. The current scope is not.
 
@@ -49,8 +51,8 @@ Deprecated material remains traceable in `legacy/` or is marked `DEPRECATED`; it
 
 `P0 Repository bootstrap` and `P1 Legacy freeze and migration` are complete.
 
-The nine available legacy files have been frozen and audited at consequential claim level; missing legacy references have explicit recovery decisions; useful legacy production observations are separated into the empirical layer as `needs-retest`; stale external claims are routed to P3 rather than inherited as current truth.
-
 Current phase: `P2 Empirical intake`.
 
-P2 requires direct current production evidence from the user. Legacy-derived observations are provenance, not substitutes for reconfirming current practice.
+A foundational Magnific Spaces semantics blocker is active under `DEC-20260826-001`: before prompt-quality experiments, establish Text-node `@mention` binding/naming scope, visual Reference-input semantics, and the exact Nano Banana Pro Image Generator feature surface in the user's current Spaces UI. See `03_RESEARCH/MAGNIFIC_SPACES_FOUNDATION_TEXT_REFERENCES_IMAGE_GENERATOR.md`.
+
+P2 direct production evidence is being captured separately from causal interpretation. Legacy-derived observations remain provenance, not substitutes for current practice.
