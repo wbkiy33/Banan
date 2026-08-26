@@ -10,10 +10,12 @@
 - authority hierarchy;
 - current workflow architecture;
 - reference policy;
-- prompt contract;
+- durable reusable/system prompt contract or reference semantics;
 - runtime rule;
 - supported model/surface;
-- критерии QC.
+- критерии QC или promotion.
+
+Обычная case-specific правка prompt wording, текущего SKU/person/location/pose/view set или другого mutable production content **не требует system DEC**, пока она не меняет durable workflow architecture, reference policy, reusable prompt contract, runtime/QC contract или promotion criteria. Такие изменения фиксируются в canonical `cases/<CASE_ID>/CASE.md`, соответствующем case artifact/log и Git history. Это уточнение реализует `DEC-20260826-010`.
 
 ## Формат решения
 
