@@ -1,44 +1,59 @@
 # WORKING_PROTOCOL
 
-**Status:** authoritative
+**Status:** authoritative  
+**Updated:** 2026-08-26
 
-## Главный принцип
+## Startup
+Every new session starts with only:
+1. `01_ROADMAP/PROGRESS.md`;
+2. `runtime/PROJECT_CARD.md`;
+3. `runtime/SOURCE_INDEX.md`.
 
-Каждая новая сессия сначала читает `runtime/PROJECT_CARD.md` и `runtime/SOURCE_INDEX.md`, затем подключает только необходимый контур.
+Then load only the contour routed by the actual task.
 
-## Intake protocol
+## Single-owner rule
+Mutable state must have one canonical owner:
+- phase/gate -> `PROGRESS.md`;
+- compact project state -> `PROJECT_CARD.md`;
+- current case truth -> `cases/<CASE_ID>/CASE.md`;
+- routing -> `SOURCE_INDEX.md`.
 
-Когда пользователь сообщает опыт:
-1. не спорить с observation как с фактом наблюдения;
-2. не превращать observation в causal claim;
-3. записать его в `02_EMPIRICAL/INBOX.md` или структурированный observation record;
-4. извлечь условия, inputs, результат, failure/success, повторяемость, возможные confounders;
-5. при необходимости сформировать hypothesis или experiment candidate.
+Do not copy the same mutable truth into README, decisions, runtime snapshots, research backlogs and prompt registries.
 
-## Research protocol
+## Object-role separation
+Route these separately:
+- case input/requirement -> `cases/<CASE_ID>/`;
+- observed production behavior -> `02_EMPIRICAL/`;
+- external fact/source -> `03_RESEARCH/`;
+- hypothesis/test/result -> `04_EXPERIMENTS/`;
+- promoted reusable knowledge -> `05_KNOWLEDGE/`;
+- reusable non-authoritative candidate pattern -> `06_PATTERNS/`.
 
-При research:
-1. сначала official current sources;
-2. фиксировать exact surface/model/date;
-3. различать hard limit, documented capability, vendor recommendation и inference;
-4. сохранять source record до синтеза;
-5. stale claim не переносить в runtime без refresh.
+A user requirement or supplied product truth is not automatically a USER_OBSERVATION about model behavior.
 
-## Experiment protocol
+## Intake
+When the user reports actual experience, preserve the observation separately from explanations. Capture relevant conditions, inputs, outcome, repeatability/counterexamples and confounders. Missing noncritical fields become UNKNOWN.
 
-Менять одну главную переменную на family тестов. Не делать вывод по эстетическому впечатлению без заранее заданного QC. Winner ≠ causal proof.
+## Research
+Prefer current official exact-surface sources. Record surface/model/date/scope and distinguish hard limits, documented capability, vendor recommendation and inference.
 
-## Knowledge update protocol
+## Experiments
+Define the question and QC before judging. Control relevant inputs and vary one principal factor per family where practical. One attractive winner is not causal proof.
 
-Любое изменение current rule:
-- evidence → synthesis → decision → knowledge → runtime;
-- причина изменения записывается;
-- старое правило получает DEPRECATED, если оно было current.
+## Knowledge / promotion
+Promote only through `AUTHORITY_AND_EVIDENCE.md`. Deprecated current rules remain traceable.
+
+## New-file gate
+Before creating a durable file, answer:
+1. What unique object/question does this file own?
+2. Why can an existing canonical owner not hold it?
+3. Is it current state, case input, evidence, experiment, synthesis, reusable pattern or history?
+4. Must it be hot by default?
+
+If the proposed file would be another snapshot of current state or another near-identical working prompt version, update the canonical owner or use Git history/logging instead.
 
 ## Context discipline
-
-Не загружать весь repository в один active context. Runtime должен быть маленьким. Research и legacy подключаются только по запросу задачи.
+Evidence archives may be large; active context must stay small. Research, experiments, governance detail, historical candidates and legacy are cold by default.
 
 ## Repository-first rule
-
-Если в ходе чата появляется новая долговременно полезная информация, она должна получить место в репозитории до того, как чат станет единственным её владельцем.
+Durably useful results must be persisted in the correct canonical layer in the same working cycle. A chat must not become their sole owner.
