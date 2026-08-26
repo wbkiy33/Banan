@@ -113,3 +113,22 @@ No pasted-background appearance, no synthetic or plastic skin, no waxy fabric, n
 CURRENT_SHOT:
 [connect separate CURRENT_SHOT text node here]
 ```
+
+### OBS-20260826-004 — Current production surface is Magnific Spaces; namespace/binding semantics are a suspected foundational confounder
+
+- Status: captured
+- Provenance: direct current user report plus user-supplied current Magnific Spaces screenshot during P2 on 2026-08-26
+- Surface: Magnific Spaces; user states this is the exclusive current production surface
+- Model: Nano Banana Pro remains the current image-model context; exact Image Generator feature tags/settings in the user's current Space have not yet been captured
+- Task: establish exact technical workflow semantics before continuing prompt-quality experiments
+- Inputs: current node-picker screenshot; user's description of independent Text blocks and concern about name/link behavior
+- Prompt structure: current candidate architecture uses independent MASTER and CURRENT_SHOT Text concepts plus visual references; exact physical/dynamic composition mechanism is under investigation
+- Observation: user reports that Text blocks in the current workflow should remain independent. The user asks whether a Text node named `CURRENT_SHOT` can be referenced inside MASTER as `@CURRENT_SHOT` and reports a persistent suspicion that node names may participate in links within a Space or possibly across Spaces. The user considers this important enough to investigate before continuing naming standards or prompt experiments.
+- UI observation from supplied screenshot: the visible current node picker includes `Text`, `Image Generator`, `Video Generator`, `Assistant`, `Image Upscaler`, `List`, and under Media at least `Add Creation`, `Upload`, `Assets`, `Stock`. This is a view of the user's current account/UI and is not evidence that the visible list is exhaustive.
+- Repetition count / qualitative frequency: concern is persistent according to the user; exact previously observed rename/duplicate/cross-Space events are not yet documented
+- Baseline/comparison: no controlled namespace/binding test has yet been run
+- Known confounders: undocumented UI behavior; possible differences between literal text `@NAME` and an actual UI-resolved mention token; Page vs Space scope; duplicate/copy behavior; model prompt interpretation vs Spaces workflow binding; rebrand-era UI rollout differences
+- User confidence: strong suspicion/priority judgment; not presented as established causal fact
+- Possible interpretation (INFERENCE, not observation): naming/binding semantics could contaminate prompt experiments if aliases are assumed to be inert labels when the surface instead treats them as dynamic node references. This is methodologically plausible but not yet proven for the suspected cross-Page/cross-Space cases.
+- Experiment candidate: zero/low-cost Magnific Spaces binding suite covering actual `@mention` insertion, source edit propagation, rename, duplicate names, delete/recreate, copy/paste, Page boundary, separate-Space boundary, and duplicated-Space relinking before image-quality experiments.
+- Related records: `00_SYSTEM/DECISIONS/DEC-20260826-001.md`; `03_RESEARCH/MAGNIFIC_SPACES_FOUNDATION_TEXT_REFERENCES_IMAGE_GENERATOR.md`; `06_PATTERNS/MASTER_CONTINUOUS_ON_LOCATION_V1_1_CANDIDATE.md`
