@@ -89,6 +89,8 @@ Detailed record: `04_EXPERIMENTS/EXP-20260826-001_MAGNIFIC_TEXT_MENTION_RENAME.m
 
 ## MS-BIND-003 — Duplicate-name resolution
 
+**Status:** PARTIAL RESULT 2026-08-26. Standard Duplicate auto-disambiguation confirmed; exact duplicate-name/manual rename behavior remains open.
+
 **Question:** are exact duplicate visible node names allowed and how does the mention picker resolve them?
 
 **Variable:** presence of same-name candidate.
@@ -99,6 +101,15 @@ Procedure:
 3. Attempt to rename duplicate to exact original name if UI permits.
 4. In a fresh Text node type `@` and search that name.
 5. Record candidate list/disambiguation.
+
+Observed so far:
+- duplicating `CURRENT_4822` left the original name unchanged;
+- duplicate was automatically named `CURRENT_4822 #2`;
+- existing mention in `MASTER_T7319` remained visibly `@CURRENT_4822` and did not visibly switch to the duplicate;
+- therefore standard Duplicate avoids immediate identical visible names in this tested case;
+- whether exact duplicate names are prohibited or merely avoided automatically is still UNKNOWN.
+
+Detailed record: `04_EXPERIMENTS/EXP-20260826-002_MAGNIFIC_TEXT_DUPLICATE_NAMING.md`.
 
 ## MS-BIND-004 — Delete/recreate same name
 
