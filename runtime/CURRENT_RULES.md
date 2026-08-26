@@ -1,14 +1,15 @@
-# CURRENT_RULES — BOOTSTRAP
+# CURRENT_RULES — DEPRECATED BOOTSTRAP SNAPSHOT
 
-Only governance-level rules are current at this stage:
+**Status:** DEPRECATED as current-state source after `DEC-20260826-010`.
 
-1. Repository is durable source of truth; chats are working surfaces.
-2. Do not conflate fact, observation, inference, hypothesis and operational rule.
-3. Do not silently promote legacy content.
-4. Current operating scope is Freepik Spaces + Nano Banana Pro + apparel until explicitly changed.
-5. SKU-specific properties require actual visual/spec sources.
-6. Fresh model/UI claims require current official verification or explicit UNKNOWN status.
-7. Runtime stays minimal and derived from evidence-backed knowledge.
-8. MASTER + CURRENT SHOT is a candidate pattern, not yet a universal rule.
-9. Sequential degradation is a reported observation awaiting formal intake/causal testing.
-10. Old mandatory lock sequence is not current vNext authority until revalidated.
+This file is retained only as a traceable bootstrap artifact until P7 replaces it with evidence-promoted production runtime rules.
+
+Do not use its old contents as current truth.
+
+Current routing:
+- phase -> `01_ROADMAP/PROGRESS.md`
+- project state -> `runtime/PROJECT_CARD.md`
+- current case -> `cases/FASHION_CASE_001/CASE.md`
+- promoted knowledge -> `05_KNOWLEDGE/` when applicable
+
+P7 remains responsible for generating a new `CURRENT_RULES.md` only from promoted knowledge.
