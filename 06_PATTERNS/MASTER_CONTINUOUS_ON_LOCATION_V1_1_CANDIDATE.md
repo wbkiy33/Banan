@@ -1,35 +1,38 @@
 # MASTER v1.1 CANDIDATE — Continuous On-Location Fashion Photoshoot
 
-**Status:** HISTORICAL CANDIDATE / superseded for Magnific integration design by v1.2 / not validated  
+**Status:** ACTIVE CANDIDATE / not validated  
 **Created:** 2026-08-26  
 **Source:** `OBS-20260826-003` + `02_EMPIRICAL/P2_MASTER_PROMPT_ANALYSIS.md`  
-**Current surface:** Magnific Spaces + Nano Banana Pro; continuous on-location apparel fashion-photo series  
+**Exact surface:** Magnific Spaces + Nano Banana Pro  
 **Evidence class:** reusable prompt pattern candidate; effectiveness remains HYPOTHESIS pending matched tests
 
-## Surface integration notice — updated 2026-08-26
+## Current Magnific integration — corrected 2026-08-26
 
-Per `DEC-20260826-001` and subsequent Magnific Spaces binding tests, this version is retained for provenance but is no longer the preferred integration candidate.
+Per `DEC-20260826-002`, v1.1 remains the active MASTER candidate. The prior attempt to supersede it with v1.2 was premature.
 
-Two technical assumptions in v1.1 remain unvalidated:
-- model-facing aliases `@BASE`, `@MODEL_ID`, `@LOCATION` were written as if `@` were neutral prompt notation, while Magnific uses `@mention` as an actual node-binding mechanism;
-- the final `[connect separate CURRENT_SHOT text node here]` placeholder did not accurately describe Magnific Text composition.
+Current technically supported topology:
 
-The current Magnific-safe candidate is:
-- `06_PATTERNS/MASTER_CONTINUOUS_ON_LOCATION_V1_2_MAGNIFIC_SAFE_CANDIDATE.md`
+```text
+CURRENT_SHOT Text
+        │
+        │ actual UI-resolved @mention inside MASTER
+        ▼
+MASTER Text
+        │
+        │ Text output
+        ▼
+Image Generator: Prompt
 
-v1.2 removes pseudo-alias dependence for visual references and uses an actual UI-resolved Text-node mention for CURRENT_SHOT. This supersession is an integration-design correction, **not evidence that v1.2 produces better images**.
+BASE / outfit-body image source(s) ─┐
+MODEL_ID image source(s) ────────────┼──> Image Generator: Reference
+LOCATION image source(s) ────────────┘
+```
 
-## Design intent
+Only one integration correction is made to the prompt contract now: the historical CURRENT_SHOT placeholder is replaced in actual Magnific usage by a **real UI-resolved mention token** to the intended CURRENT_SHOT Text node.
 
-This was the first minimally corrected revision of the user's working MASTER. It preserved the original architecture:
-- one shared continuous-photoshoot world premise;
-- three role-separated references;
-- explicit authority priority;
-- stable MASTER + variable CURRENT_SHOT;
-- explicit non-locking of source composition;
-- physical/photographic realism constraints.
+Do **not** remove or reinterpret `@BASE`, `@MODEL_ID`, `@LOCATION` merely because Magnific also uses `@mention` syntax. Their model-facing effectiveness remains an unresolved prompt/reference-role question to test under the physical Reference topology; no evidence currently shows that removing them is better.
 
-## Historical candidate prompt
+## Candidate prompt
 
 ```text
 MASTER — Continuous On-Location Fashion Photoshoot v1.1
@@ -66,11 +69,21 @@ Avoid compositing artifacts: no pasted-background appearance and no physically i
 Avoid synthetic rendering artifacts: no plastic or over-smoothed skin, no waxy fabric, no AI-enhancement texture and no artificial microdetail.
 Preserve continuity: no unexplained wardrobe changes, no garment redesign, no body-proportion drift, no identity drift and no unsupported redesign of the location.
 
-CURRENT_SHOT:
-[connect separate CURRENT_SHOT text node here]
+CURRENT_SHOT
+
+[ACTUAL UI-RESOLVED MENTION TOKEN TO THE INTENDED CURRENT_SHOT TEXT NODE]
 ```
 
-## Key analytical changes from supplied MASTER
+## Magnific implementation note
+
+The final bracketed line above is repository notation only. In the actual Magnific MASTER Text node:
+1. type `@`;
+2. select the intended CURRENT_SHOT Text node from the picker;
+3. keep the resulting resolved mention token in that position.
+
+Do not paste the bracketed documentation text into Magnific.
+
+## Key analytical changes from the user's supplied MASTER
 
 1. `overall styling` narrowed so BASE does not compete with MODEL_ID for head/hair identity.
 2. Skin authority clarified: MODEL_ID owns intrinsic person/skin identity; reference lighting/color cast is not copied.
@@ -85,4 +98,4 @@ CURRENT_SHOT:
 
 ## Validation status
 
-No performance promotion. Historical v1.1 may remain useful as a matched comparison condition, but current Magnific integration work should use v1.2 as the safer test candidate.
+No performance promotion. Next technical prerequisite is to capture the exact Nano Banana Pro model feature tags/settings in the user's Magnific Spaces UI, then test visual-reference role binding and matched MASTER outcomes under a frozen topology.
