@@ -37,7 +37,8 @@ Boundaries:
 **Status:** MASTER v0.1 WORKING CANDIDATE; not validated or promoted.  
 **Current MASTER:** `06_PATTERNS/MASTER_FASHION_SYNTHESIS_FIVE_ROLE_V0_1_CANDIDATE.md`  
 **Architecture decision:** `00_SYSTEM/DECISIONS/DEC-20260826-007.md`  
-**Official reference-role research:** `03_RESEARCH/NANO_BANANA_PRO_OFFICIAL_REFERENCE_ROLE_GUIDANCE_20260826.md`
+**Official reference-role research:** `03_RESEARCH/NANO_BANANA_PRO_OFFICIAL_REFERENCE_ROLE_GUIDANCE_20260826.md`  
+**Current image-reference preparation spec:** `03_RESEARCH/FASHION_REFERENCE_IMAGE_PREPARATION_SPEC_V0_1.md`
 
 ### Task invariant
 Create one new highly detailed professional photorealistic fashion photograph of the exact intended character wearing the exact intended apparel product, in the exact intended environment and its lighting, captured according to the intended photographic/camera style and intended pose.
@@ -119,3 +120,4 @@ Exact nested/resolved Text-reference propagation versus direct generator mention
 9. Exact Spaces reference-budget effects.
 10. Nested MASTER relations vs direct generator mentions.
 11. Whether ideal PRODUCT alone is enough or SKU-critical details still need explicit product-specific text, per official high-fidelity guidance.
+12. Single coherent reference image vs multi-view/contact-sheet preparation where one role needs broader truth coverage.
