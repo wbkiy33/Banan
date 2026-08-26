@@ -1,80 +1,92 @@
-# PROJECT_CARD — REBUILD BOOTSTRAP
+# PROJECT_CARD — REBUILD RUNTIME
 
-**Version:** vNext-rebuild-0.5  
+**Version:** vNext-rebuild-0.6  
 **Date:** 2026-08-26  
 **Status:** temporary rebuild runtime; not final production runtime
 
 ## Mission
 
-Complete the controlled rebuild of the user's generative-image knowledge system around `wbkiy33/Banan` as the sole durable source of project truth.
+Complete the controlled rebuild of `wbkiy33/Banan` with Git as the durable source of truth.
 
-## Current active scope
-- **Magnific Spaces only** (formerly Freepik Spaces) as the exact production surface;
-- Nano Banana Pro through the Spaces Image Generator;
-- apparel/high-fidelity visual production;
+## Current scope
+- **Magnific Spaces only** as the exact production surface;
+- Nano Banana Pro through Spaces Image Generator;
+- apparel high-fidelity;
 - garment/SKU identity preservation;
-- person/identity continuity;
-- photographic continuity;
+- person identity continuity;
+- location/photographic continuity;
 - reproducible workflows.
 
-Standalone Magnific Image Generator, Magnific API and other Magnific surfaces are adjacent evidence surfaces only. Their limits/controls/reference semantics are not exact Spaces facts unless independently verified for Spaces.
-
-The repository name is model-agnostic, but expansion beyond the current stack requires a recorded decision. Current exact-surface update is governed by `DEC-20260826-001`.
-
-## Repository capability contract
-
-The rebuild Project has direct read/write repository-management capability for `wbkiy33/Banan`, equivalent to the bootstrap environment. It must actively persist durable evidence, decisions, knowledge and phase state to Git. Read-only/patch-only operation is not a normal supported mode for this project. See `DEC-20260825-004`.
+Other Magnific surfaces/API are adjacent evidence only and must not be treated as exact Spaces facts without verification.
 
 ## Current phase
 
 `P2 — Empirical intake`.
 
-P1 legacy freeze/migration is complete. Resolve current phase from `01_ROADMAP/PROGRESS.md` on every substantial new session. This card is a compact orientation layer, not the authoritative progress tracker.
+Resolve phase only from `01_ROADMAP/PROGRESS.md`.
 
-## Active P2 foundational blocker
+## Current representative production objective
 
-Before interpreting prompt-quality experiments, resolve Magnific Spaces semantics for:
-- Text-node dynamic `@mentions`;
-- node naming/binding, rename/delete/duplicate/copy behavior;
-- Page/Space mention scope and duplicated-Space relinking;
-- visual Reference-input semantics;
-- exact Nano Banana Pro Image Generator feature tags/settings in the user's current account.
+Simulate a continuous model fashion shoot with a fixed model, fixed location and fixed clothing while changing the individual shot.
 
-Foundation record: `03_RESEARCH/MAGNIFIC_SPACES_FOUNDATION_TEXT_REFERENCES_IMAGE_GENERATOR.md`.
+For the current representative case the product is a specific pair of **trousers/pants**. **Preservation of the real trousers/SKU and its product-defining visible details is priority #1.** Person identity, body continuity, location, shot compliance and photographic realism remain required constraints, but must not be improved by materially redesigning the product.
 
-Until resolved, do not treat canonical aliases such as `@BASE`, `@MODEL_ID`, `@LOCATION`, `@CURRENT_SHOT` as validated technical binding conventions. Distinguish literal prompt labels, resolved Spaces `@mentions`, and physical Image Generator Reference connections.
+Exact trouser details remain UNKNOWN until supplied or established from reference evidence. Do not invent them.
+
+Decision: `00_SYSTEM/DECISIONS/DEC-20260826-004.md`.
+
+## Active Magnific workflow architecture
+
+Accepted architecture-to-test (`DEC-20260826-003`):
+
+```text
+Visual refs -> Image Generator / Reference
+
+MASTER Text -> resolved @MASTER mention inside Image Generator local Prompt
+
+Image Generator local Prompt:
+@MASTER
+КАДР
+<shot-specific text>
+```
+
+A separate CURRENT_SHOT Text node is not required in the active one-generator workflow.
+
+Active MASTER candidate:
+- `06_PATTERNS/MASTER_CONTINUOUS_ON_LOCATION_V1_2_GENERATOR_SHOT_CANDIDATE.md`
+
+MASTER v1.2 is a candidate, not a validated model-quality rule.
+
+## Visual-reference semantics — current bounded state
+
+Established:
+- Image Generator has distinct Text Prompt and multiple-image Reference inputs;
+- visual truth images used for generation must be treated as physical `Reference` inputs;
+- resolved image-node mentions such as `@BASE`, `@MODEL_ID`, `@LOCATION` create real Magnific relations when selected in text.
+
+Still UNKNOWN:
+- whether resolved image mentions improve semantic role binding beyond the same images already connected to `Reference`;
+- whether they duplicate/over-weight inputs;
+- exact mapping/order behavior among multiple Nano Banana Pro reference images.
+
+Planned test:
+- `04_EXPERIMENTS/EXP-20260826-003_IMAGE_MENTION_VS_REFERENCE_PORT_PLAN.md`.
+
+## Highest-value next task
+
+Continue in Nano Banana Pro from the **product-first** question, not more namespace microtesting:
+1. define the trousers/SKU truth and product-defining QC dimensions;
+2. research/test how references, views/detail crops, role mapping and prompt framing preserve those details;
+3. freeze exact current Nano Banana Pro Spaces controls/settings where required;
+4. only then promote any reference/prompt rule.
+
+## Evidence discipline
+
+Use only:
+`EXTERNAL_FACT / USER_OBSERVATION / EXPERIMENT_RESULT / INFERENCE / HYPOTHESIS / OPERATIONAL_RULE / UNKNOWN / DEPRECATED`.
+
+Do not promote one success, user impression, vendor recommendation or legacy rule without the evidence/promotion gate.
 
 ## Active instruction layer
 
-`runtime/REBUILD_ORCHESTRATOR_INSTRUCTIONS.md`
-
-These are temporary rebuild instructions. They must be superseded by final production Project Instructions at P7 according to `runtime/INSTRUCTION_LIFECYCLE.md`.
-
-## Critical rule
-
-Do not treat legacy policy, old prompt theory, user observations, external research, candidate patterns, or recent successes as automatically validated current truth.
-
-## Knowledge labels
-
-EXTERNAL_FACT / USER_OBSERVATION / EXPERIMENT_RESULT / INFERENCE / HYPOTHESIS / OPERATIONAL_RULE / UNKNOWN / DEPRECATED.
-
-## Execution order
-
-Follow `01_ROADMAP/MASTER_PLAN.md` and current state in `01_ROADMAP/PROGRESS.md`:
-1. resolve the P2 Magnific Spaces foundational semantics blocker and finish empirical intake;
-2. P3 fresh external research sequentially by required node/domain scope;
-3. P4 contradiction audit;
-4. P5 controlled experiments where needed;
-5. P6 knowledge synthesis;
-6. P7 final runtime, validation, and final production ChatGPT Project Instructions.
-
-## Current P2 evidence state
-
-- legacy-derived production observations remain `needs-retest`;
-- `OBS-20260826-003` captures intermittent usefulness of the current MASTER + CURRENT_SHOT pattern;
-- `OBS-20260826-004` captures the current Magnific Spaces-only surface and the user's namespace/binding concern;
-- a current MASTER v1.1 exists only as a candidate and must not be evaluated as a clean prompt experiment until surface binding semantics are controlled.
-
-## Runtime principle
-
-Keep active context minimal. Read `runtime/SOURCE_INDEX.md`, then load only the contour required by the current task.
+`runtime/REBUILD_ORCHESTRATOR_INSTRUCTIONS.md` until P7, when it must be superseded by final production instructions.
