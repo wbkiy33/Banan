@@ -37,6 +37,10 @@ What is officially documented about number/roles of references, preservation, id
 - Google identifies `gemini-3-pro-image` as Nano Banana Pro and positions it for professional asset production/high-fidelity product mockups.
 - Google documents up to 14 total image references for Gemini 3 image models and separately lists Gemini 3 Pro Image with up to 6 object images for high-fidelity inclusion, up to 5 character images, and up to 3 style references; the same guide's limitation text says 5 images with high fidelity, creating an internal documentation ambiguity.
 - Google demonstrates explicit ordinal role wording (`first image`, `second image`) in a garment+person fashion composition example.
+- Google Nano Banana Pro prompting guidance explicitly recommends defining the role of each uploaded reference.
+- Google multimodal guidance recommends indexing multiple images (`Image 1`, `Image 2`, etc.) when referring to them later and recommends clear, non-blurry, high-resolution images.
+- Google states higher media resolution improves recognition of small/intricate details; this control is not documented as exposed in Magnific Spaces.
+- Gemini 3 Pro Image model specs treat each input image as an individual image input (560 input image tokens per image at the Google model surface).
 - This model/API evidence does not establish Magnific Spaces physical Reference ordering or role metadata.
 - Magnific standalone advertises up to 14, Magnific API caps `reference_images` at 3, Magnific vendor guidance recommends no more than 3, and Spaces exact cap remains account-tooltip-specific.
 
@@ -56,13 +60,19 @@ When does branching from a trusted source outperform linear reuse of generated o
 ## RQ-006 — Apparel SKU fidelity — ACTIVE PRODUCT-FIRST TRACK
 Which visual/reference/prompt practices best preserve construction, material, color/pattern, seams, fit and other product-defining details without redesign?
 
-### Current evidence map
-See `03_RESEARCH/NANO_BANANA_PRO_APPAREL_SKU_FIDELITY_20260826.md`.
+### Current evidence maps
+- `03_RESEARCH/NANO_BANANA_PRO_APPAREL_SKU_FIDELITY_20260826.md`
+- `03_RESEARCH/NANO_BANANA_PRO_PRODUCT_REFERENCE_PRESENTATION_20260826.md`
 
 Current bounded conclusions:
 - physical Image Generator `Reference` remains the documented Spaces visual-guidance mechanism;
 - model-level Google evidence supports separate garment/person inputs and detailed critical-feature preservation prompting;
+- Google explicitly supports semantic role assignment per uploaded image and indexed image references in multimodal prompts;
 - alternate product views and close-ups are supported as truth-documentation methods, not yet as proven Nano Banana Pro optimum inputs;
+- separate clear high-resolution product refs with explicit role assignment are currently the strongest **hypothesis-to-test** for critical SKU truth;
+- no official Google/Magnific source reviewed establishes a dense garment contact sheet as the preferred fidelity representation;
+- a contact sheet remains one image input at the model interface and therefore creates a plausible small-detail/salience risk; this is INFERENCE, not a proven failure mode;
+- embedded labels inside a contact sheet are not officially established as beneficial; prompt-side image labels have stronger direct evidence;
 - multi-view garment research supports complementary topology/seam information across views, but cannot set a Nano Banana Pro view count;
 - VTON research supports separating garment identity/detail preservation, garment shape and pose-dependent deformation in QC;
 - fit/drape must be separated from exact fold copying because deformation depends on body/pose;
@@ -72,6 +82,7 @@ Current bounded conclusions:
 
 ### Planned controlled experiments
 - `EXP-20260826-004_PRODUCT_TRUTH_REFERENCE_PACK_PLAN.md` — product reference roles and marginal pack-size/conflict;
+- `EXP-20260826-007_SEPARATE_REFERENCES_VS_CONTACT_SHEET_PLAN.md` — separate product refs vs same-information contact sheet (+ optional embedded labels);
 - `EXP-20260826-003_IMAGE_MENTION_VS_REFERENCE_PORT_PLAN.md` — Reference only vs Reference + resolved image mentions;
 - `EXP-20260826-005_REFERENCE_ORDER_SENSITIVITY_PLAN.md` — physical Reference order;
 - `EXP-20260826-006_PRODUCT_PRESERVATION_PROMPT_CONTRACT_PLAN.md` — compact vs explicit critical-invariant preservation contract.
@@ -126,7 +137,9 @@ Legacy claim IDs: NBP-001, NBP-008, NBP-009, NBP-011, NBP-016, NBP-022.
 ### Route to RQ-006 — apparel SKU fidelity evidence
 Investigate evidence for, without presuming a fixed optimum:
 - structured/role-separated truth refs vs undifferentiated collage/reference pack;
+- separate images vs one contact sheet containing the same truth;
 - clean vs annotated references;
+- prompt-side labels vs embedded image labels;
 - detail crops and which fidelity dimensions they help preserve;
 - explicit preserve/change-only/anti-redesign language;
 - single dominant change vs multiple simultaneous transformations;
@@ -134,7 +147,7 @@ Investigate evidence for, without presuming a fixed optimum:
 - product truth manifest and critical invariant weighting;
 - conditional QC for pockets, seams/panels/stitching, waistband/closures/hardware, material, fit and other verified SKU-defining details.
 
-Current next step is controlled testing from the new evidence map, not further speculative prompt rewriting.
+Current next step is controlled testing from the evidence maps, not speculative MASTER rewriting.
 
 Legacy claim IDs: POL-009, NBP-010, NBP-012, NBP-017, NBP-020, REF-001, REF-002, REF-003, REF-008.
 
