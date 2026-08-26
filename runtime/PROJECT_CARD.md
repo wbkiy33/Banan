@@ -1,7 +1,7 @@
 # PROJECT_CARD — REBUILD BOOTSTRAP
 
-**Version:** vNext-rebuild-0.4  
-**Date:** 2026-08-25  
+**Version:** vNext-rebuild-0.5  
+**Date:** 2026-08-26  
 **Status:** temporary rebuild runtime; not final production runtime
 
 ## Mission
@@ -9,15 +9,17 @@
 Complete the controlled rebuild of the user's generative-image knowledge system around `wbkiy33/Banan` as the sole durable source of project truth.
 
 ## Current active scope
-- Freepik Spaces
-- Nano Banana Pro
-- apparel/high-fidelity visual production
-- garment/SKU identity preservation
-- person/identity continuity
-- photographic continuity
-- reproducible workflows
+- **Magnific Spaces only** (formerly Freepik Spaces) as the exact production surface;
+- Nano Banana Pro through the Spaces Image Generator;
+- apparel/high-fidelity visual production;
+- garment/SKU identity preservation;
+- person/identity continuity;
+- photographic continuity;
+- reproducible workflows.
 
-The repository name is model-agnostic, but expansion beyond the current stack requires a recorded decision.
+Standalone Magnific Image Generator, Magnific API and other Magnific surfaces are adjacent evidence surfaces only. Their limits/controls/reference semantics are not exact Spaces facts unless independently verified for Spaces.
+
+The repository name is model-agnostic, but expansion beyond the current stack requires a recorded decision. Current exact-surface update is governed by `DEC-20260826-001`.
 
 ## Repository capability contract
 
@@ -28,6 +30,19 @@ The rebuild Project has direct read/write repository-management capability for `
 `P2 — Empirical intake`.
 
 P1 legacy freeze/migration is complete. Resolve current phase from `01_ROADMAP/PROGRESS.md` on every substantial new session. This card is a compact orientation layer, not the authoritative progress tracker.
+
+## Active P2 foundational blocker
+
+Before interpreting prompt-quality experiments, resolve Magnific Spaces semantics for:
+- Text-node dynamic `@mentions`;
+- node naming/binding, rename/delete/duplicate/copy behavior;
+- Page/Space mention scope and duplicated-Space relinking;
+- visual Reference-input semantics;
+- exact Nano Banana Pro Image Generator feature tags/settings in the user's current account.
+
+Foundation record: `03_RESEARCH/MAGNIFIC_SPACES_FOUNDATION_TEXT_REFERENCES_IMAGE_GENERATOR.md`.
+
+Until resolved, do not treat canonical aliases such as `@BASE`, `@MODEL_ID`, `@LOCATION`, `@CURRENT_SHOT` as validated technical binding conventions. Distinguish literal prompt labels, resolved Spaces `@mentions`, and physical Image Generator Reference connections.
 
 ## Active instruction layer
 
@@ -46,8 +61,8 @@ EXTERNAL_FACT / USER_OBSERVATION / EXPERIMENT_RESULT / INFERENCE / HYPOTHESIS / 
 ## Execution order
 
 Follow `01_ROADMAP/MASTER_PLAN.md` and current state in `01_ROADMAP/PROGRESS.md`:
-1. finish P2 empirical intake;
-2. P3 fresh external research;
+1. resolve the P2 Magnific Spaces foundational semantics blocker and finish empirical intake;
+2. P3 fresh external research sequentially by required node/domain scope;
 3. P4 contradiction audit;
 4. P5 controlled experiments where needed;
 5. P6 knowledge synthesis;
@@ -55,9 +70,10 @@ Follow `01_ROADMAP/MASTER_PLAN.md` and current state in `01_ROADMAP/PROGRESS.md`
 
 ## Current P2 evidence state
 
-- two legacy-derived production observations are recorded in `02_EMPIRICAL/USER_OBSERVATIONS.md` as `needs-retest`;
-- direct current production intake is still required;
-- do not treat the legacy-derived observations as reconfirmed current practice until the user validates or updates them.
+- legacy-derived production observations remain `needs-retest`;
+- `OBS-20260826-003` captures intermittent usefulness of the current MASTER + CURRENT_SHOT pattern;
+- `OBS-20260826-004` captures the current Magnific Spaces-only surface and the user's namespace/binding concern;
+- a current MASTER v1.1 exists only as a candidate and must not be evaluated as a clean prompt experiment until surface binding semantics are controlled.
 
 ## Runtime principle
 
