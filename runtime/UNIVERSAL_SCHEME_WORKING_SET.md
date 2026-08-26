@@ -116,22 +116,167 @@ One user-run stress test preserved the source sufficiently for the user's primar
 
 ---
 
-## Shared preparation for the next continuous-fashion scheme
+## SCHEME-002 — Idealized-reference continuous fashion synthesis
 
-Do not draft the next MASTER until its input roles are mapped against the shared control ontology in `03_RESEARCH/CONTINUOUS_FASHION_PHOTO_CONTROL_ONTOLOGY_20260826.md`.
+**Status:** CONCEPTUAL ARCHITECTURE IN PROGRESS. No MASTER drafted. Not validated.  
+**User requirement:** design the final synthesis from the top down around the smallest, clearest set of deliberately prepared references; each reference will later receive its own preparation task so the final generator is not forced to disentangle dirty/multi-purpose inputs.
 
-Current candidate top-level domains:
-1. **PRODUCT TRUTH** — same apparel SKU/product; current QC priority #1.
-2. **PERSON TRUTH** — same person: face/head/hair identity + body morphology; current QC priority #2.
-3. **WEAR / STYLING RELATION** — outfit membership and garment-person fit relation; folds/drape remain pose-dependent.
-4. **LOCATION WORLD** — same physical environment/spatial topology, not an identical 2D background.
-5. **SERIES PHOTOGRAPHIC SYSTEM** — bounded lighting regime + rendering/capture look; exact shadows/highlights are derived, not locked.
-6. **SHOT STATE** — pose/action/expression, subject position, camera/viewpoint/lens/framing/crop/focus and current photographic emphasis.
+### Final task invariant
+Generate a highly detailed, professional, photorealistic fashion photograph showing:
+- the intended exact apparel product as priority #1;
+- the intended same person as priority #2;
+- the intended characteristic product-on-person fit/styling relationship;
+- the intended physical location under the intended lighting/photographic regime;
+- the intended pose/action and camera composition for the current shot.
 
-Every visual property should be classified before entering MASTER as one of:
-- HARD IDENTITY;
-- BOUNDED SERIES CONTINUITY;
-- SHOT VARIABLE;
-- DERIVED PHYSICS / PROJECTION.
+The architecture should minimize semantic overlap between references and keep the MASTER short enough that each authority relation is unambiguous.
 
-Key anti-bloat rule: a semantic domain does **not** imply one separate image reference. Assign the smallest nonredundant reference set only after authority coverage and conflicts are understood.
+### Candidate minimal final-generator reference architecture
+
+The current strongest conceptual candidate is **three stable reference roles + one shot-specific guide**.
+
+#### 1. `PRODUCT_TRUTH` — stable / product authority
+Purpose: encode the exact apparel product independently from person, scene and pose.
+
+Ideal prepared reference characteristics:
+- the product occupies substantial image area;
+- construction, silhouette/cut, proportions, material character, color/pattern and SKU-defining visible details are maximally legible;
+- minimal occlusion and minimal competing visual content;
+- neutral presentation that does not ask the final generator to inherit a person, pose, location or final lighting setup.
+
+Authority:
+- same SKU/product identity;
+- verified construction and product-defining details;
+- stable cut/proportion relationships;
+- material identity/character and stable color/pattern behavior.
+
+Non-authority:
+- person identity/body;
+- product-on-body fit;
+- pose/action;
+- location/background;
+- final lighting;
+- camera/composition;
+- exact folds/wrinkles/shadows.
+
+Expansion rule: additional `PRODUCT_DETAIL_*` references are allowed only when a critical product fact cannot be made reliably legible in `PRODUCT_TRUTH`. Do not add product views by convention alone.
+
+#### 2. `SUBJECT_TRUTH` — stable / person + wear-relation bridge
+Purpose: present the intended person already wearing the intended product in a deliberately neutral, highly legible state so the final synthesis does not have to infer person identity, body morphology and garment-body fit independently in the same step.
+
+Ideal prepared reference characteristics:
+- exact target person;
+- full body clearly visible with face/head/hair sufficiently legible;
+- intended product already worn;
+- neutral or low-action pose chosen for observability rather than aesthetics;
+- characteristic garment placement, ease and fit relationship clearly visible;
+- supporting wardrobe/styling present only if it belongs to the intended series;
+- simple/non-authoritative background and neutral enough lighting to avoid competing with final scene authority.
+
+Authority:
+- person identity: face/head/hair;
+- body morphology/proportions;
+- characteristic product-on-person fit and placement;
+- supporting wardrobe/styling membership where applicable.
+
+Non-authority:
+- exact product construction/details when `PRODUCT_TRUTH` is clearer;
+- current-shot pose/action/expression;
+- final camera/framing;
+- location/background;
+- final lighting regime.
+
+Conflict rule: for product identity/construction, `PRODUCT_TRUTH` wins. `SUBJECT_TRUTH` controls how that product belongs on this person, not what the product physically is.
+
+#### 3. `SCENE_TRUTH` — stable / location + lighting + photographic regime
+Purpose: encode the world in which the series is photographed without freezing one 2D background.
+
+Ideal prepared reference characteristics:
+- intended real location clearly recognizable;
+- enough spatial information to understand major architecture/structures/materials/scale;
+- photographed under the intended lighting regime;
+- carries the intended broad exposure/color/rendering character of the series;
+- preferably no prominent unrelated person or product that could compete with subject authority.
+
+Authority:
+- location identity and supported spatial structure;
+- architecture/material/base-color relationships;
+- broad lighting regime: source logic/direction family, softness/hardness, color-temperature/time/weather family when relevant;
+- broad photographic rendering/capture look.
+
+Non-authority:
+- exact 2D background composition;
+- final camera position/angle/framing;
+- subject position;
+- exact cast-shadow/highlight pixels;
+- person/product identity.
+
+Key rule: same location means preserve the world and lighting regime, not copy the same background pixels. The visible background must be derived from current camera + subject position within the supported location.
+
+Expansion rule: add `SCENE_ALT_*` only when requested camera freedom requires location structure that is not represented by the primary scene truth. Do not invent unseen location geometry as authoritative truth.
+
+#### 4. `SHOT_GUIDE` — shot-specific / pose + camera authority
+Purpose: give the current image a visually unambiguous target for body configuration and camera/composition without carrying identity/product/scene authority.
+
+Ideal prepared reference characteristics:
+- exact desired body pose/action/orientation;
+- camera height, angle, distance/FOV intent, framing and crop close to the desired final photograph;
+- visually simple subject/garment/background so irrelevant semantics do not compete;
+- ideally a neutral pose proxy/mannequin or other deliberately de-identified guide when exact identity is not needed for pose communication.
+
+Authority:
+- pose/action/body configuration;
+- head/gaze direction when represented and desired;
+- camera viewpoint/height/distance/angle;
+- composition/framing/crop and visual emphasis.
+
+Non-authority:
+- person identity/body morphology;
+- product identity or styling;
+- location identity;
+- lighting/rendering look.
+
+SHOT text remains local in Image Generator and can refine the `SHOT_GUIDE`; simple shots may be described by text alone, but when exact pose/camera geometry matters the visual guide is the stronger conceptual input candidate.
+
+### Authority hierarchy
+
+The intended final-generator semantics are:
+
+`PRODUCT_TRUTH` = what the product is.  
+`SUBJECT_TRUTH` = who wears it and how it belongs on that body.  
+`SCENE_TRUTH` = where and under what photographic/light regime the shoot exists.  
+`SHOT_GUIDE` = what this one photograph is doing spatially.
+
+Conflict handling:
+1. product details/cut/construction -> `PRODUCT_TRUTH`;
+2. person identity/body + characteristic fit/styling relation -> `SUBJECT_TRUTH`;
+3. location/light/look -> `SCENE_TRUTH`;
+4. pose/camera/framing -> `SHOT_GUIDE` / local SHOT;
+5. folds, wrinkles, shadows, highlights, perspective, occlusion, contact and visible background slice are regenerated as derived physical/projection consequences and should not be copied as independent truth.
+
+Priority #1 product and priority #2 person are acceptance/QC priorities, not permission to deform one domain to satisfy another. If a requested shot is incompatible with hard product/person truth, treat it as a shot conflict rather than redesigning the product or person.
+
+### Why this is intentionally smaller than the six-domain ontology
+
+The six-domain research model is useful for reasoning, but the final generator should receive fewer, cleaner authorities.
+
+The preparation pipeline deliberately compresses compatible semantics:
+- person identity + body morphology + fit/styling relation -> one prepared `SUBJECT_TRUTH`;
+- location world + lighting regime + broad photographic look -> one prepared `SCENE_TRUTH`;
+- pose + camera/composition -> one per-shot `SHOT_GUIDE`.
+
+`PRODUCT_TRUTH` remains separate because apparel/SKU fidelity is the primary objective and must not be subordinated to the bridge subject reference.
+
+### Minimality boundary
+
+This is a **candidate idealized architecture**, not a validated optimal reference count for Nano Banana Pro/Magnific Spaces.
+
+The design target is not "always exactly four images". It is:
+- four semantic roles in the final synthesis;
+- one primary image per role when it carries enough authoritative information;
+- expand only the domain whose truth is demonstrably underrepresented;
+- do not add references merely because extra slots exist.
+
+### Next design step
+
+Before drafting the MASTER, specify the exact ideal image specification and preparation task for each of the four roles, starting with `PRODUCT_TRUTH` because product fidelity is priority #1. Only after the reference specs are agreed should the final MASTER wording be written.
