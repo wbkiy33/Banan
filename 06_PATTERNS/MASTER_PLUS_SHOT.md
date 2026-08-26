@@ -1,45 +1,95 @@
-# PATTERN — MASTER + CURRENT SHOT
+# PATTERN — MASTER + SHOT COMPOSITION
 
-**Status:** CANDIDATE / high-priority for P2 and P5; surface-integration blocker active
+**Status:** CANDIDATE / high-priority for P2 and P5
 
 ## Concept
 
 Separate stable continuity/world/reference instructions from the local intent of one photograph.
 
-Conceptual semantic topology:
+The semantic split remains:
 
 ```text
-VISUAL SOURCES ─┐
-MASTER ─────────┼─> IMAGE GENERATION
-CURRENT SHOT ───┘
+VISUAL SOURCES + STABLE MASTER + CURRENT SHOT INTENT -> IMAGE GENERATION
 ```
 
-This diagram is semantic only. It is **not** a validated Magnific Spaces wiring diagram.
+The open question is the simplest technically clean Magnific Spaces composition surface.
 
-## Current Magnific Spaces engineering candidate
+## Current Magnific Spaces mechanics established
 
-Based on current official Magnific Spaces documentation, the best-grounded physical/dynamic topology is presently:
+- Text is a source node and can be referenced dynamically with resolved `@mentions`.
+- Image Generator has a local Prompt field that supports `@mentions`.
+- Image Generator also exposes a Text `Prompt` input and a separate multiple-image `Reference` input.
+- Official docs describe direct card prompt authoring **or** connected Text/Assistant prompt authoring, but current reviewed documentation does not specify additive merge behavior when both a Prompt connection and local card text are populated.
+
+## Candidate topology A — separate CURRENT_SHOT Text
 
 ```text
-Creation: BASE ───────────────┐
-Creation: MODEL_ID ───────────┼──> Image Generator / Reference
-Creation: LOCATION ───────────┘
+CURRENT_SHOT Text
+        │ resolved @mention
+        ▼
+MASTER Text
+        │ Text output
+        ▼
+Image Generator / Prompt
 
-Text: CURRENT_SHOT ── resolved dynamic @mention ──> Text: MASTER
-                                                      │
-                                                      └──> Image Generator / Prompt
+Visual reference images ──> Image Generator / Reference
 ```
 
-Why this is only a candidate:
-- Text is documented as a source node with no input ports;
-- dynamic `@mentions` of node outputs are documented;
-- Image Generator Prompt normally accepts one Text connection;
-- visual references use a separate multiple-image `Reference` input;
-- node-name/mention binding scope under rename/duplicate/Page/Space operations is not yet characterized.
+Advantages:
+- CURRENT_SHOT is reusable/shareable across multiple downstream generators;
+- stable and variable text are both explicit nodes;
+- earlier current user workflow was based on this conceptual pattern.
 
-See `03_RESEARCH/MAGNIFIC_SPACES_FOUNDATION_TEXT_REFERENCES_IMAGE_GENERATOR.md` and `DEC-20260826-001`.
+Costs/risks:
+- additional node and binding;
+- repeated `@CURRENT_SHOT` mentions inside MASTER could unintentionally reference the same dynamic content multiple times if used literally as resolved mentions;
+- more workflow surface to manage for a single-generator use case.
 
-## MASTER candidate responsibilities
+## Candidate topology B — generator-local shot with one `@MASTER` mention
+
+Proposed in `DEC-20260826-003` after the user's current Image Generator screenshot showed the direct local prompt field.
+
+```text
+MASTER Text
+      │
+      │ one actual resolved @mention inside Image Generator Prompt field
+      ▼
+Image Generator local Prompt:
+
+@MASTER
+
+SHOT-SPECIFIC INSTRUCTIONS
+<current shot written directly here>
+
+Visual reference images ──> Image Generator / Reference
+```
+
+Advantages:
+- no separate CURRENT_SHOT Text node for ordinary one-generator production;
+- shot instructions are edited where generation is triggered;
+- exactly one dynamic MASTER inclusion;
+- stable vs variable separation remains intact;
+- avoids relying on undocumented merge semantics between a connected Prompt source and simultaneous local prompt-card text.
+
+Costs/risks:
+- if the same shot must feed several generators, local duplication can create provenance/manual-sync problems;
+- model-quality effect vs topology A is untested;
+- local shot text must be captured in experiments for reproducibility.
+
+## Important non-candidate
+
+Do **not** currently assume this topology is additive:
+
+```text
+MASTER Text -> Image Generator Prompt port
+PLUS
+SHOT typed simultaneously in Image Generator local Prompt field
+```
+
+Current reviewed Magnific documentation does not specify whether those two prompt sources merge, override, or otherwise interact.
+
+## MASTER responsibilities
+
 - source role mapping;
 - persistent identities;
 - persistent garment truth;
@@ -47,42 +97,29 @@ See `03_RESEARCH/MAGNIFIC_SPACES_FOUNDATION_TEXT_REFERENCES_IMAGE_GENERATOR.md` 
 - allowed vs forbidden reinterpretation;
 - photographic realism/capture constraints that should persist.
 
-## CURRENT SHOT candidate responsibilities
+## SHOT responsibilities
+
 - shot purpose;
 - pose/action;
 - view/camera position;
 - crop/framing;
 - gaze/expression;
-- local moment and only intentionally variable shot properties.
+- exact position/moment;
+- only intentionally variable photographic properties.
 
 ## Evidence status
 
-`OBS-20260826-003` is the first direct current P2 observation: the user reports that a concrete three-reference `MASTER + CURRENT_SHOT` implementation has at least intermittently begun producing needed results. Exact success rate and causal explanation remain UNKNOWN.
+`OBS-20260826-003`: the user's earlier role-separated MASTER + CURRENT_SHOT approach intermittently produced useful results; exact causal mechanism and success rate remain UNKNOWN.
 
-`OBS-20260826-004` establishes that current production is exclusively in Magnific Spaces and raises node-name/binding semantics as a possible higher-order confounder.
+`OBS-20260826-005`: the current Magnific Image Generator exposes a local prompt field; user proposes writing per-shot instructions there and dropping the separate CURRENT_SHOT node.
 
-This pattern is therefore still **candidate**, not an OPERATIONAL_RULE.
+Both topology A and B remain candidates. Topology B is currently the simpler exact-surface engineering candidate for a single Image Generator, but it is not yet validated for image quality.
 
-Exact original prompt is preserved in `02_EMPIRICAL/USER_OBSERVATIONS.md` under `OBS-20260826-003`.
+## Next useful comparison
 
-A minimally corrected analytical candidate is stored in:
-- `06_PATTERNS/MASTER_CONTINUOUS_ON_LOCATION_V1_1_CANDIDATE.md`
-
-The v1.1 candidate does not supersede the original on evidence grounds. Its final placeholder `[connect separate CURRENT_SHOT text node here]` must **not** be treated as a validated integration instruction. Actual resolved `@mention` behavior and namespace scope are being tested first.
-
-## Required tests — order matters
-
-### Foundation first
-- `MS-BIND-001..008` from the Magnific foundation research record;
-- exact current Nano Banana Pro model feature tags/settings;
-- Reference-port vs text-mention semantics where necessary.
-
-### Prompt/model tests only after foundation
-- original supplied MASTER vs minimally corrected v1.1;
-- monolithic prompt vs split MASTER + SHOT;
-- exact same refs and output settings;
-- continuity score;
-- SKU fidelity score;
-- photographic quality score;
-- diversity/control score;
-- separate identity/body/outfit/location/shot-compliance QC.
+After exact Nano Banana Pro Spaces settings/reference inputs are frozen, compare A vs B using:
+- identical visual references;
+- identical MASTER semantic text;
+- identical shot instruction;
+- identical available generation settings;
+- identity, garment/SKU, location, shot-compliance and photographic-quality QC.
