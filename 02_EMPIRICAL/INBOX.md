@@ -13,7 +13,8 @@ Current repository already contains structured evidence for:
 - prior multi-reference/Master behavior;
 - source-lock mosaic test;
 - direct text/multiview character failures;
-- result-first CHARACTER preparation outcome (`OBS-20260827-014`).
+- result-first CHARACTER preparation outcome (`OBS-20260827-014`);
+- repeated qualitative sequential-regeneration degradation (`OBS-20260827-016`).
 
 Use those records when relevant rather than restarting intake from scratch.
 
@@ -33,14 +34,14 @@ For the next active workstream record:
 Do not assume a triptych, fixed reference count or historical product MASTER is optimal.
 
 ### B. Composite CHARACTER downstream behavior
-When the accepted `FACE + BODY + IDENTITY` package is first used in real downstream synthesis, record whether:
+When the accepted `FACE + BODY + IDENTITY` package is first used in real final/downstream synthesis where face identity actually matters, record whether:
 - face identity holds;
 - body morphology holds;
 - preparation clothing/background leaks;
 - two visual scales help or conflict;
 - rear/underconstrained views expose failures.
 
-This is needed before promoting the package beyond current working-candidate status.
+Do **not** force FACE + BODY + IDENTITY into the current `DRESSED_BODY_FIT` preparation merely to complete this evidence item. That contour intentionally uses BODY + apparel truth only.
 
 ### C. Magnific exact-surface semantics
 Record only direct current-surface evidence for unresolved mechanics such as:
@@ -51,10 +52,20 @@ Record only direct current-surface evidence for unresolved mechanics such as:
 
 Do not infer Google API or standalone Magnific behavior as Spaces fact.
 
-### D. Sequential degradation
-Current user-reported production observation: repeated sequential image-generation passes have degraded already-established visual quality in prior work. The current full-body dressing contour therefore intentionally attempts to combine required garment additions in one generation from accepted source artifacts rather than adding clothing through successive regeneration passes.
+### D. Sequential degradation — baseline captured, details only when naturally available
+`OBS-20260827-016` already records the repeated qualitative user observation that successive regeneration tends to degrade established visual truth.
 
-This observation is operationally relevant but not yet a promoted universal model rule. When a concrete repeated-generation/edit chain occurs, capture the starting authority, each pass, first visible degradation, affected dimensions and any branch-from-authority counterexample.
+Do not ask the user to restate or re-justify that observation.
+
+When a concrete repeated-generation/edit chain naturally occurs, add only the missing higher-resolution evidence:
+- canonical starting authority;
+- each pass;
+- first visible degradation;
+- affected dimensions;
+- relevant settings/topology;
+- any direct one-pass or branch-from-authority counterexample.
+
+The current one-pass dressed-body workflow may use the existing observation for risk-aware design, while the exact causal mechanism/universal repeatability remains UNKNOWN.
 
 Do not manufacture a dedicated test during unrelated production unless the question becomes blocking.
 
