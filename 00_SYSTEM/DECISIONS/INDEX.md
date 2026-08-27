@@ -15,10 +15,11 @@ Ordinary case-specific wording/assets belong in the case owner + Git history.
 - `DEC-20260827-012` — SCHEME-002 persistent-truth + shot-state architecture;
 - `DEC-20260827-013` — composite CHARACTER representation (`FACE + BODY + IDENTITY`);
 - `DEC-20260827-014` — minimum-sufficient physical splitting, consolidated `PRODUCT_SPEC`, conditional per-reference role mapping, prompt-language neutrality;
-- `DEC-20260827-015` — accepted triptych packaging for CHARACTER/PRODUCT and current trousers `FASHION_PRODUCT` acceptance.
+- `DEC-20260827-015` — accepted triptych packaging for CHARACTER/PRODUCT and current trousers `FASHION_PRODUCT` acceptance;
+- `DEC-20260827-016` — derived `DRESSED_BODY_FIT` preparation, task-value authority selection, one-pass outfit assembly default.
 
 ## Current physical preparation policy
-`DEC-20260827-014` and `DEC-20260827-015` operate together:
+`DEC-20260827-014`, `DEC-20260827-015` and `DEC-20260827-016` operate together:
 
 - semantic subdimensions do not automatically create physical nodes/artifacts;
 - same-owner text facts merge into one `PRODUCT_SPEC` by default;
@@ -26,9 +27,13 @@ Ordinary case-specific wording/assets belong in the case owner + Git history.
 - PRODUCT visual artifacts are triptychs;
 - PRODUCT may use one or more triptychs, with additional artifacts justified by information/QC need;
 - consistent panel ordering is preferred where useful but exact views may differ;
-- current trousers use one accepted `FASHION_PRODUCT` = FRONT / 3/4 / SIDE.
+- current trousers use one accepted `FASHION_PRODUCT` = FRONT / 3/4 / SIDE;
+- a derived preparation task consumes only the authority components required by that artifact's value;
+- `DRESSED_BODY_FIT` uses BODY + required outfit truth and does not require FACE/IDENTITY by default;
+- assemble the required outfit in one generation when practical; serial restaging requires a concrete reason;
+- supporting apparel references do not automatically require independent full PRODUCT preparation.
 
-Triptych packaging is a project requirement, not a universal model-optimality claim.
+Triptych packaging and one-pass assembly are current project/workflow requirements, not universal claims of model optimality or universal Nano Banana Pro mechanics.
 
 ## Explicitly superseded older workflow realizations
 Historical only:
@@ -38,7 +43,7 @@ Historical only:
 - `DEC-20260826-007` — five-role SCHEME-002 realization;
 - `DEC-20260826-009` — prior single-triptych CHARACTER realization.
 
-`DEC-20260826-008` remains relevant only at the high level that PRODUCT is a persistent semantic authority built from temporary preparation inputs; current physical packaging is controlled by `DEC-20260827-014/015`.
+`DEC-20260826-008` remains relevant only at the high level that PRODUCT is a persistent semantic authority built from temporary preparation inputs; current physical packaging is controlled by `DEC-20260827-014/015`, and dressed-body fit preparation by `DEC-20260827-016`.
 
 ## Historical namespace migration
 A former lowercase decision record collided with an existing ID and is preserved as:
