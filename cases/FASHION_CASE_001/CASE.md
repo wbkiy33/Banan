@@ -1,27 +1,40 @@
 # FASHION_CASE_001 — CURRENT CASE STATE
 
 **Status:** ACTIVE  
-**Updated:** 2026-08-26  
+**Updated:** 2026-08-27  
 **Role:** sole owner of mutable case-specific production truth for the current fashion task.
 
 ## Objective
-Build a repeatable Magnific Spaces + Nano Banana Pro fashion workflow that can synthesize a professional fashion photograph while preserving exact product/SKU truth, character identity/body truth, environment/light truth, photographic style/camera intent and pose intent.
+Build a repeatable Magnific Spaces + Nano Banana Pro fashion workflow that can synthesize professional fashion photographs while preserving exact product/SKU truth, character identity/body truth, physical environment truth and series-level photographic continuity, with independently controllable pose/action, camera/composition and lighting per shot.
 
 Current priority: apparel/SKU fidelity. Other qualities do not compensate for product redesign.
 
 ## Current architecture candidate
-SCHEME-002 five-role synthesis:
+Use **SCHEME-002 v0.2** for production reasoning.
+
+Persistent truth authorities:
 - `@FASHION_PRODUCT` — product/SKU authority;
 - `@FASHION_CHARACTER` — person identity/body authority;
-- `@FASHION_ENVIRONMENT` — environment + lighting authority;
-- `@FASHION_STYLE` — photographic capture + camera authority;
-- `@FASHION_POSE` — pose/performance authority.
+- `@FASHION_ENVIRONMENT` — physical location/spatial authority;
+- `@FASHION_STYLE` — stable series-level photographic language.
+
+Per-shot controls:
+- POSE / ACTION;
+- CAMERA / COMPOSITION;
+- LIGHTING.
+
+Execution contract:
+- TASK + PRESERVATION / ALLOWED CHANGE + SUCCESS CRITERIA.
+
+Important: these are semantic control dimensions, not a requirement for separate physical references/nodes. Use only the references/mentions/text actually needed for the current task.
 
 Active scheme material:
+- `06_PATTERNS/active/FASHION_CONTROL_ARCHITECTURE_V0_2.md`
 - `06_PATTERNS/active/UNIVERSAL_SCHEME_WORKING_SET.md`
-- `06_PATTERNS/MASTER_FASHION_SYNTHESIS_FIVE_ROLE_V0_1_CANDIDATE.md`
 
-SCHEME-002 is a WORKING CANDIDATE, not an OPERATIONAL_RULE.
+The former `MASTER_FASHION_SYNTHESIS_FIVE_ROLE_V0_1_CANDIDATE.md` is historical/full-contract baseline material, not current semantic authority.
+
+SCHEME-002 v0.2 is a WORKING CANDIDATE, not an `OPERATIONAL_RULE`.
 
 ## Current product
 Product: the supplied black very-wide sports trousers.
@@ -70,6 +83,8 @@ Acceptance state of persistent `@FASHION_CHARACTER`: **NOT YET RECORDED AS ACCEP
 ## Current work position
 The immediate active production task is character-reference preparation/QC, after product-reference preparation work.
 
+When later synthesizing series shots, preserve the accepted PRODUCT/CHARACTER/ENVIRONMENT/STYLE authorities and vary only the shot-state dimensions required by the current shot contract.
+
 ## Case precedence
 For case-specific mutable facts, this file is authoritative over:
 - old case wording embedded in system decisions;
@@ -84,7 +99,8 @@ System-level architecture/evidence rules still come from their own canonical own
 - ideal CHARACTER reference format/view set generally;
 - exact current Spaces reference budget/settings;
 - nested resolved Text references vs direct Image Generator mentions;
-- whether prepared persistent authorities preserve fidelity adequately in matched exact-stack tests.
+- whether prepared persistent authorities preserve fidelity adequately in matched exact-stack tests;
+- whether SCHEME-002 v0.2 materially improves controllability/fidelity over the previous flat five-role realization.
 
 ## Update rule
 When the user changes a case-specific requirement, update this file in the same working cycle. Do not create a system DEC unless the change alters durable scope, authority, workflow architecture, reference policy, runtime/QC contract or promotion criteria.
