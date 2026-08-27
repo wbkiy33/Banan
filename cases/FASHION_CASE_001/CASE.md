@@ -31,6 +31,7 @@ Important: these are semantic control dimensions, not a requirement for separate
 Active scheme material:
 - `06_PATTERNS/active/FASHION_CONTROL_ARCHITECTURE_V0_2.md`
 - `06_PATTERNS/active/UNIVERSAL_SCHEME_WORKING_SET.md`
+- `06_PATTERNS/active/PERSISTENT_AUTHORITY_ARTIFACT_PREPARATION.md`
 
 The former `MASTER_FASHION_SYNTHESIS_FIVE_ROLE_V0_1_CANDIDATE.md` is historical/full-contract baseline material, not current semantic authority.
 
@@ -65,30 +66,67 @@ Active build provenance:
 Acceptance state of the persistent `@FASHION_PRODUCT` asset: **UNKNOWN in repository unless explicitly recorded after QC**.
 
 ## Current character
-Target: one clean full-body three-view character reference of the exact same person on a neutral studio background, with neutral non-authoritative base clothing.
+Source mode: **NEW CHARACTER**.
 
-**Current case view requirement:**
+Target: establish one new exact visual person from an accepted semantic brief, then normalize that accepted identity into the current case's clean character reference while minimizing clothing, pose, environment, lighting and camera-style contamination.
+
+### Accepted `@CHARACTER_BRIEF`
+```text
+SEX / AGE
+Male, apparent age 20–25.
+
+BODY
+Athletic, moderately muscular build with shoulders broader than the waist and hips. Developed arms.
+
+FACE / HEAD
+Angular oval face with a medium-height forehead. Thick, dark, mostly straight eyebrows. Medium-sized, slightly deep-set almond-shaped brown eyes. Straight, medium-width nose with a defined bridge. Medium-full lips, with a fuller lower lip. Defined jawline and a compact, squared chin. Ears lie close to the head.
+
+SKIN
+Light-to-medium warm beige skin tone.
+
+HAIR
+Dark brown hair, short at the sides and back with a longer side-swept top. Dense, straight texture and an even hairline.
+
+FACIAL HAIR
+None.
+
+DISTINCTIVE IDENTITY FEATURES
+Strong straight eyebrows and a sharply defined jaw with a compact squared chin.
+```
+
+Status: **ACCEPTED as current semantic specification**.
+
+This brief does not yet define one exact visual person. Exact visual identity will exist only after an `IDENTITY_ANCHOR` candidate is explicitly accepted.
+
+### Current case view requirement after identity establishment
 - front;
 - three-quarter (3/4);
 - side.
 
 This current case requirement supersedes the older front / true-side / rear preparation wording for this case. The older wording remains historical provenance and is not current case truth.
 
-The character reference must preserve stable face/head/hair identity and stable body morphology/proportions while minimizing clothing, pose, environment, lighting and camera-style contamination.
-
 Current build source file `06_PATTERNS/FASHION_CHARACTER_TRIPTYCH_BUILD_TEMP.md` contains older view geometry and therefore must not be used verbatim without case correction.
 
-Acceptance state of persistent `@FASHION_CHARACTER`: **NOT YET RECORDED AS ACCEPTED**.
+Acceptance state of persistent `@FASHION_CHARACTER`: **NOT YET ACCEPTED**.
 
 ### Current Spaces implementation state
-As of 2026-08-27, the character-preparation area in Magnific Spaces is **empty**: no CHARACTER source nodes, no BODY/HEAD prepared artifacts, no identity anchor and no accepted `@FASHION_CHARACTER` asset have been created there yet.
+As of 2026-08-27:
+- `CHARACTER_BRIEF` Text node exists and contains the accepted brief above;
+- no accepted `CHARACTER_IDENTITY_ANCHOR` exists yet;
+- no BODY/HEAD normalized artifact exists yet;
+- no accepted `@FASHION_CHARACTER` asset exists yet.
 
-Do not infer that images shown in ChatGPT or discussed conceptually already exist as Spaces nodes/assets. Implementation instructions must start from the actual empty Spaces state and explicitly create or upload the first source input according to the selected source mode:
-- NEW CHARACTER — establish a new visual identity first;
-- REFERENCE CHARACTER — upload the actual model reference(s) first.
+Do not infer that images shown in ChatGPT or discussed conceptually already exist as Spaces nodes/assets.
+
+### Next CHARACTER action
+Use the reusable NEW CHARACTER compiler in `06_PATTERNS/active/PERSISTENT_AUTHORITY_ARTIFACT_PREPARATION.md`:
+
+`accepted @CHARACTER_BRIEF + reusable IDENTITY_ANCHOR_BUILD_CONTRACT -> CHARACTER_IDENTITY_ANCHOR candidate(s)`
+
+Then explicitly accept one candidate before any downstream multi-view normalization.
 
 ## Current work position
-The immediate active production task is character-reference preparation/QC, after product-reference preparation work.
+The immediate active production task is NEW CHARACTER identity-anchor creation/QC.
 
 When later synthesizing series shots, preserve the accepted PRODUCT/CHARACTER/ENVIRONMENT/STYLE authorities and vary only the shot-state dimensions required by the current shot contract.
 
