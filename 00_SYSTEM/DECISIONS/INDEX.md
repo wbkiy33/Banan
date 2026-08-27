@@ -16,6 +16,27 @@ Create a system DEC only for durable changes in:
 
 Ordinary case-specific requirements, prompt wording revisions, reference-view corrections and current asset truth belong in `cases/<CASE_ID>/` plus Git history, not in system decisions.
 
+## Current controlling lineage
+For current execution, do **not** infer authority from an old decision merely because its original status was `accepted`.
+
+The current high-level control chain is:
+- `DEC-20260826-010` — hot-layer compression / single-owner current state;
+- `DEC-20260827-011` — repository knowledge vs reusable contract vs runtime prompt boundary;
+- `DEC-20260827-012` — current SCHEME-002 persistent-truth + shot-state architecture;
+- `DEC-20260827-013` — current composite CHARACTER representation (`FACE + BODY + IDENTITY`).
+
+Current case truth still comes from `cases/<CASE_ID>/CASE.md`, not from decisions.
+
+## Explicitly superseded older workflow realizations
+These remain provenance and must not be reconstructed as current defaults:
+- `DEC-20260826-003` — stable MASTER + generator-local shot topology;
+- `DEC-20260826-005` — trousers MASTER v1.3;
+- `DEC-20260826-006` — three-trouser-reference MASTER v1.4;
+- `DEC-20260826-007` — five-role SCHEME-002 realization;
+- `DEC-20260826-009` — single-triptych physical CHARACTER realization.
+
+`DEC-20260826-008` remains relevant at the higher level that PRODUCT is a persistent semantic authority built from temporary preparation inputs, but its exact physical product format remains subject to the current PRODUCT workstream and case truth.
+
 ## Historical namespace migration
 Under `DEC-20260826-010`, the former lowercase decision files were moved here. One old record used `DEC-20260825-003`, which collided with an already existing canonical decision ID. It is preserved explicitly as:
 `HISTORICAL-DEC-20260825-003-model-agnostic-repo-current-stack-specific.md`
