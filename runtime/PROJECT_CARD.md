@@ -132,7 +132,9 @@ Historical prompts/TEMP files do not override these owners.
 ## Project Instructions constraint
 Observed ChatGPT Project Instructions limit: **8000 characters**.
 
-Current canonical `runtime/REBUILD_ORCHESTRATOR_INSTRUCTIONS.md` was last verified at **7498 UTF-8 bytes**, therefore <=7498 characters and below the observed limit. Recheck after future edits before handing the full instruction to the user.
+Current canonical `runtime/REBUILD_ORCHESTRATOR_INSTRUCTIONS.md` is **6472 UTF-8 bytes** as reported by the GitHub contents API after final compression on 2026-08-27. Therefore its character count is necessarily <=6472 and safely below the observed 8000-character limit with substantial reserve.
+
+Git changes do not automatically update the external ChatGPT Project Instructions field; external synchronization remains a separate user action until P7 final instructions replace the rebuild set.
 
 ## Startup
 Read only:
