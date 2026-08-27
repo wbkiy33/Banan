@@ -1,71 +1,62 @@
 # EMPIRICAL INBOX
 
-**Status:** P2 active intake
+**Status:** P2 active intake  
+**Updated:** 2026-08-27
 
-Сюда временно записываются сырые замечания пользователя до структурирования.
+This is a queue for **actual observed production behavior not yet structured elsewhere**. It is not an interview script and must not interrupt current production work merely to complete fields.
 
-Не редактировать смысл пользовательского наблюдения ради согласования с текущей теорией.
+Do not edit the meaning of a user observation to fit current theory. Requirement ≠ observation; experiment plan ≠ result.
 
-## Already known from repository — do not ask user to repeat as baseline facts
+## Already captured — do not ask the user to repeat
+Current repository already contains structured evidence for:
+- product/SKU priority and known trousers failure modes;
+- prior multi-reference/Master behavior;
+- source-lock mosaic test;
+- direct text/multiview character failures;
+- result-first CHARACTER preparation outcome (`OBS-20260827-014`).
 
-Two legacy-derived records already exist in `USER_OBSERVATIONS.md`:
-- `OBS-20260825-001` — legacy generation/shortlist flow; `needs-retest`;
-- `OBS-20260825-002` — legacy post-generation fileflow; `needs-retest`.
+Use those records when relevant rather than restarting intake from scratch.
 
-They may be confirmed, corrected or deprecated by current user input, but they are not substitutes for current observations.
+## Current high-value intake frontier
+Capture only when the behavior is actually observed during work.
 
-## Current P2 intake queue
+### A. PRODUCT / clothing preparation
+For the next active workstream record:
+- exact incoming product sources used;
+- physical representation tested;
+- runtime prompt used;
+- SKU dimensions preserved/lost;
+- whether extra views/text improved or harmed fidelity;
+- concrete failure, not a presumed cause;
+- repeatability/counterexample if available.
 
-The user may answer freely and out of order. Normalize into structured OBS records after each meaningful report.
+Do not assume a triptych, fixed reference count or historical product MASTER is optimal.
 
-### Q1 — Recent MASTER + CURRENT SHOT case
-Need one or more current examples containing, when available:
-- task and exact Freepik surface;
-- what content was stable MASTER vs variable CURRENT SHOT;
-- reference images and their roles/count;
-- prompt structure or exact prompt if available;
-- observed result and what specifically improved/degraded;
-- comparison against monolithic/previous framing if one exists;
-- repeatability/frequency;
-- known confounders;
-- user confidence in the observation.
+### B. Composite CHARACTER downstream behavior
+When the accepted `FACE + BODY + IDENTITY` package is first used in real downstream synthesis, record whether:
+- face identity holds;
+- body morphology holds;
+- preparation clothing/background leaks;
+- two visual scales help or conflict;
+- rear/underconstrained views expose failures.
 
-Do not assume this pattern is validated merely because a useful result exists.
+This is needed before promoting the package beyond current working-candidate status.
 
-### Q2 — Sequential degradation
-Capture concrete chains where repeated generation/edit/resynthesis made the image more synthetic/plastic or otherwise degraded fidelity:
-- starting anchor;
-- sequence of passes;
-- which pass first showed degradation;
-- what changed (skin, cloth, texture, geometry, light, identity, etc.);
-- whether branch-from-anchor or local edit behaved differently;
-- counterexamples where repeated passes did not degrade.
+### C. Magnific exact-surface semantics
+Record only direct current-surface evidence for unresolved mechanics such as:
+- Group multi-image output behavior;
+- direct Image Reference vs nested/resolved Text mention propagation;
+- reference budget/order behavior;
+- relevant UI/settings changes.
 
-Separate observation from causal explanation.
+Do not infer Google API or standalone Magnific behavior as Spaces fact.
 
-### Q3 — Reference count and role behavior
-Capture cases involving 1 / 2 / 3 / 4+ refs where possible:
-- exact roles;
-- whether refs were original truth, generated anchors, crops, person/location refs;
-- what improved or conflicted;
-- whether more refs helped, saturated or harmed control;
-- surface/model/settings if known.
+### D. Sequential degradation
+When a concrete repeated-generation/edit chain occurs, capture the starting authority, each pass, first visible degradation, affected dimensions and any branch-from-authority counterexample.
 
-No fixed optimum is assumed.
-
-### Q4 — Apparel transfer successes/failures
-Capture representative person/mannequin/location transfer cases:
-- source garment/SKU truth inputs;
-- target person/mannequin/location inputs;
-- direct transfer vs staged chain;
-- fidelity result by garment dimensions;
-- person/scene continuity result;
-- failure details and repair attempts;
-- whether result was reproducible.
-
-### Q5 — Reconfirm or correct legacy production flow
-Only after/alongside current cases, determine whether `OBS-20260825-001` and `OBS-20260825-002` are still accurate, partially accurate or obsolete.
+Do not manufacture a dedicated test during unrelated production unless the question becomes blocking.
 
 ## P2 completion condition
+P2 remains open until representative current successes/failures and important reference/sequential/apparel-transfer behaviors are sufficiently represented as traceable observations/results for later synthesis.
 
-P2 does not close until major recurring practices/failures are represented as structured USER_OBSERVATION records with conditions, known unknowns, and experiment candidates where needed.
+Current production may continue while P2 is open; the inbox must not become a reason to stop useful work.
