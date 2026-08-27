@@ -47,12 +47,22 @@ Phase/gate status is owned only by `01_ROADMAP/PROGRESS.md`.
 That file is the sole owner of mutable case-specific production truth. Do not reconstruct current product/character requirements from historical decisions or prompt candidates when the case file exists.
 
 ## Active reusable architecture
-SCHEME-002 five-role fashion synthesis is the current working candidate, not an OPERATIONAL_RULE.
+SCHEME-002 v0.2 is the current working fashion-control candidate, not an `OPERATIONAL_RULE`.
 
-Its five semantic authorities remain the active scheme contract, but the full MASTER text is **not presumed to be the optimal generator prompt**. Runtime realization follows the foundational execution doctrine above.
+Use this control separation for production reasoning:
+- persistent truth: PRODUCT / CHARACTER / ENVIRONMENT / SERIES STYLE;
+- per-shot state: POSE-ACTION / CAMERA-COMPOSITION / LIGHTING;
+- execution: TASK + PRESERVATION / ALLOWED CHANGE + SUCCESS CRITERIA.
 
-Active index:
-`06_PATTERNS/active/UNIVERSAL_SCHEME_WORKING_SET.md`
+A semantic dimension does **not** require a separate physical reference/node. Use the minimum sufficient representation for the current task.
+
+Active semantic contract:
+`06_PATTERNS/active/FASHION_CONTROL_ARCHITECTURE_V0_2.md`
+
+Decision:
+`00_SYSTEM/DECISIONS/DEC-20260827-012.md`
+
+The former five-role MASTER remains historical/full-contract baseline material and no longer owns active SCHEME-002 semantics.
 
 ## Highest-priority blockers
 - prepared PRODUCT/CHARACTER assets require explicit source-QC before becoming accepted authorities;
@@ -60,10 +70,11 @@ Active index:
 - nested/resolved Text-reference propagation vs direct generator mentions remains experiment-required;
 - reusable preparation formats are candidates, not proven universal optima;
 - exact useful prompt detail for current Nano Banana Pro fashion synthesis remains experiment-required;
+- SCHEME-002 v0.2 control benefit remains hypothesis until matched exact-stack validation (`EXP-20260827-008`);
 - external ChatGPT Project Instructions remain unsynchronized until the user replaces the project field with the current `runtime/REBUILD_ORCHESTRATOR_INSTRUCTIONS.md`; Git edits do not automatically change that product setting.
 
 ## Next action
-Continue the current case from `cases/FASHION_CASE_001/CASE.md`; persist any case correction there immediately. Apply the foundational execution doctrine before writing/revising instructions or generator prompts. Route evidence/research/experiments through `runtime/SOURCE_INDEX.md` only when the task requires them.
+Continue the current case from `cases/FASHION_CASE_001/CASE.md`. Apply SCHEME-002 v0.2 control separation when reasoning about references and shot changes, while compiling only the minimum sufficient runtime specification. Persist case corrections in `CASE.md`; route evidence/research/experiments through `SOURCE_INDEX.md` when required.
 
 ## Startup contract
 Normal repository startup uses only:
