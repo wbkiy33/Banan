@@ -1,25 +1,23 @@
 # PATTERN — MASTER + SHOT COMPOSITION
 
-**Status:** ACTIVE CANDIDATE / high-priority for P2 and P5
+**Status:** SUPERSEDED AS CURRENT DEFAULT / historical comparison pattern  
+**Current replacement:** runtime compilation under `DEC-20260827-011` + SCHEME-002 v0.2 under `DEC-20260827-012`
 
-## Concept
+> Retained as provenance for the earlier stable-MASTER + local-shot topology. Do not use this file to reconstruct current production architecture.
 
-Separate stable continuity/world/reference instructions from the local intent of one photograph.
-
-The semantic split remains:
+## Historical concept
+Separate stable continuity/world/reference instructions from the local intent of one photograph:
 
 ```text
 VISUAL SOURCES + STABLE MASTER + CURRENT SHOT INTENT -> IMAGE GENERATION
 ```
 
-## Accepted Magnific Spaces integration architecture
-
-Per `DEC-20260826-003`, the ordinary one-generator topology is:
+## Historical Magnific Spaces topology
+At the time of `DEC-20260826-003`, the ordinary one-generator candidate was:
 
 ```text
 MASTER Text
-      │
-      │ one actual resolved @mention inside Image Generator Prompt field
+      │ resolved @mention
       ▼
 Image Generator local Prompt:
 
@@ -31,45 +29,17 @@ Image Generator local Prompt:
 Visual reference images ──> Image Generator / Reference
 ```
 
-A separate `CURRENT_SHOT` Text node is no longer required for the active ordinary one-generator candidate.
+A separate `CURRENT_SHOT` Text node was not required for that candidate.
 
-Why:
-- Image Generator has a local Prompt field supporting `@mentions`;
-- the stable MASTER can be included once through a resolved mention;
-- shot text is authored where generation is triggered;
-- stable and variable instructions remain separated;
-- the topology does not depend on undocumented additive merge behavior between a connected Prompt input and simultaneous local card text.
+This topology avoided relying on undocumented additive merge behavior between a connected Prompt input and simultaneous local card text.
 
-## Active MASTER
+## Historical MASTER responsibility
+The then-active MASTER carried stable reference/continuity rules while the local generator text carried the per-shot request.
 
-`06_PATTERNS/MASTER_CONTINUOUS_ON_LOCATION_V1_2_GENERATOR_SHOT_CANDIDATE.md`
+The historical MASTER did not contain a CURRENT_SHOT node dependency.
 
-The MASTER contains:
-- source role mapping;
-- persistent identity/body/outfit/location state;
-- continuity rules;
-- allowed shot-variable classes;
-- fixed-state precedence;
-- photographic realism/QC constraints.
-
-The MASTER does **not** contain:
-- a CURRENT_SHOT reference role;
-- a CURRENT_SHOT Text-node dependency;
-- repeated `@CURRENT_SHOT` mentions;
-- the actual per-shot request.
-
-## Shot responsibilities
-
-The generator-local text after `@MASTER` defines:
-- shot purpose;
-- pose/action;
-- expression/gaze;
-- camera position/view;
-- crop/framing;
-- exact position/moment;
-- intentionally variable photographic properties allowed by MASTER.
-
-## Historical topology A — separate CURRENT_SHOT Text
+## Historical comparison topology
+An older comparison used:
 
 ```text
 CURRENT_SHOT Text
@@ -81,11 +51,10 @@ MASTER Text
 Image Generator / Prompt
 ```
 
-This topology remains useful as a matched comparison condition because `OBS-20260826-003` reports intermittent production success with the earlier MASTER + CURRENT_SHOT concept. It is not the current ordinary one-generator integration architecture.
+It remains useful only if explicitly running a historical topology comparison.
 
-## Important non-candidate
-
-Do **not** currently assume this topology is additive:
+## Still-valid exact-surface caution
+Do not assume this undocumented topology is additive unless current Magnific evidence proves it:
 
 ```text
 MASTER Text -> Image Generator Prompt port
@@ -93,21 +62,7 @@ PLUS
 SHOT typed simultaneously in Image Generator local Prompt field
 ```
 
-Current reviewed Magnific documentation does not specify whether those two prompt sources merge, override, or otherwise interact.
-
 ## Evidence status
+The original MASTER + SHOT observations/topology were candidates, not image-quality operational rules.
 
-- `OBS-20260826-003`: earlier separate MASTER + CURRENT_SHOT approach intermittently produced useful results; exact success rate/causal mechanism UNKNOWN.
-- `OBS-20260826-005`: current Image Generator exposes a local prompt field and user proposed local shot authoring.
-- `DEC-20260826-003`: generator-local shot composition accepted as the current workflow architecture to test.
-
-No image-quality promotion has occurred.
-
-## Next useful comparison
-
-After exact Nano Banana Pro Spaces settings/reference inputs are frozen, compare the active v1.2 generator-local topology with the historical separate-CURRENT_SHOT topology using:
-- identical visual references;
-- semantically matched MASTER rules;
-- identical shot instruction;
-- identical available generation settings;
-- identity, garment/SKU, location, shot-compliance and photographic-quality QC.
+Current architecture no longer requires one persistent MASTER. Current production should compile only the task-specific minimum sufficient runtime specification from active semantic authorities and current case truth.
