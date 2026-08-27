@@ -1,6 +1,6 @@
 # SOURCE_REGISTRY
 
-**Status:** active; foundational current-surface and apparel-SKU sources populated 2026-08-26
+**Status:** active; foundational current-surface, apparel-SKU and multimodal-reference sources populated through 2026-08-27
 
 ## Source classes
 
@@ -132,10 +132,10 @@ For current Magnific Spaces behavior, prefer current official Magnific sources p
 ### OG-20260826-001 — Gemini image generation / Nano Banana Pro multi-image and prompting guide
 - Authority: official Google AI for Developers documentation
 - URL: https://ai.google.dev/gemini-api/docs/image-generation?hl=en
-- Verified: 2026-08-26
+- Verified: 2026-08-26; mechanics re-checked 2026-08-27
 - Surface/scope: Gemini API / underlying model family, not Magnific Spaces serialization
-- Supports: Gemini 3 Pro Image is a professional image-generation/editing model; up to 14 reference images total; category table lists up to 6 object images for high-fidelity inclusion, up to 5 character images for character consistency, and up to 3 style references; advanced-composition example combines an isolated dress image with a separate person image using ordinal “first/second image” role wording; high-fidelity-detail guidance recommends describing critical features in detail and keeping protected features unchanged; best practices include hyper-specific descriptions, small change-only iterations and semantically positive desired-state descriptions.
-- Limitation: same page's limitations section says `gemini-3-pro-image` supports 5 images with high fidelity and up to 14 total, creating an internal `5` vs `6 object images` ambiguity; API input order/role semantics are not proof of Magnific Spaces Reference ordering.
+- Supports: Gemini 3 Pro Image is a professional image-generation/editing model; up to 14 reference images total; category table lists up to 6 object images for high-fidelity inclusion, up to 5 character images for character consistency, and up to 3 style references; advanced-composition example combines an isolated dress image with a separate person image using ordinal “first/second image” role wording; high-fidelity-detail guidance recommends describing critical features in detail and keeping protected features unchanged; best practices include hyper-specific descriptions, small change-only iterations and semantically positive desired-state descriptions. Current documentation also describes mandatory image-generation Thinking and possible interim thought images for Gemini 3 image models.
+- Limitation: same page's limitations section says `gemini-3-pro-image` supports 5 images with high fidelity and up to 14 total, creating an internal `5` vs `6 object images` ambiguity; API input order/role semantics are not proof of Magnific Spaces Reference ordering; public docs do not expose internal reference weighting or image-output decoder architecture.
 - Freshness: very high.
 
 ### OG-20260826-002 — Gemini 3 Pro Image model page
@@ -155,6 +155,44 @@ For current Magnific Spaces behavior, prefer current official Magnific sources p
 - Supports: Google separately frames subject, composition, action, location, style and editing instructions; advanced control guidance additionally addresses composition/aspect ratio, camera/lighting details and explicit roles for uploaded reference images. This supports treating independently variable scene/control dimensions separately and assigning explicit semantic roles to references.
 - Limitation: does not prescribe Banan's 4+3+1 architecture, does not prove that any specific node/reference topology is optimal in Magnific Spaces, and does not establish a causal quality gain for Banan's exact stack.
 - Freshness: high.
+
+### OG-20260827-004 — Gemini image input tokenization / visual budget
+- Authority: official Google AI for Developers documentation
+- URLs:
+  - https://ai.google.dev/gemini-api/docs/tokens
+  - https://ai.google.dev/gemini-api/docs/image-understanding
+- Verified: 2026-08-27
+- Surface/scope: Gemini API multimodal input mechanics; underlying family evidence, not Magnific Spaces preprocessing
+- Supports: image inputs consume model tokens after visual preprocessing; Google documents image-token accounting/tiling behavior and visual-resolution/token-budget controls for current Gemini models. This establishes that an input image is transformed into a finite internal visual representation rather than functioning as an immutable pixel-level lock.
+- Limitation: public documentation does not reveal Nano Banana Pro's exact visual tokenizer, token semantics, feature binding, or how Magnific may resize/recompress images before submission.
+- Freshness: high.
+
+### OG-20260827-005 — Gemini 3 Pro architecture
+- Authority: official Google DeepMind model card
+- URL: https://deepmind.google/models/model-cards/gemini-3-pro/
+- Verified: 2026-08-27
+- Surface/scope: parent Gemini 3 Pro architecture
+- Supports: Gemini 3 Pro is a sparse Mixture-of-Experts Transformer with native multimodal support; input tokens are dynamically routed to subsets of parameters/experts.
+- Limitation: parent-model architecture does not expose Nano Banana Pro-specific visual tokenizer, image decoder, reference-attention topology or output-generation algorithm.
+- Freshness: medium/high.
+
+### OG-20260827-006 — Gemini 3 Pro Image / Nano Banana Pro model card
+- Authority: official Google DeepMind model card
+- URL: https://deepmind.google/models/model-cards/gemini-3-pro-image/
+- Verified: 2026-08-27
+- Surface/scope: Nano Banana Pro model identity, capabilities and limitations
+- Supports: Gemini 3 Pro Image is Nano Banana Pro, based on Gemini 3 Pro, natively multimodal and designed for text+image conditioned image generation/editing; evaluation/capability material covers multi-input use, product recontextualization, virtual try-on and character consistency.
+- Limitation: does not disclose exact visual-tokenizer/decoder architecture, reference weighting, role-binding mechanism or Magnific integration details.
+- Freshness: high.
+
+### OG-20260827-007 — Imagen architecture as historical contrast
+- Authority: official Google Research material
+- URL: https://imagen.research.google/
+- Verified: 2026-08-27
+- Surface/scope: earlier Google text-to-image architecture; comparison only, not Nano Banana Pro
+- Supports: original Imagen used a frozen T5 text encoder, conditional diffusion image generation and diffusion super-resolution stages, demonstrating that image-generation systems can have materially different conditioning/generation mechanics.
+- Limitation: no claim about Nano Banana Pro internals may be inferred from Imagen architecture.
+- Freshness: low; historical architecture is stable.
 
 ### PR-20260826-001 — ReWeaver: topology-accurate garment reconstruction
 - Authority: peer-reviewed CVPR 2026
@@ -210,6 +248,7 @@ For current Magnific Spaces behavior, prefer current official Magnific sources p
 - `03_RESEARCH/MAGNIFIC_SPACES_CORE_INTEGRATION_CONTRACT.md`
 - `03_RESEARCH/NANO_BANANA_PRO_APPAREL_SKU_FIDELITY_20260826.md`
 - `03_RESEARCH/NANO_BANANA_PRO_FASHION_CONTROL_ARCHITECTURE_20260827.md`
+- `03_RESEARCH/NANO_BANANA_PRO_MULTIMODAL_REFERENCE_MECHANICS_20260827.md`
 
 ---
 
@@ -230,6 +269,14 @@ For current Magnific Spaces behavior, prefer current official Magnific sources p
 - current successful/failed output cases;
 - reference role/count behavior under product-first QC;
 - sequential degradation cases/counterexamples.
+
+### Multimodal-reference mechanics — exact-stack tests
+- direct Reference connection vs Text-node `@mention` only;
+- stable ordering/index semantics of multiple Spaces references;
+- Spaces reference resize/recompression behavior;
+- any reference-strength normalization or dilution as count grows;
+- explicit role assignment vs unlabeled references for PRODUCT/CHARACTER separation;
+- compact authority contract vs full visual restatement when references already carry visual truth.
 
 ### Later P3/P5 research/testing
 - exact-stack reference-conditioned generation behavior;
