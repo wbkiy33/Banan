@@ -27,6 +27,11 @@ When designing/revising reusable fashion preparation or downstream compilation:
 For PRODUCT preparation specifically:
 - `06_PATTERNS/active/FASHION_PRODUCT_TRIPTYCH_PREPARATION.md`.
 
+For full-body garment-on-body / outfit-fit preparation specifically:
+- `06_PATTERNS/active/FASHION_DRESSED_BODY_FIT_PREPARATION.md`.
+
+This contour is a derived preparation stage, not a new persistent authority. Route FACE/IDENTITY only when the actual task requires face identity; do not add the full CHARACTER package automatically to BODY/fit work.
+
 Root-level/historical/TEMP/older MASTER files are cold unless the active index explicitly selects one.
 
 ## Architecture rationale / durable decisions
@@ -35,6 +40,7 @@ Only when auditing/changing durable architecture:
 - `00_SYSTEM/DECISIONS/DEC-20260827-011.md` — knowledge/scheme/runtime boundary;
 - `00_SYSTEM/DECISIONS/DEC-20260827-014.md` — physical split gate + `PRODUCT_SPEC`;
 - `00_SYSTEM/DECISIONS/DEC-20260827-015.md` — CHARACTER/PRODUCT triptych packaging + `FASHION_PRODUCT` acceptance;
+- `00_SYSTEM/DECISIONS/DEC-20260827-016.md` — derived dressed-body fit preparation + task-value authority selection;
 - `03_RESEARCH/PRODUCT_MINIMUM_REPRESENTATION_AND_SPEC_INTERFACE_20260827.md` only when evidence/rationale for PRODUCT representation is material.
 
 ## Empirical intake
