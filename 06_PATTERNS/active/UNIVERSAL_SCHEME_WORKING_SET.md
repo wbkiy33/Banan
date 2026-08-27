@@ -21,17 +21,30 @@ Status: active working candidate; not promoted.
 Active semantic contract:
 - `06_PATTERNS/active/FASHION_CONTROL_ARCHITECTURE_V0_2.md`
 
+Persistent-authority preparation contract:
+- `06_PATTERNS/active/PERSISTENT_AUTHORITY_ARTIFACT_PREPARATION.md`
+
 Architecture decision:
 - `00_SYSTEM/DECISIONS/DEC-20260827-012.md`
 
 Research basis:
 - `03_RESEARCH/NANO_BANANA_PRO_FASHION_CONTROL_ARCHITECTURE_20260827.md`
+- `03_RESEARCH/NANO_BANANA_PRO_MULTIMODAL_REFERENCE_MECHANICS_20260827.md`
 
 ### Persistent truth authorities
 1. `@FASHION_PRODUCT` — exact product/SKU truth.
 2. `@FASHION_CHARACTER` — exact person identity and stable body truth.
 3. `@FASHION_ENVIRONMENT` — physical location/spatial truth.
 4. `@FASHION_STYLE` — stable series-level photographic language.
+
+### Persistent-authority artifact goal
+For each persistent layer, prepare the most accurate canonical artifact that maximizes owned truth and useful coverage while minimizing incidental/conflicting information. Preparation geometry and physical reference count are layer-specific candidates, not universal rules.
+
+Current detailed preparation state:
+- CHARACTER — active candidate specified in `PERSISTENT_AUTHORITY_ARTIFACT_PREPARATION.md`; current strongest representation candidate separates BODY morphology and HEAD/identity scales and uses complementary multi-view coverage.
+- PRODUCT — artifact objective fixed; detailed reusable preparation contract still under active work.
+- ENVIRONMENT — artifact objective fixed; detailed reusable preparation contract not yet established.
+- SERIES STYLE — artifact objective fixed; visual artifact remains optional and detailed reusable preparation contract not yet established.
 
 ### Per-shot controls
 1. POSE / ACTION.
@@ -61,7 +74,7 @@ Current case-specific state and preparation geometry are not owned here. Read:
 Validation plan:
 - `04_EXPERIMENTS/EXP-20260827-008_FASHION_CONTROL_DIMENSION_SPLIT_PLAN.md`
 
-Key unresolved questions remain experiment-required: actual benefit of the 4+3+1 split, prepared-reference format, reference budget/order, nested Text-reference propagation, direct-vs-nested mention behavior, exact-stack fidelity and useful runtime prompt detail.
+Key unresolved questions remain experiment-required: actual benefit of the control split, prepared-reference formats, reference budget/order, nested Text-reference propagation, direct-vs-nested mention behavior, exact-stack fidelity and useful runtime prompt detail.
 
 ## Routing rule
 This file owns only which reusable scheme candidates are active. It must not duplicate current case truth, phase state, research inventories or historical prompt versions.
