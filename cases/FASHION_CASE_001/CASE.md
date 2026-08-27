@@ -19,6 +19,9 @@ Active contracts:
 - `06_PATTERNS/active/FASHION_CONTROL_ARCHITECTURE_V0_2.md`
 - `06_PATTERNS/active/PERSISTENT_AUTHORITY_ARTIFACT_PREPARATION.md`
 
+Current physical-split policy:
+- `00_SYSTEM/DECISIONS/DEC-20260827-014.md`
+
 This architecture is a working candidate, not an `OPERATIONAL_RULE`.
 
 ---
@@ -41,35 +44,119 @@ Stable case truth:
 Product fidelity remains gating priority.
 
 ## PRODUCT representation state
-Persistent semantic PRODUCT authority is required, but its **minimum sufficient physical representation is currently OPEN**.
+Persistent semantic PRODUCT authority is required, but its **final minimum sufficient physical representation remains OPEN**.
 
-Do not treat an older ghost-mannequin/product triptych, fixed view count, fixed reference count or historical trousers MASTER as a current requirement merely because it exists in the repository. Those are provenance/candidates.
-
-The next task is to determine the **minimum necessary PRODUCT / clothing block** that carries enough exact SKU truth for downstream synthesis with the least unnecessary/conflicting information.
+Do not treat older ghost-mannequin/product triptychs, fixed view counts, fixed reference counts, three-reference maps or historical trousers MASTERs as current requirements.
 
 Acceptance state of persistent `@FASHION_PRODUCT`: **NOT YET ACCEPTED**.
 
-Historical product preparation/evidence remains available through repository routing when materially needed; it does not own current representation.
+## Current PRODUCT text interface
+The current text-side candidate is one block:
 
-### Current first PRODUCT preparation test
-Test the simplest collective-evidence approach before introducing per-reference roles or a richer PRODUCT architecture.
+`PRODUCT_SPEC`
 
-Input condition:
-- connect the available product images together as unlabeled visual evidence;
-- do not explain which source shows the waistband, pocket, cuff, silhouette or other detail;
-- use one minimal text block only to identify the target object as the trousers;
-- use one short result-first generator prompt that references that text block and asks the model to infer the same exact trousers from all connected images together.
+It owns the textual part of **what exact PRODUCT/SKU this is**.
 
-Requested artifact for this first test:
-- one standardized horizontal product triptych on pure white;
-- exactly three views: front / 45-degree three-quarter / true side;
-- the garment itself only, with no person, mannequin, hanger, props or scene;
-- preserve not only design details but the real worn-like overall shape/volume/fit behavior evidenced across the inputs, especially the extreme width and lower-leg/cuff relationship;
-- do not serialize known SKU details into the prompt yet unless required by a later corrective test.
+It may be:
+- minimal — only identify the target product/category;
+- enriched — add verified SKU facts that resolve ambiguity, encode absence, or correct a measured product failure.
 
-Purpose: measure how much exact SKU truth Nano Banana Pro can reconstruct from heterogeneous unlabeled visual evidence under `ALL INPUTS -> ONE NARROW TASK -> FIXED OUTPUT CONTRACT` before adding explicit reference roles or detail descriptions.
+Do **not** maintain permanent separate `PRODUCT_TARGET + PRODUCT_CLARIFICATIONS` blocks. They have the same PRODUCT owner/lifecycle/consumer and therefore merge under `DEC-20260827-014` unless their independent split is itself being tested.
 
-This is a **test candidate**, not an accepted PRODUCT representation or universal triptych requirement.
+`PRODUCT_SPEC` does not own the requested artifact layout/background/views. Those are current execution/build instructions.
+
+## Current PRODUCT visual evidence policy
+For the current preparation task:
+- use all relevant supplied product images together as visual evidence;
+- individual images remain unlabeled by default;
+- do not explain which source contains the waistband, pocket, cuff or silhouette unless a demonstrated ambiguity/failure requires local source precedence;
+- product conceptual categories such as construction/fit/material/detail do not imply separate physical nodes.
+
+Add a complementary visual artifact/reference only when current coverage/resolution or downstream QC demonstrates that it contributes necessary nonredundant product truth.
+
+## Test 1 — unlabeled collective-evidence baseline
+Executed on 2026-08-27.
+
+Condition:
+- many heterogeneous PRODUCT images supplied together without per-image role descriptions;
+- one minimal target cue identifying the trousers;
+- one result-first standardized white-background three-view task.
+
+User evaluation: **overall not bad**; good enough to continue the simple collective-evidence direction before adding per-image role maps.
+
+Evidence:
+- `02_EMPIRICAL/OBS-20260827-015_UNLABELED_PRODUCT_FUSION_FIRST_RUN.md`.
+
+This is qualitative evidence, not full SKU-QC acceptance and not proof that triptych/unlabeled inputs are universal optima.
+
+## Current next test — PRODUCT_SPEC complement
+Run:
+- `04_EXPERIMENTS/EXP-20260827-010_PRODUCT_SPEC_COMPLEMENT_TEST.md`.
+
+Keep the same visual-evidence strategy and same PRODUCT_BUILD output contract while comparing:
+
+### A — minimal `PRODUCT_SPEC`
+```text
+брюки
+```
+
+### B — enriched `PRODUCT_SPEC`
+```text
+Брюки.
+
+Чёрные очень широкие спортивные брюки с экстремально большим объёмом штанин.
+
+Эластичный многоканальный пояс.
+
+Ровно два боковых входных, слегка наклонных кармана. Задних карманов нет.
+
+Шнурка или шнура нет. Нет отверстий, люверсов/громметов, наконечников или другой фурнитуры для шнурка.
+
+Низ каждой штанины заканчивается отдельной простой манжетой/нижней лентой. Это не типичная собранная на резинке манжета джоггеров.
+
+Основная штанина значительно шире манжеты и обычно нависает/блузится над ней.
+
+Небольшая боковая бирка — второстепенная деталь.
+```
+
+### Fixed `PRODUCT_BUILD` candidate
+```text
+Используй все входящие изображения совместно как визуальные данные об одном и том же @PRODUCT_SPEC.
+
+Создай ровно три фотореалистичных студийных вида этого же предмета, расположенных горизонтально на чистом белом фоне:
+
+СЛЕВА — строго спереди.
+ПО ЦЕНТРУ — ракурс 45° три четверти.
+СПРАВА — истинный боковой профиль 90° в том же направлении поворота.
+
+По всем входящим изображениям совместно восстанови один и тот же точный предмет: его полную видимую конструкцию, пропорции, материал и то, как он реально сидит, держит объём и драпируется в надетом состоянии.
+
+Если визуальные данные неоднозначны или недостаточны, используй @PRODUCT_SPEC для уточнения продуктовой истины. Не заменяй подтверждённую визуальную конструкцию общими представлениями о категории предмета.
+
+Покажи предмет в естественной надетой форме и объёме, но без видимого человека, манекена, вешалки или иной опоры.
+
+Во всех трёх видах сохрани один и тот же предмет и одинаковые масштаб и кадрирование: предмет полностью виден, расположен по центру, имеет одинаковый размер и вертикальное положение.
+
+Прямая нейтральная камера, мягкий ровный студийный свет, однородный чистый белый фон.
+
+Ровно три вида. Без текста, подписей, рамок, реквизита и дополнительных элементов.
+```
+
+### Language control
+The current A/B family uses Russian for both conditions so the tested variable is `PRODUCT_SPEC` richness, not language.
+
+The earlier accepted CHARACTER prompts and first PRODUCT baseline happened to use English wording. That is not evidence of English superiority. Russian-vs-English performance remains `UNKNOWN` and should only be tested separately if it becomes materially relevant.
+
+## PRODUCT acceptance direction
+The current triptych is an **artifact-building test format**, not yet the final persistent PRODUCT interface.
+
+After the enriched-spec run, judge whether:
+1. one resulting artifact already carries enough SKU truth downstream;
+2. missing truth requires more/better visual coverage;
+3. a separate detail/fit/material artifact adds measurable value;
+4. or the text spec is redundant and can be reduced.
+
+Do not increase physical complexity without demonstrated information/control gain.
 
 ---
 
@@ -117,38 +204,43 @@ Authority decision:
 
 Do not reopen CHARACTER during current PRODUCT work unless downstream QC exposes a concrete person-identity/body failure.
 
-Deferred backlog: implement NEW CHARACTER creation later, converging into the same `FACE + BODY + IDENTITY` interface. No parallel CHARACTER definition.
+Deferred backlog: implement NEW CHARACTER creation later, converging into the same `FACE + BODY + IDENTITY` interface.
 
 ---
 
 # Runtime prompting evidence
-Current preparation runs support the working candidate:
+Current preparation work supports the working candidate:
 
-`ALL INPUTS -> ONE NARROW TASK -> FIXED OUTPUT CONTRACT`
+`ALL RELEVANT INPUTS + MINIMUM SEMANTIC SPEC -> ONE NARROW TASK -> FIXED OUTPUT CONTRACT`
 
-Short result-first prompts produced an accepted usable FACE artifact and a good BODY artifact. This is current exact-stack evidence, not a universal rule that short prompts are always superior.
+This is current exact-stack evidence/hypothesis, not a universal rule that short prompts are always superior.
 
 Evidence:
 - `02_EMPIRICAL/OBS-20260827-014_RESULT_FIRST_CHARACTER_PREPARATION.md`
+- `02_EMPIRICAL/OBS-20260827-015_UNLABELED_PRODUCT_FUSION_FIRST_RUN.md`
 
 ---
 
 # Current work frontier
-**Now:** run and evaluate the first minimal unlabeled-input PRODUCT triptych test recorded above.
+**Now:** run/evaluate the `PRODUCT_SPEC` complement test above.
 
-Do not work ahead on ENVIRONMENT, SERIES STYLE, NEW CHARACTER, Group internals or broad governance unless the PRODUCT task exposes a dependency.
+Do not work ahead on ENVIRONMENT, SERIES STYLE, NEW CHARACTER, Group internals or broad governance unless PRODUCT exposes a dependency.
 
 ## Material unknowns
-- minimum sufficient PRODUCT representation for this SKU and reusable apparel work;
-- whether current composite CHARACTER materially improves downstream identity/body fidelity;
-- exact current Spaces reference budget/settings;
+- final minimum sufficient PRODUCT physical representation;
+- marginal benefit of enriched PRODUCT_SPEC;
+- when same-PRODUCT sources need explicit per-image role mapping;
+- exact current Spaces Nano Banana Pro reference budget/settings, including Seed availability for the selected model;
 - direct Image Reference vs nested/resolved Text-reference propagation;
 - Group multi-image output semantics;
-- useful runtime prompt detail for downstream fashion synthesis;
+- downstream benefit of composite CHARACTER;
+- useful downstream runtime prompt detail;
 - whether SCHEME-002 v0.2 outperforms prior realizations under matched tests.
 
+These unknowns are not production blockers unless a specific test depends on them.
+
 ## Case precedence
-For current mutable case facts, this file overrides historical decisions, old MASTERs, TEMP builds, previous prompt candidates and deprecated runtime snapshots.
+For current mutable case facts, this file overrides historical decisions, old MASTERs, TEMP builds, previous prompt candidates, old product truth manifests and deprecated runtime snapshots.
 
 ## Update rule
 When the user changes a current requirement, update this file in the same working cycle. Create a system DEC only if the change alters durable reusable architecture/policy rather than ordinary case state.
