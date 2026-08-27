@@ -1,13 +1,15 @@
 # SOURCE_INDEX — ROUTER
 
-**Updated:** 2026-08-26  
+**Updated:** 2026-08-27  
 **Role:** routing table only. This file does not own current state, case truth, decision summaries, experiment backlog or prompt history.
 
 ## Startup
 Read only:
 1. `01_ROADMAP/PROGRESS.md` — phase/gate owner.
-2. `runtime/PROJECT_CARD.md` — compact current project state.
+2. `runtime/PROJECT_CARD.md` — compact current project state **including the foundational knowledge-to-execution doctrine**.
 3. `runtime/SOURCE_INDEX.md` — this router.
+
+Do not add another startup file for prompt architecture; the operational summary is intentionally embedded in `PROJECT_CARD.md`.
 
 ## Current production case
 For current apparel/product/person requirements:
@@ -16,12 +18,18 @@ For current apparel/product/person requirements:
 Do not infer current case truth from old prompt candidates, historical decisions or deprecated runtime snapshots.
 
 ## Reusable scheme design
-Only when designing/revising a reusable scheme:
+Only when designing/revising a reusable scheme or its runtime prompt compilation:
 - `06_PATTERNS/active/SCHEME_DESIGN_CONSTRAINTS.md`
 - `06_PATTERNS/active/UNIVERSAL_SCHEME_WORKING_SET.md`
 - the active MASTER explicitly linked there.
 
 Historical/superseded prompt candidates in `06_PATTERNS/` are cold provenance unless a comparison/audit requires them.
+
+## Prompt/instruction architecture rationale
+The operational rule is already in `runtime/PROJECT_CARD.md`. Only when auditing/changing that durable architecture read:
+- `00_SYSTEM/DECISIONS/DEC-20260827-011.md`
+- `03_RESEARCH/PROMPT_RUNTIME_BOUNDARY_20260827.md`
+- `03_RESEARCH/CONTINUOUS_FASHION_PHOTO_CONTROL_ONTOLOGY_20260826.md` when the photographic control ontology itself is material.
 
 ## Empirical intake
 When the user reports actual production behavior or outcomes:
