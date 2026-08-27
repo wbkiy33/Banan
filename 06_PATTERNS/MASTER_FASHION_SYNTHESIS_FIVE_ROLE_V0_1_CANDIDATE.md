@@ -1,15 +1,35 @@
 # MASTER — Five-Role Fashion Synthesis v0.1 CANDIDATE
 
 **Status:** WORKING CANDIDATE / not validated / not an OPERATIONAL_RULE  
-**Date:** 2026-08-26  
+**Created:** 2026-08-26  
+**Updated:** 2026-08-27  
 **Scope:** Magnific Spaces + Nano Banana Pro + apparel high-fidelity  
-**Purpose:** final synthesis only — create a new professional photographic fashion image from five deliberately separated authorities. Preparation of the five authorities is handled by separate schemes.
+**Purpose:** semantic final-synthesis contract for five deliberately separated authorities. This file documents the full authority model; under `DEC-20260827-011`, its full text is **not presumed to be the optimal runtime Image Generator prompt**. Preparation of the five authorities is handled by separate schemes.
 
 ## Task invariant
 
 Create one new photograph of the exact intended character wearing the exact intended apparel product, inside the exact intended environment and lighting condition, photographed according to the intended photographic/camera style and the intended pose.
 
-The MASTER does not create or repair the five authorities. It combines them without allowing one authority to redefine another.
+The scheme does not create or repair the five authorities. It combines them without allowing one authority to redefine another.
+
+## Runtime compilation boundary
+
+Separate the **semantic contract** in this file from the **runtime prompt** used for one generation.
+
+Runtime target: the minimum sufficient current-task specification that preserves:
+- the task invariant;
+- required authority bindings/conflict boundaries;
+- required success criteria;
+- case-specific corrective details when evidence shows they are needed.
+
+Do not repeat the full ontology merely because it exists. Do not remove required constraints merely to shorten the prompt. Visual References remain first-class inputs and should not be text-serialized redundantly without a reason.
+
+Until controlled evidence exists, treat prompt detail as an experiment variable with three useful comparison classes:
+- `MINIMAL` — task invariant + necessary role bindings/current-shot instructions;
+- `BOUNDED` — MINIMAL + only material conflict/fidelity/derived-physics boundaries;
+- `FULL CONTRACT` — the complete contract rendering below, retained as a baseline candidate.
+
+No class is validated as universally superior.
 
 ## Space-wide reserved names
 
@@ -169,7 +189,9 @@ This text defines, as needed:
 
 ---
 
-# MASTER PROMPT
+# FULL CONTRACT RENDERING — baseline candidate
+
+The following text is the complete semantic rendering of the scheme. It is retained for documentation and as the `FULL CONTRACT` experiment baseline; it is not the default verbosity rule.
 
 Create one new highly detailed, professional, photorealistic fashion photograph by combining the five declared authorities.
 
@@ -264,19 +286,15 @@ Connect:
 - `FASHION_ENVIRONMENT`.
 
 ### Text relations
-The `MASTER_FASHION_SYNTHESIS` Text node contains resolved references to:
-- `@FASHION_PRODUCT`;
-- `@FASHION_CHARACTER`;
-- `@FASHION_ENVIRONMENT`;
-- `@FASHION_STYLE`;
-- `@FASHION_POSE`.
+The full `MASTER_FASHION_SYNTHESIS` Text node may retain the complete scheme contract and resolved references for documentation/testing.
 
-### Image Generator prompt candidate
+The exact runtime text passed to Image Generator is a separate experiment variable. Direct use of:
 ```text
 @MASTER_FASHION_SYNTHESIS
 ```
+is retained only as the `FULL CONTRACT` baseline candidate, not as a validated default.
 
-The exact behavior of nested/resolved Text relations versus direct generator mentions remains an exact-Magnific-Spaces implementation question and must be tested before treating this topology as validated.
+`MINIMAL` and `BOUNDED` runtime realizations must preserve the same semantic authority contract while emitting less text. Exact implementation through manual Text, Assistant compilation, nested/resolved mentions or direct generator mentions remains an exact-Magnific-Spaces implementation question and must be tested before promotion.
 
 ---
 
@@ -293,5 +311,6 @@ The exact behavior of nested/resolved Text relations versus direct generator men
 9. Exact physical Reference count/allocation limits and marginal conflict cost in current Nano Banana Pro Spaces.
 10. Nested MASTER relations vs direct generator mentions for the five roles.
 11. Whether explicit text enumeration of SKU-critical features is needed in addition to an ideal prepared `@FASHION_PRODUCT`, as official high-fidelity guidance recommends describing critical details when preservation matters.
+12. Controlled `MINIMAL` vs `BOUNDED` vs `FULL CONTRACT` runtime prompt comparison on the same references/settings/shot using SKU, character, environment, camera, pose and photographic-coherence QC.
 
 No backlog item is a validated rule.
