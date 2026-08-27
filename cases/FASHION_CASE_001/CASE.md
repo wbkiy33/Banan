@@ -112,21 +112,22 @@ Acceptance state of persistent `@FASHION_CHARACTER`: **NOT YET ACCEPTED**.
 ### Current Spaces implementation state
 As of 2026-08-27:
 - `CHARACTER_BRIEF` Text node exists and contains the accepted brief above;
-- no accepted `CHARACTER_IDENTITY_ANCHOR` exists yet;
+- `CHARACTER_ANCHOR_BUILD` Text node exists and contains the reusable identity-anchor build contract;
+- `CHARACTER_ANCHOR_BUILD` resolves `@CHARACTER_BRIEF` by mention;
+- `CHARACTER_ANCHOR_BUILD` is connected by Text output to the Prompt input of the Image Generator named `CHARACTER_IDENTITY_ANCHOR`;
+- `CHARACTER_IDENTITY_ANCHOR` uses Nano Banana Pro;
+- no image Reference is connected at this stage;
+- no anchor candidate has yet been accepted as exact visual identity;
 - no BODY/HEAD normalized artifact exists yet;
 - no accepted `@FASHION_CHARACTER` asset exists yet.
 
 Do not infer that images shown in ChatGPT or discussed conceptually already exist as Spaces nodes/assets.
 
 ### Next CHARACTER action
-Use the reusable NEW CHARACTER compiler in `06_PATTERNS/active/PERSISTENT_AUTHORITY_ARTIFACT_PREPARATION.md`:
-
-`accepted @CHARACTER_BRIEF + reusable IDENTITY_ANCHOR_BUILD_CONTRACT -> CHARACTER_IDENTITY_ANCHOR candidate(s)`
-
-Then explicitly accept one candidate before any downstream multi-view normalization.
+Run controlled identity-anchor candidate sampling from the unchanged accepted brief and unchanged reusable build contract. All candidates in one selection round must use identical prompt content and execution settings; only model sampling may differ. Explicitly accept one candidate before any downstream multi-view normalization.
 
 ## Current work position
-The immediate active production task is NEW CHARACTER identity-anchor creation/QC.
+The immediate active production task is NEW CHARACTER identity-anchor candidate generation and QC.
 
 When later synthesizing series shots, preserve the accepted PRODUCT/CHARACTER/ENVIRONMENT/STYLE authorities and vary only the shot-state dimensions required by the current shot contract.
 
