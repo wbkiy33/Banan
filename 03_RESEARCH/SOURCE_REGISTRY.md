@@ -147,6 +147,15 @@ For current Magnific Spaces behavior, prefer current official Magnific sources p
 - Limitation: capability positioning does not establish Magnific Spaces controls or product-SKU accuracy rate.
 - Freshness: high.
 
+### OG-20260827-003 — Nano Banana Pro prompting tips / control separation
+- Authority: official Google product guidance
+- URL: https://blog.google/products-and-platforms/products/gemini/prompting-tips-nano-banana-pro/
+- Verified: 2026-08-27
+- Surface/scope: Nano Banana Pro prompting guidance / underlying model family; not Magnific Spaces implementation semantics
+- Supports: Google separately frames subject, composition, action, location, style and editing instructions; advanced control guidance additionally addresses composition/aspect ratio, camera/lighting details and explicit roles for uploaded reference images. This supports treating independently variable scene/control dimensions separately and assigning explicit semantic roles to references.
+- Limitation: does not prescribe Banan's 4+3+1 architecture, does not prove that any specific node/reference topology is optimal in Magnific Spaces, and does not establish a causal quality gain for Banan's exact stack.
+- Freshness: high.
+
 ### PR-20260826-001 — ReWeaver: topology-accurate garment reconstruction
 - Authority: peer-reviewed CVPR 2026
 - URL: https://openaccess.thecvf.com/content/CVPR2026/html/Li_ReWeaver_Towards_Simulation-Ready_and_Topology-Accurate_Garment_Reconstruction_CVPR_2026_paper.html
@@ -200,6 +209,7 @@ For current Magnific Spaces behavior, prefer current official Magnific sources p
 
 - `03_RESEARCH/MAGNIFIC_SPACES_CORE_INTEGRATION_CONTRACT.md`
 - `03_RESEARCH/NANO_BANANA_PRO_APPAREL_SKU_FIDELITY_20260826.md`
+- `03_RESEARCH/NANO_BANANA_PRO_FASHION_CONTROL_ARCHITECTURE_20260827.md`
 
 ---
 
