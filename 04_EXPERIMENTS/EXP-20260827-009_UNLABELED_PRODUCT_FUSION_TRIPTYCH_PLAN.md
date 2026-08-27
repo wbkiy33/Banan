@@ -1,8 +1,8 @@
 # EXP-20260827-009 — Unlabeled PRODUCT evidence fusion into standardized triptych
 
-**Status:** PLAN / NOT RUN
-**Date:** 2026-08-27
-**Surface/model:** Magnific Spaces + Nano Banana Pro through Spaces Image Generator
+**Status:** RUN 1 OBSERVED / QUALITATIVE; NOT FORMALLY SCORED  
+**Date:** 2026-08-27  
+**Surface/model:** Magnific Spaces + Nano Banana Pro through Spaces Image Generator  
 **Case:** `cases/FASHION_CASE_001/CASE.md`
 
 ## Question
@@ -13,51 +13,35 @@ A result-first prompt using all incoming images jointly, without per-image role 
 
 This is a hypothesis, not an operational rule.
 
-## Fixed inputs
-- same complete set of current trousers source images;
-- all image inputs supplied without individual role descriptions;
-- one Text node identifying the target object only;
-- same Image Generator/model/settings for repeated runs where possible.
+## Run 1 condition
+- same current trousers source-image set used jointly;
+- image inputs supplied without individual role descriptions;
+- one minimal text cue identifying the target object;
+- standardized white-background three-view output contract;
+- no detailed garment truth serialized into the build prompt.
 
-## Independent variable / test condition
-Baseline condition deliberately removes per-image semantic mapping and detailed garment descriptions.
+The baseline text/prompt wording used for the first run was the then-current English candidate. Language was **not** an experimental variable and no language-quality conclusion may be drawn from this run.
 
-Minimal target text block:
-`trousers`
-
-The main prompt references that text block and treats all connected images jointly.
-
-## Controlled output contract
+## Controlled output contract used
 Create exactly one horizontal triptych of the same exact trousers on a pure white background:
 - LEFT: exact front view;
 - CENTER: 45° three-quarter view;
 - RIGHT: true 90° side view;
 - garment only, no visible person;
-- preserve the worn shape/fit/volume inferred from all source images rather than flattening the garment;
+- preserve worn shape/fit/volume inferred from all source images rather than flattening the garment;
 - identical scale, framing and neutral studio presentation across all three views;
 - no text, labels, borders or additional objects.
 
-## Runtime prompt candidate
-```text
-Use all input images together to reconstruct the exact same @PRODUCT_SUBJECT, including its complete visible construction, proportions, details, material character, and the way it actually fits, hangs and carries volume when worn.
+## Run 1 observation
+The user evaluated the result as **overall not bad** and good enough to continue testing the simple collective-evidence approach before introducing per-reference role maps.
 
-Create exactly three photorealistic studio views of this same exact item arranged horizontally on a pure white background:
+Durable observation:
+- `02_EMPIRICAL/OBS-20260827-015_UNLABELED_PRODUCT_FUSION_FIRST_RUN.md`.
 
-LEFT — exact front view.
-CENTER — 45° three-quarter view.
-RIGHT — true 90° side view.
+No formal invariant-by-invariant score, repeated run family or complete exact settings capture was recorded; therefore this is not an `EXPERIMENT_RESULT` proving the hypothesis.
 
-Show the garment alone with no visible person, while preserving its real worn shape, fit, width, length, volume and drape inferred from all input images. Do not flatten, simplify, redesign or substitute the item.
-
-Keep exactly the same garment in all three views. Use identical scale and framing: full item completely visible, centered, with equal margins and the same item size in every view.
-
-Neutral straight camera. Soft even studio lighting. Pure white seamless background.
-
-Exactly three views only. No text, labels, borders or additional elements.
-```
-
-## Predefined QC
-Evaluate against canonical current PRODUCT truth in `CASE.md`:
+## Predefined QC still applicable
+Evaluate future repetitions against canonical current PRODUCT truth in `CASE.md`:
 1. same SKU across all three panels;
 2. extreme very-wide leg volume preserved;
 3. waistband construction preserved;
@@ -81,11 +65,22 @@ Evaluate against canonical current PRODUCT truth in `CASE.md`:
 - output-contract failure;
 - material-character loss.
 
-## Confounders
+## Confounders / exact-surface unknowns
 - exact current Spaces reference cap/order behavior remains not fully characterized;
 - some source details may be visually ambiguous or absent;
-- generator stochasticity / no documented user seed control;
+- generator stochasticity;
+- generic Magnific Spaces Image Generator documentation lists Seed as **model-dependent**; exact Seed availability for Nano Banana Pro in the user's current inspector remains `UNKNOWN` until observed;
 - hidden platform preprocessing may affect reference resolution.
 
-## Decision rule
-Do not promote this baseline from one attractive result. Record the first run as evidence. If it preserves SKU truth surprisingly well, retain as the simplest candidate and repeat. If it fails, add only the minimum disambiguation necessary for the observed failure rather than immediately restoring historical per-reference role maps.
+## Decision after Run 1
+Do not add per-image role descriptions merely because the inputs are heterogeneous. The current evidence supports one smaller next intervention:
+
+- keep all visual inputs collective/unlabeled;
+- consolidate the text-side PRODUCT identity + verified corrective facts into one `PRODUCT_SPEC`;
+- keep the same narrow PRODUCT_BUILD/output contract;
+- compare minimal vs enriched `PRODUCT_SPEC` under matched conditions.
+
+Next plan:
+- `04_EXPERIMENTS/EXP-20260827-010_PRODUCT_SPEC_COMPLEMENT_TEST.md`.
+
+The triptych itself remains a test representation, not an accepted universal PRODUCT format.
