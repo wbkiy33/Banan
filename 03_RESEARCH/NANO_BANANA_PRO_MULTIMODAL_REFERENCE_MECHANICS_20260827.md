@@ -1,265 +1,207 @@
 # NANO BANANA PRO — MULTIMODAL REFERENCE MECHANICS
 
 **Verified:** 2026-08-27  
-**Scope:** Nano Banana Pro = `gemini-3-pro-image`, with special attention to use through Magnific Spaces Image Generator.  
-**Purpose:** explain what can be established about the path from text + multiple image references to a generated image, distinguish text from image input mechanically, and mark exact internal/Spaces details that remain unknown.
+**Scope:** Nano Banana Pro = `gemini-3-pro-image`, with special attention to Magnific Spaces Image Generator  
+**Status:** current bounded research; not an `OPERATIONAL_RULE`
 
 ## Executive conclusion
+The strongest current abstraction is:
 
-The strongest current model is **not** “the prompt is converted to a caption and the references are copied into it”, and it is also **not justified** to model Nano Banana Pro as a conventional Stable-Diffusion-style text encoder + diffusion UNet.
+`text tokens + visual tokens -> joint multimodal model computation -> generated image`
 
-What is externally supported is:
+What is externally supported:
+1. Magnific Spaces supplies distinct Text Prompt and Image Reference channels to Image Generator.
+2. Nano Banana Pro / Gemini 3 Pro Image is natively multimodal and accepts text + image inputs.
+3. Gemini documentation treats image inputs as finite visual/tokenized representations, not immutable pixel locks.
+4. Google demonstrates multi-image object/person composition and recommends clear reference naming/roles **when role assignment is needed**.
+5. Exact Nano Banana Pro visual tokenizer, decoder, reference weighting, role-binding mechanism and Magnific request serialization are not public.
 
-1. Magnific Spaces passes **typed Text and Image data** into the Image Generator; its `Reference` port accepts multiple images.
-2. Nano Banana Pro is a **natively multimodal reasoning model** based on Gemini 3 Pro.
-3. Gemini input is tokenized across modalities: text becomes text tokens; images consume visual/image tokens after visual preprocessing. Current Gemini documentation explicitly counts image inputs as tokens and tiles larger images.
-4. Gemini 3 Pro is a sparse **Mixture-of-Experts Transformer** with native multimodal support. The model therefore processes text and visual information inside one multimodal transformer context rather than requiring the image to be reduced to a natural-language description first.
-5. Text can assign **semantic roles** to image inputs (for example, one image for pose and another for style). Google explicitly recommends defining the role of each uploaded reference.
-6. Gemini 3 image generation uses an enabled-by-default **Thinking** process and may generate up to two interim “thought images” to test composition/logic before the final image.
-7. The exact visual tokenizer, image-output decoder/generator, attention topology, role-binding implementation, reference weighting, and Magnific-to-Google request serialization are **not publicly documented** for Nano Banana Pro.
+Operationally:
+- **image = high-bandwidth but semantically broad visual evidence**;
+- **text = semantically explicit task/spec/disambiguation information**.
 
-Operationally, an image reference should be treated as a **high-bandwidth visual evidence channel**, while text is a **semantic control / disambiguation channel**. Text tells the model what meaning and authority to assign to portions of the visual evidence; it does not create a hard feature lock.
+Crucial correction under current Banan evidence: this does **not** imply that every reference image requires an explicit textual role. Several images may all contribute jointly to one semantic authority when no material source conflict needs to be explained.
 
 ---
 
-## 1. Magnific Spaces layer: what is actually sent downstream
+## 1. Magnific Spaces layer
 
 ### EXTERNAL_FACT
-Official Magnific Spaces documentation describes typed dataflow:
-- Text nodes carry Text;
-- image/media nodes carry Image;
-- the Image Generator accepts a Text prompt plus optional reference image(s);
-- the `Reference` input accepts multiple images, with a model-dependent limit.
+Official Magnific Spaces documentation describes:
+- Text data from Text/Prompt;
+- multiple Image References through Image Generator `Reference`;
+- model-specific reference limits and controls.
 
 Sources:
 - https://www.magnific.com/ai/docs/nodes-and-connections
 - https://www.magnific.com/ai/docs/image-nodes
+- https://www.magnific.com/ai/docs/image-models-and-modes
 
-### Important boundary
-Spaces documentation establishes **workflow dataflow**, not the exact request body sent to Google. It does not disclose:
-- whether references are resized/recompressed before model submission;
-- the ordering assigned to multiple connected images;
-- whether a Text-node `@mention` of an image is serialized as a true image part, metadata, or another internal representation;
-- whether Magnific wraps, rewrites, or augments the user's prompt for Nano Banana Pro;
-- whether all model-side controls exposed by Google are passed through unchanged.
+### Exact-surface UNKNOWN
+Current docs do not disclose:
+- exact ordering/serialization of several Reference connections to Nano Banana Pro;
+- hidden resize/recompression;
+- whether an image-node `@mention` equals a physical Reference;
+- whether Magnific wraps/rewrites prompts;
+- exact selected-model Seed/other inspector controls in the user's current account.
 
-Therefore these are `UNKNOWN` for the exact Magnific Spaces stack until directly measured or documented.
-
-### Operational consequence
-For a reference whose visual content is authoritative, the most defensible current path is to ensure it is supplied through the generator's actual **Image / Reference input**. Text should then describe the reference's semantic role and boundaries. A text mention alone should not be assumed equivalent to a direct image input until exact-stack testing proves equivalence.
+For authoritative visual content, direct Image Generator `Reference` remains the best-documented path.
 
 ---
 
-## 2. Text input and image input are mechanically different
+## 2. Text and image inputs carry different information
 
 ### Text
-Text is tokenized into discrete language tokens, mapped into learned internal representations, and processed by the Transformer.
-
-Text is especially efficient for:
+Efficient for:
 - task intent;
-- semantic role assignment;
-- relations between references;
-- priorities and conflict policy;
-- allowed vs prohibited changes;
-- naming abstract properties that may not be visually unambiguous.
+- semantic specification;
+- relations between different authorities;
+- priorities/conflict policy;
+- allowed/prohibited changes;
+- discrete facts and absences difficult to infer visually.
 
-Text is poor at losslessly encoding exact visual microgeometry, texture, proportions, subtle identity cues, or all spatial relationships of a real garment/person/scene.
+Text is poor at losslessly serializing exact visual microgeometry, texture, identity or all spatial relations.
 
 ### Image
-Current Gemini documentation states that **all input, including images, is tokenized**. It documents image-token budgeting and visual tiling for larger images; Gemini 3 also exposes `media_resolution`, which controls the token budget allocated to visual inputs.
+Gemini documentation describes image inputs as tokenized/processed visual input with finite resolution/token budget.
 
 Sources:
 - https://ai.google.dev/gemini-api/docs/tokens
 - https://ai.google.dev/gemini-api/docs/image-understanding
 
-This means the model does not receive a photograph as a magical immutable bitmap authority. The image is transformed into an internal visual representation with finite token/compute budget.
+Images therefore carry much richer visual information, but every visible property is present together: desired product truth plus incidental body/pose/background/light/etc.
 
 ### INFERENCE
-The practical distinction is therefore:
-
-- **text = low-bandwidth but semantically explicit control**;
-- **image = high-bandwidth but semantically ambiguous visual evidence**.
-
-The image contains far more visual detail than a short description, but it does not inherently tell the model **which** visible details must control the result. Text supplies that disambiguation.
-
-This explains why the pair
-
-`reference image + explicit role`
-
-is normally more controllable than either:
-
-`reference image alone`
-
-or
-
-`long textual serialization of everything visible in the reference`.
+Use text for semantic information the visual evidence does not make sufficiently explicit. Do not automatically convert every visible property into text.
 
 ---
 
-## 3. What happens inside the Gemini/Nano Banana Pro reasoning context
+## 3. Role assignment: conditional, not universal
 
-### EXTERNAL_FACT
-The Gemini 3 Pro Image model card states:
-- Nano Banana Pro is `Gemini 3 Pro Image`;
-- it is natively multimodal;
-- it accepts text and image inputs;
-- it is based on Gemini 3 Pro.
-
-Source:
-- https://deepmind.google/models/model-cards/gemini-3-pro-image/
-
-The Gemini 3 Pro model card states that Gemini 3 Pro is a sparse **Mixture-of-Experts Transformer** with native multimodal support for text, vision, and audio. It dynamically routes input tokens to subsets of model parameters (“experts”).
-
-Source:
-- https://deepmind.google/models/model-cards/gemini-3-pro/
-
-### INFERENCE — joint multimodal conditioning
-The best-supported mechanistic abstraction is:
-
-`text tokens + visual tokens -> shared multimodal transformer computation -> task/scene representation -> image-generation reasoning/output`
-
-This should be understood as **joint conditional inference**, not as independent votes from two image references plus a prompt.
-
-The model's learned attention/routing can connect language concepts such as “the trousers from Image A” with visual features represented by the tokens originating from Image A. Those associations are learned and probabilistic, not hard database pointers to an exact garment mesh or identity vector.
-
-### What role instructions do
-Google explicitly recommends: “When using uploaded images, clearly define the role of each.” Example roles include one image for pose, another for style, another for background.
-
-Source:
-- https://blog.google/products-and-platforms/products/gemini/prompting-tips-nano-banana-pro/
-
-Thus a statement such as:
-
-`Image A controls garment design and construction; Image B controls person identity and body proportions; do not inherit pose/background from either.`
-
-is best understood as **semantic routing/disambiguation inside the multimodal context**. It increases the probability that the model associates the right visual evidence with the right output dimension. It does **not** create a guaranteed isolated channel, mask, layer, or immutable lock unless the product surface supplies such a dedicated mechanism.
-
----
-
-## 4. Multiple references: why conflicts and bleed happen
-
-Suppose two references contain overlapping information:
-- Reference A shows the correct trousers but also a particular body, pose and location.
-- Reference B shows the correct person but also different clothes, pose and lighting.
-
-Both images contribute visual tokens containing **all visible information**, not only the features the user cares about.
-
-### INFERENCE
-The model must solve a latent assignment problem:
-- which visual evidence identifies the product?
-- which identifies the person?
-- which details are incidental?
-- which properties must remain stable?
-- which properties should be regenerated for the requested shot?
-
-Explicit role/boundary text reduces ambiguity in that assignment. This is the mechanistic reason to use semantic authorities such as PRODUCT / CHARACTER / ENVIRONMENT rather than assuming a reference “means” only one thing by itself.
-
-### Important limitation
-A role declaration is **soft conditional control**. If references are contradictory, low quality, visually entangled, or the requested transformation is difficult, the model can still blend identities, transfer incidental styling, alter garment details, or hallucinate missing structure. Google itself lists complex image blending, fine-detail fidelity and character consistency as imperfect capabilities.
+Google/DeepMind guidance supports clearly identifying characters/objects/references when maintaining consistency or composing several distinct subjects/roles.
 
 Sources:
-- https://deepmind.google/models/gemini-image/pro/
-- https://deepmind.google/models/model-cards/gemini-3-pro-image/
-
----
-
-## 5. Thinking and image synthesis
-
-### EXTERNAL_FACT
-Google's current Gemini image-generation documentation states that Gemini 3 image models use a mandatory Thinking process for complex image prompts. The model can generate up to two interim **thought images** to test composition and logic; the final thought-image stage becomes the final rendered image.
-
-Source:
+- https://deepmind.google/models/gemini-image/prompt-guide/
 - https://ai.google.dev/gemini-api/docs/image-generation
 
-### INFERENCE
-For multi-reference composition, the model should therefore not be conceptualized as immediately “painting pixels from references”. There is a reasoning/generation trajectory in which it can form and revise an intermediate visual solution before producing the final output.
+### Case A — different semantic authorities
+Example:
+- one image supplies PRODUCT;
+- another supplies CHARACTER;
+- another supplies ENVIRONMENT.
 
-### UNKNOWN
-Google does not publicly specify for Nano Banana Pro:
-- exact visual-tokenizer architecture/codebook;
-- whether final image generation is autoregressive, diffusion-based, hybrid, or uses another decoder at every stage;
-- exact token-to-pixel decoder;
-- exact attention maps or reference weighting;
-- how the interim thought images are internally conditioned on each reference.
+Here role/boundary text can materially reduce assignment ambiguity.
 
-The older Gemini 1 technical report documented native image output through **discrete image tokens**, but that is historical family evidence and must not be promoted to a claim that Gemini 3 Pro Image uses the identical tokenizer/decoder architecture.
+### Case B — several images of one semantic authority
+Example:
+- several photographs all provide evidence for the same trousers SKU.
 
-Historical source:
-- https://deepmind.google/gemini/gemini_1_report.pdf
+Here per-image role text is **not automatically necessary**. The current Banan exact-stack PRODUCT baseline produced a broadly promising qualitative result from heterogeneous unlabeled same-PRODUCT images.
 
----
+Evidence:
+- `02_EMPIRICAL/OBS-20260827-015_UNLABELED_PRODUCT_FUSION_FIRST_RUN.md`.
 
-## 6. Nano Banana Pro is not mechanically representative of every image model
+Current policy:
+- start collectively;
+- add individual source-role/precedence language only after a demonstrated ambiguity/conflict or measured benefit.
 
-The user's broad intuition that text and images become machine-readable representations is directionally correct, but the claim that **all** image-generation neural networks work the same way is false.
-
-### Contrast: classic diffusion text-to-image
-Google's original Imagen architecture used:
-- a frozen T5 text encoder;
-- text embeddings as conditioning;
-- a conditional diffusion model to generate a low-resolution image;
-- diffusion super-resolution stages.
-
-Source:
-- https://imagen.research.google/
-
-Other diffusion control systems may use cross-attention, adapters, ControlNet-like branches, inversion, or dedicated image encoders. In those systems, text and reference images can enter through physically different conditioning paths.
-
-Nano Banana Pro instead belongs to Google's **native multimodal Gemini Image** family. Therefore operational intuitions learned from Stable Diffusion / SDXL / ControlNet / IP-Adapter should not be transferred as statements about Nano Banana Pro internals without evidence.
+### Why this matters
+An unnecessary reference-role map consumes text/graph complexity and can incorrectly promote incidental source differences into artificial authorities.
 
 ---
 
-## 7. Practical model for Banan apparel work
+## 4. Multiple references and conflict
+If two images carry overlapping but contradictory information, the model must probabilistically resolve which evidence controls which output property.
 
-For current production reasoning, use this abstraction:
+Role/conflict text can help, but remains soft conditional guidance rather than a hard feature lock.
 
-### A. Visual truth channel
-References provide direct evidence for things that are expensive or lossy to verbalize:
-- exact garment silhouette and proportions;
-- construction details;
-- face/head/body identity;
-- environment geometry/materials;
-- photographic appearance.
+Google/DeepMind materials acknowledge that image blending, detail fidelity and consistency remain imperfect capabilities.
 
-### B. Semantic authority channel
-Text defines:
-- which reference owns which dimension;
-- which visible properties are critical;
-- which incidental properties must not transfer;
-- what changes in the current shot;
-- what must remain invariant;
-- success criteria.
+Therefore:
+- distinguish persistent authorities;
+- isolate true conflicts;
+- do not invent conflicts simply because inputs are multiple.
 
-### C. Generative reconstruction
-The model does not literally paste the truth channels together. It **reconstructs a new image** conditioned on the joint multimodal context. Pose-dependent cloth folds, occlusion, perspective, lighting interaction and newly visible surfaces are synthesized rather than copied verbatim.
+---
 
-### D. QC implication
-Because reference adherence is probabilistic rather than a hard lock, garment/SKU truth, identity truth and photographic plausibility must be evaluated independently after generation.
+## 5. PRODUCT-specific consequence
+For PRODUCT preparation, Banan currently uses this abstraction:
+
+### Visual channel
+All relevant product images jointly carry:
+- silhouette/proportions;
+- construction;
+- material appearance;
+- supported worn fit/volume;
+- local details at whatever scale the sources expose.
+
+### Text channel
+One `PRODUCT_SPEC` can carry:
+- product identity/category;
+- verified discrete SKU facts;
+- absence facts;
+- ambiguity resolution;
+- targeted correction of observed redesign failures.
+
+### Build/runtime channel
+`PRODUCT_BUILD` owns the current requested artifact format/output contract.
+
+Current shape:
+
+`ALL PRODUCT VISUAL EVIDENCE + PRODUCT_SPEC -> PRODUCT_BUILD -> artifact`
+
+Do not create permanent `PRODUCT_TARGET + PRODUCT_CLARIFICATIONS` or `CONSTRUCTION + WEAR + DETAIL` physical nodes unless the split passes `DEC-20260827-014`.
+
+---
+
+## 6. Generative reconstruction / derived physics
+The model reconstructs a new image conditioned on the multimodal context; it does not literally paste references together.
+
+Pose-dependent:
+- folds;
+- wrinkles;
+- occlusion;
+- perspective;
+- light/shadow interaction;
+- contact relationships
+
+should normally be regenerated while stable underlying product/person/location truth is preserved.
+
+This aligns with current SCHEME-002 semantics.
+
+---
+
+## 7. Prompt language
+No reviewed model/surface source establishes English as a required or generally superior language for Nano Banana Pro.
+
+Google DeepMind's prompt guide explicitly supports multilingual/localized prompting. Therefore language is a runtime implementation variable, not a semantic authority or architecture requirement.
+
+Current rule:
+- choose the clearest task/operator language;
+- keep language fixed within matched comparisons when not testing language;
+- test Russian vs English only if the difference becomes materially relevant.
 
 ---
 
 ## 8. Current operational implications
-
-1. Do not duplicate all visible reference information into text by default. The image is already a first-class visual channel.
-2. Use text where it adds **semantic information the pixels do not specify**: authority, role, priority, exclusions, current task and success criteria.
-3. If two references overlap semantically, explicitly state which one wins for each contested dimension.
-4. Avoid asking one reference to be simultaneously the authority for unrelated dimensions unless that is actually intended.
-5. High-resolution/detail references can matter because visual inputs have finite token/resolution budgets; however the exact Magnific preprocessing and media-resolution policy remain unknown.
-6. More references are not automatically better: every extra image adds useful evidence **and** additional incidental/conflicting evidence. Optimal count is task-dependent and remains an experiment question in the exact Spaces stack.
-7. Do not infer a hard “reference lock” from wording such as “preserve exactly”. Such wording is useful conditioning, not a cryptographic guarantee.
-8. For critical references in Spaces, prefer direct `Reference` input plus textual role assignment. Treat mention-only propagation as experiment-required until exact serialization is established.
+1. Use direct `Reference` for visual truth images unless testing another propagation mechanism.
+2. Use text where it adds semantic/task information not already adequately carried by the images.
+3. Explicitly role-map references when distinct semantic authorities or real conflicts require it.
+4. For multiple same-authority images, collective unlabeled processing is a valid simplest candidate.
+5. More references are not automatically better; evaluate marginal information gain vs conflict/complexity.
+6. Do not infer a hard lock from wording such as “preserve exactly”.
+7. Do not split one semantic authority physically without a functional/evidence reason.
+8. Prompt language is not fixed by architecture.
 
 ---
 
-## 9. High-value unknowns for exact-stack experiments
+## 9. High-value exact-stack unknowns
+- direct Reference vs image-node `@mention` semantics;
+- stable Reference ordering/indexing;
+- reference resize/recompression;
+- reference-strength normalization/dilution as count changes;
+- when explicit per-image roles improve same-PRODUCT reconstruction;
+- exact current Nano Banana Pro Spaces reference cap;
+- exact selected-model Seed/other inspector controls.
 
-### EXPERIMENT-REQUIRED
-- Direct Reference connection vs Text-node `@mention` only: are outputs and model-visible inputs equivalent?
-- Does connection order determine stable reference indexing/ordinal semantics?
-- Does Spaces resize/compress references differently depending on source resolution?
-- Is there any hidden/reference-strength normalization as reference count grows?
-- Does one reference dilute attention to another at fixed task complexity?
-- Does explicit role assignment measurably improve garment/identity separation over unlabeled references?
-- Does a compact authority contract outperform a full visual restatement when references already carry the visual truth?
-
-These questions should be answered by controlled exact-stack tests, not by extrapolation from the Gemini API.
+These are experiment/characterization questions, not universal blockers.
