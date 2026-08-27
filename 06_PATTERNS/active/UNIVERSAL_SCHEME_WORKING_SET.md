@@ -28,11 +28,13 @@ Persistent-authority preparation contract:
 
 Current architecture decisions:
 - `00_SYSTEM/DECISIONS/DEC-20260827-012.md` — persistent truth + shot-state controls;
-- `00_SYSTEM/DECISIONS/DEC-20260827-013.md` — composite CHARACTER interface.
+- `00_SYSTEM/DECISIONS/DEC-20260827-013.md` — composite CHARACTER interface;
+- `00_SYSTEM/DECISIONS/DEC-20260827-014.md` — minimum-sufficient physical splitting + consolidated `PRODUCT_SPEC`.
 
 Research basis:
 - `03_RESEARCH/NANO_BANANA_PRO_FASHION_CONTROL_ARCHITECTURE_20260827.md`
 - `03_RESEARCH/NANO_BANANA_PRO_MULTIMODAL_REFERENCE_MECHANICS_20260827.md`
+- `03_RESEARCH/PRODUCT_MINIMUM_REPRESENTATION_AND_SPEC_INTERFACE_20260827.md`
 
 ### Persistent truth authorities
 1. `@FASHION_PRODUCT` — exact product/SKU truth.
@@ -42,11 +44,36 @@ Research basis:
 
 These are semantic authorities, not mandatory one-node/one-image realizations.
 
+### Physical-realization rule
+Physical nodes/references/text blocks are introduced only when they add necessary information/control. A conceptual subdimension is not by itself a reason to create a node.
+
+Apply the split gate from `DEC-20260827-014`:
+- different authority/conflict rule;
+- information scale/medium;
+- lifecycle/reuse;
+- independent optionality;
+- platform requirement;
+- or measured benefit.
+
+Same owner + same authority + same lifecycle + same consumer -> merge by default.
+
 ### Current preparation state
 - **CHARACTER — implemented for current workflow testing:** one semantic authority represented by `CHARACTER_FACE_ANCHOR + CHARACTER_BODY_ANCHOR + CHARACTER_IDENTITY`. NEW CHARACTER entry is deferred backlog.
-- **PRODUCT — current active problem:** determine the minimum sufficient PRODUCT/clothing representation. No old triptych, fixed view count or fixed reference count is current merely by historical presence.
+- **PRODUCT — current active problem:** determine the minimum sufficient physical PRODUCT representation. Current text-side preparation interface candidate is **one `PRODUCT_SPEC`** plus relevant visual evidence; no old triptych, fixed view count/reference count, per-image role map or `PRODUCT_TARGET + PRODUCT_CLARIFICATIONS` split is current by default.
 - **ENVIRONMENT — not yet implemented as a detailed reusable preparation contract.**
 - **SERIES STYLE — not yet implemented as a detailed reusable preparation contract; separate visual artifact remains optional.**
+
+### Current PRODUCT preparation compiler candidate
+
+`ALL RELEVANT PRODUCT VISUAL EVIDENCE + PRODUCT_SPEC -> ONE NARROW PRODUCT_BUILD TASK -> FIXED OUTPUT CONTRACT`
+
+- `PRODUCT_SPEC` owns textual SKU identity/disambiguation only;
+- PRODUCT_BUILD/runtime owns the requested artifact/output format;
+- same-PRODUCT visual inputs may be processed collectively without per-image labels unless ambiguity/conflict/evidence requires role mapping;
+- add complementary visual artifacts only when coverage/resolution/downstream QC requires them.
+
+### Prompt language
+No project-wide English runtime requirement exists. Prompt language is task/operator chosen unless controlled evidence establishes a material exact-stack difference. Keep language fixed when it is not the tested variable.
 
 ### Shot-state controls
 1. POSE / ACTION.
@@ -58,8 +85,6 @@ TASK + PRESERVATION / ALLOWED CHANGE + SUCCESS CRITERIA.
 
 Core synthesis model:
 `PERSISTENT TRUTH + CURRENT SHOT STATE + EXECUTION CONTRACT -> one coherent photograph`
-
-A semantic control dimension is not a requirement for a separate physical reference/node. Choose the minimum sufficient representation.
 
 Under `DEC-20260827-011`, the full semantic contract is not presumed to be the optimal runtime generator prompt. Runtime text is compiled per task.
 
@@ -75,8 +100,9 @@ Current case-specific state is owned only by:
 
 Validation plan:
 - `04_EXPERIMENTS/EXP-20260827-008_FASHION_CONTROL_DIMENSION_SPLIT_PLAN.md`
+- `04_EXPERIMENTS/EXP-20260827-010_PRODUCT_SPEC_COMPLEMENT_TEST.md`
 
-Key unresolved questions remain experiment-required: architecture benefit, PRODUCT representation, reference budget/order, nested Text-reference propagation, Group multi-image output behavior, exact-stack fidelity and useful runtime prompt detail.
+Key unresolved questions remain experiment-required: architecture benefit, final PRODUCT physical representation, reference budget/order, nested Text-reference propagation, Group multi-image output behavior, exact-stack fidelity and useful runtime prompt detail.
 
 ## Routing rule
 This file owns candidate selection only. It must not duplicate phase state, current case truth, research inventories or historical prompt versions.
