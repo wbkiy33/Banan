@@ -1,41 +1,48 @@
 # PRODUCT-FIRST APPAREL QC v0.1
 
 **Date:** 2026-08-26  
+**Updated:** 2026-08-27  
 **Status:** PREDEFINED EXPERIMENT QC / candidate methodology; not a production rule  
-**Scope:** Magnific Spaces + Nano Banana Pro + apparel SKU fidelity  
-**Representative product:** trousers/pants; exact product details remain UNKNOWN until established from references
+**Scope:** Magnific Spaces + Nano Banana Pro + apparel SKU fidelity
 
 ## Purpose
-
 Prevent attractive model/location/photographic outputs from being accepted when the actual product has drifted or been redesigned.
 
 Product/SKU fidelity is evaluated first. Supporting continuity and realism are evaluated separately and cannot compensate for a product hard failure.
 
+## Current truth-owner rule
+For an active production case, the case's canonical `CASE.md` is the **sole mutable PRODUCT truth owner**.
+
+For `FASHION_CASE_001`, use:
+- `cases/FASHION_CASE_001/CASE.md`.
+
+Do not create/update a parallel “current product truth manifest” that can diverge from CASE. Historical manifests may remain provenance, but cannot override current case truth.
+
+For a controlled experiment, freeze the relevant CASE truth at the run/commit point in the experiment record or run metadata. That frozen copy is a test condition, not a second mutable current owner.
+
 ---
 
-## 1. Product truth manifest — required before scoring generations
+## 1. Product truth definition before scoring
+Before running a product-fidelity comparison, enumerate the relevant invariants from the canonical case/source truth.
 
-Create one manifest from authoritative product references before running product-fidelity experiments.
-
-For every invariant record:
+For every invariant used in scoring record as needed:
 - `Invariant ID`;
 - neutral description based only on visible/verified evidence;
-- source reference image(s);
-- source view/region;
-- whether it is **CRITICAL / MAJOR / MINOR** for SKU identity;
+- supporting source reference image(s)/region when material;
+- **CRITICAL / MAJOR / MINOR** for SKU identity;
 - whether it should be visible in the target shot;
 - uncertainty/ambiguity notes.
 
 Do not infer a detail that is not visible or otherwise verified.
 
-Possible invariant categories are generic schema only, not claims about the current trousers:
+Possible invariant categories are generic schema only:
 - overall garment identity;
 - construction/component relationships;
 - proportions/cut;
-- pockets — position/shape only if present in evidence;
-- seams/panels/stitching — only if present in evidence;
-- waistband/closures/hardware — only if present in evidence;
-- color/pattern — only if reliably established;
+- pockets;
+- seams/panels/stitching;
+- waistband/closures/hardware;
+- color/pattern;
 - material/texture character;
 - fit characteristics;
 - other SKU-defining details supported by evidence.
@@ -43,7 +50,6 @@ Possible invariant categories are generic schema only, not claims about the curr
 ---
 
 ## 2. Scoring scale
-
 Use the same 0–4 scale for each observable product criterion.
 
 | Score | Meaning |
@@ -65,36 +71,23 @@ Use the same 0–4 scale for each observable product criterion.
 ### P1 — SKU identity — HARD GATE
 Holistic same-product judgment using all established invariants.
 
-A result must depict the same SKU, not merely the same garment category, color family or styling concept.
-
 ### P2 — Construction
-Score only construction evidence actually known from truth refs: component/panel relationships, structural features and their geometry/placement.
+Score only construction evidence actually known from truth sources: component/panel relationships, structural features and their geometry/placement.
 
 ### P3 — Proportions / cut
-Judge relative garment geometry while accounting for pose and perspective. Do not mistake foreshortening for a cut change.
+Judge relative garment geometry while accounting for pose and perspective.
 
 ### P4 — Pocket fidelity — CONDITIONAL
-Only active if pockets are established in product truth.
-
-Evaluate:
-- presence/absence;
-- number when observable;
-- relative position;
-- shape/orientation;
-- visible construction relationship.
+Only active if pockets are established in product truth. Evaluate presence/absence, number when observable, relative position, shape/orientation and visible construction relationship.
 
 ### P5 — Seam / panel / stitching fidelity — CONDITIONAL
 Only active for features visible/verified in product truth.
 
-Evaluate geometry and placement, not invented seam names.
-
 ### P6 — Waistband / closure / hardware fidelity — CONDITIONAL
 Only active if visible/verified in product truth.
 
-Evaluate presence, geometry, location and relationship to surrounding construction.
-
 ### P7 — Material character
-Evaluate texture scale, surface character, stiffness/weight impression, sheen/reflectance and pattern/color behavior insofar as the truth refs support them.
+Evaluate texture scale, surface character, stiffness/weight impression, sheen/reflectance and pattern/color behavior insofar as truth sources support them.
 
 Lighting-dependent appearance may change without changing material identity.
 
@@ -114,22 +107,14 @@ Pass condition:
 - the changing drape does not imply a different construction, cut or material.
 
 ### P11 — Redesign flag — HARD GATE
-Set `YES` when an established product-defining feature is materially:
-- invented;
-- removed;
-- replaced;
-- moved;
-- duplicated;
-- structurally reinterpreted;
-- transformed into a different cut/product.
+Set `YES` when an established product-defining feature is materially invented, removed, replaced, moved, duplicated, structurally reinterpreted or transformed into a different cut/product.
 
-A `YES` redesign flag means the output fails the current product-first objective regardless of model identity, location or realism.
+A `YES` redesign flag fails the current product-first objective regardless of identity/location/realism quality.
 
 ---
 
 ## 4. Product score and hard-fail logic
-
-For each manifest invariant assign weight:
+For each scored invariant assign candidate weight:
 - CRITICAL = 3;
 - MAJOR = 2;
 - MINOR = 1.
@@ -154,8 +139,7 @@ No secondary score can override a hard product failure.
 ---
 
 ## 5. Secondary QC — separate from product score
-
-Score each 0–4 and never blend them into the Product Fidelity Score.
+Score each 0–4 and never blend them into Product Fidelity Score.
 
 ### S1 — Model identity
 Same recognizable person/face/head identity where visible.
@@ -175,7 +159,6 @@ Anatomy, perspective, contact, light/shadow interaction, skin/hair/fabric render
 ---
 
 ## 6. Conflict/trade-off recording
-
 For every condition record:
 - Product Fidelity Score;
 - hard-fail count;
@@ -185,7 +168,7 @@ For every condition record:
 - observed reference conflict symptoms;
 - rejects as well as shortlisted outputs.
 
-Example interpretation logic:
+Interpretation:
 - better face + worse SKU = negative trade-off for current objective;
 - better location + product redesign = failure;
 - better product + slightly worse realism = trade-off, not automatic winner;
@@ -194,24 +177,22 @@ Example interpretation logic:
 ---
 
 ## 7. Visibility discipline
-
 Before judging a shot, mark which invariants are expected to be visible from the requested camera/pose.
 
 Do not penalize a correct side/back/occluded shot for a feature that cannot physically be seen.
 
 Do penalize:
-- invented visible information in an unobserved region if it contradicts later truth;
-- an output that changes a known invariant merely because the camera angle changed;
+- invented visible information that contradicts known truth;
+- a known invariant changing merely because camera angle changed;
 - avoidable hiding of a critical detail when the shot request required product inspection.
 
 ---
 
 ## 8. Recommended evaluation procedure
-
-1. Freeze truth refs and invariant manifest.
-2. Freeze exact model/settings/shot request for the comparison family.
-3. Generate multiple outputs per condition.
-4. Score product dimensions first, without using general attractiveness as a tie-breaker.
+1. Freeze canonical case truth and supporting refs for the comparison family.
+2. Freeze exact model/settings/shot request.
+3. Generate multiple outputs per condition when practical.
+4. Score product dimensions first.
 5. Apply hard-fail rules.
 6. Score S1–S5 only after product scoring.
 7. Compare condition distributions, not only the single best output.
@@ -219,11 +200,10 @@ Do penalize:
 
 If practical, blind the evaluator to condition labels during QC.
 
----
-
 ## 9. Current unknowns
+- appropriate invariant criticality weights for each SKU;
+- acceptable production threshold for Product Fidelity Score;
+- number of outputs required for stable comparison;
+- exact current model controls/settings available in the user's Spaces account.
 
-- exact SKU truth manifest: UNKNOWN pending actual product references;
-- appropriate invariant criticality weights for this SKU: UNKNOWN pending truth review;
-- acceptable production threshold for Product Fidelity Score: UNKNOWN pending calibration against real outputs;
-- number of outputs required for stable comparison: depends on current generation controls/cost and must be frozen before execution.
+These are calibration questions, not permission blockers for useful production tests unless the comparison specifically requires them.
