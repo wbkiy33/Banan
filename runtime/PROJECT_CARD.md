@@ -30,6 +30,14 @@ Rules:
 
 Durable basis: `DEC-20260827-011`. Evidence/rationale are cold by default in `03_RESEARCH/PROMPT_RUNTIME_BOUNDARY_20260827.md`.
 
+## Project Instructions delivery constraint
+User-supplied current ChatGPT UI evidence on 2026-08-27 shows the Project Instructions field rejects strings over **8000 characters**.
+
+Therefore:
+- `runtime/REBUILD_ORCHESTRATOR_INSTRUCTIONS.md` must stay below 8000 characters with safety margin;
+- before handing the full instruction to the user, count actual characters rather than estimating;
+- repository detail belongs in repository files, not in the external Project Instructions merely because it is important.
+
 ## Phase
 Phase/gate status is owned only by `01_ROADMAP/PROGRESS.md`.
 
@@ -52,7 +60,7 @@ Active index:
 - nested/resolved Text-reference propagation vs direct generator mentions remains experiment-required;
 - reusable preparation formats are candidates, not proven universal optima;
 - exact useful prompt detail for current Nano Banana Pro fashion synthesis remains experiment-required;
-- **external ChatGPT Project Instructions are confirmed stale in the current project session**: they still impose the former eight-file startup and use older `Freepik Spaces` naming. They must be synchronized to `runtime/REBUILD_ORCHESTRATOR_INSTRUCTIONS.md`. Git edits do not automatically change that product setting.
+- external ChatGPT Project Instructions remain unsynchronized until the user replaces the project field with the current `runtime/REBUILD_ORCHESTRATOR_INSTRUCTIONS.md`; Git edits do not automatically change that product setting.
 
 ## Next action
 Continue the current case from `cases/FASHION_CASE_001/CASE.md`; persist any case correction there immediately. Apply the foundational execution doctrine before writing/revising instructions or generator prompts. Route evidence/research/experiments through `runtime/SOURCE_INDEX.md` only when the task requires them.
