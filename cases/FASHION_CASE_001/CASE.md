@@ -33,8 +33,6 @@ Active scheme material:
 - `06_PATTERNS/active/UNIVERSAL_SCHEME_WORKING_SET.md`
 - `06_PATTERNS/active/PERSISTENT_AUTHORITY_ARTIFACT_PREPARATION.md`
 
-The former `MASTER_FASHION_SYNTHESIS_FIVE_ROLE_V0_1_CANDIDATE.md` is historical/full-contract baseline material, not current semantic authority.
-
 SCHEME-002 v0.2 is a WORKING CANDIDATE, not an `OPERATIONAL_RULE`.
 
 ## Current product
@@ -63,19 +61,9 @@ Active build provenance:
 - `04_EXPERIMENTS/FASHION_PRODUCT_TROUSERS_CASE_001_TEMP_BUILD.md`
 - `02_EMPIRICAL/OBS-20260826-011_TROUSERS_CONSTRUCTION_CORRECTION.md`
 
-Acceptance state of the persistent `@FASHION_PRODUCT` asset: **UNKNOWN in repository unless explicitly recorded after QC**.
+Acceptance state of persistent `@FASHION_PRODUCT`: **UNKNOWN unless explicitly recorded after QC**.
 
 ## Current character
-Source mode: **NEW CHARACTER**.
-
-Current immediate target: obtain one accepted **photorealistic full-body studio triptych** of one exact person matching the accepted semantic brief.
-
-Immediate required coverage:
-- FRONT;
-- THREE-QUARTER (3/4);
-- SIDE.
-
-This immediate artifact is the current working body-scale CHARACTER candidate. The longer-horizon next-stage candidate is to represent CHARACTER through **two complementary artifacts**: a portrait/face triptych plus a full-body triptych.
 
 ### Accepted `@CHARACTER_BRIEF`
 ```text
@@ -101,172 +89,103 @@ DISTINCTIVE IDENTITY FEATURES
 Strong straight eyebrows and a sharply defined jaw with a compact squared chin.
 ```
 
-Status: **ACCEPTED as current semantic specification**.
+Status: **ACCEPTED semantic specification**.
 
-The brief defines acceptable stable semantics but not yet an accepted persistent visual `@FASHION_CHARACTER` asset.
+### Canonical CHARACTER physical representation — current case candidate
+Use exactly two complementary visual artifacts when both are available:
 
-### Observed direct text-only multi-view difficulty
-Current exact-stack attempts previously showed material instability:
-- drift toward 3D/CGI or character-sheet presentation instead of a photographed real human;
-- requested views not governed consistently as one rotation system;
-- left/right laterality not reliably fixed;
-- view distinction or ordering may drift;
-- labels/captions were not consistently controlled.
+1. `CHARACTER_FACE_ANCHOR`
+   - portrait/head triptych: FRONT / 3/4 / PROFILE;
+   - authoritative for exact face/head identity, skin identity, hair identity and hairline.
 
-Evidence: `02_EMPIRICAL/OBS-20260827-012_DIRECT_TEXT_MULTIVIEW_CHARACTER_FAILURE.md`.
+2. `CHARACTER_IDENTITY_ANCHOR`
+   - full-body studio triptych: FRONT / 3/4 / SIDE;
+   - authoritative for body morphology, relative proportions and neutral posture;
+   - its visible face is subordinate to `CHARACTER_FACE_ANCHOR` once the face artifact is accepted.
 
-However, for this case the anchor-first workaround is **not the current chosen production path** because it adds an extra iteration cost. Current case direction is to continue with a direct studio full-body triptych workflow and strengthen identity control through better CHARACTER artifact design rather than through a separate mandatory single-front pre-stage.
+Together these two artifacts form the current visual basis of semantic `@FASHION_CHARACTER`.
 
-### Current prompt baseline decision
-A later assistant-authored strengthened prompt variant for the direct triptych was reported by the user to give a worse result than the previous baseline. Therefore:
-- the assistant-authored strengthened replacement is **rejected/discarded** for this case;
-- the previous user baseline direct-triptych prompt remains the current text baseline;
-- this is a **case-level operational decision**, not a promoted general rule about prompt verbosity or geometry wording.
+These names are actual case artifact names. Do not introduce a separate entity named `FULL-BODY TRIPTYCH`; that phrase may only describe the content of `CHARACTER_IDENTITY_ANCHOR`.
 
-Evidence: `02_EMPIRICAL/OBS-20260827-013_DIRECT_TRIPTYCH_PROMPT_REGRESSION.md`.
+### Two entry routes
 
-### Current CHARACTER workflow
-1. Use the accepted `@CHARACTER_BRIEF` to generate one photorealistic full-body studio triptych candidate of the same person.
-2. QC identity coherence, realistic human rendering, correct view separation, and subject-relative laterality consistency.
-3. Accept one triptych only if all three views depict the same exact person with stable body morphology.
-4. After acceptance, treat that accepted artifact as current body-scale CHARACTER truth.
-5. Next-stage candidate: add a separate portrait/face triptych so CHARACTER is carried by two complementary artifacts rather than one body-scale artifact alone.
+#### ROUTE A — current/backfill route: existing body-scale identity artifact
+Use when a usable `CHARACTER_IDENTITY_ANCHOR` already exists.
 
-The chosen canonical turn direction for any accepted triptych must stay consistent within that artifact and in later derivations.
+`CHARACTER_IDENTITY_ANCHOR -> CHARACTER_FACE_BUILD -> CHARACTER_FACE_ANCHOR`
 
-Acceptance state of persistent `@FASHION_CHARACTER`: **NOT YET ACCEPTED**.
+Purpose: extract/normalize a high-resolution face/head authority from the exact person already established in the existing body-scale artifact.
 
-### Next-stage candidate CHARACTER representation
-Current case horizon after the immediate body-triptych step:
+Do **not** regenerate `CHARACTER_IDENTITY_ANCHOR` merely because `CHARACTER_FACE_ANCHOR` was added. Rebuild the body artifact only if QC shows a concrete face/identity/body failure that the added face authority is intended to correct.
 
-`PORTRAIT/FACE TRIPTYCH + FULL-BODY TRIPTYCH -> one semantic CHARACTER authority`
+#### ROUTE B — NEW CHARACTER from semantic brief
+Preferred candidate order for a new person when no accepted visual identity exists:
 
-Proposed authority split in this case:
-- **Image 1 — portrait/face triptych**: authoritative for face/head identity only;
-- **Image 2 — full-body triptych**: authoritative for body morphology, proportions and posture only;
-- **Image 3 — previous approved generation**: optional additional continuity anchor from the second generation onward.
+`@CHARACTER_BRIEF -> CHARACTER_FACE_BUILD -> CHARACTER_FACE_ANCHOR -> CHARACTER_ANCHOR_BUILD -> CHARACTER_IDENTITY_ANCHOR`
 
-Important interpretation for this case:
-- Image 1 and Image 2 are complementary, not competing style references;
-- visible face information inside the full-body artifact is lower authority than the portrait/face artifact when they differ;
-- visible body/proportion information inside the portrait/face artifact is lower authority than the full-body artifact when they differ;
-- Image 3, when used, is subordinate to accepted CHARACTER truth and exists mainly to reinforce continuity.
+Rationale at case level: establish high-resolution face/head identity before asking for the same person at full-body scale, where facial evidence is smaller and easier to drift.
 
-This next-stage representation expands the current case horizon but is still a **working case candidate**, not a promoted reusable rule.
+This ordering is a working case candidate, not yet a promoted universal rule.
 
-### Next-stage CHARACTER authority contract
+### Authority/conflict policy
+When both artifacts exist:
+- FACE / HEAD / SKIN / HAIR conflict -> `CHARACTER_FACE_ANCHOR` wins;
+- BODY MORPHOLOGY / PROPORTIONS / NEUTRAL POSTURE conflict -> `CHARACTER_IDENTITY_ANCHOR` wins;
+- clothing, triptych layout, studio background, camera and lighting visible in either preparation artifact are incidental and non-authoritative for downstream scene generation;
+- all triptych panels jointly describe one unchanged person; do not treat panels as separate identities and do not choose one panel as the whole identity.
 
-#### Reference map
-**Image 1 — PORTRAIT/FACE TRIPTYCH**
-- three views of the same accepted person: FRONT / 3/4 / PROFILE;
-- sole authority for face/head identity, facial geometry, skin identity, hair identity and hairline;
-- panel boundaries are technical layout only and are non-authoritative;
-- all three views jointly describe one person; no single panel is the default master view.
+### Output-format isolation for downstream series
+Triptych/grid layout is only preparation packaging. Normal series output is one unified photograph unless the current shot explicitly requests otherwise. Do not inherit triptych borders, panel structure, captions, view order or neutral studio scene into final fashion photographs.
 
-**Image 2 — FULL-BODY TRIPTYCH**
-- three complementary views of the same accepted person at body scale;
-- sole authority for body morphology, relative proportions, shoulder/waist/hip relationship, limb-to-torso proportions and neutral posture;
-- panel boundaries are technical layout only and are non-authoritative.
+### TRAIT-LOCK
+Textual TRAIT-LOCK is optional support, not the primary identity source.
 
-**Image 3 — PREVIOUS APPROVED RESULT**
-- optional from later series generations onward;
-- continuity support only;
-- subordinate to Image 1 for face/head truth and Image 2 for body truth;
-- must not overwrite accepted CHARACTER truth merely because it is the most recent image.
+Freeze any trait wording only after the corresponding visual artifact passes QC. Do not invent fields merely to complete a template. Stable wording is a case-level tactic until exact-stack evidence shows broader benefit.
 
-#### Conflict policy
-When visual evidence conflicts:
-- FACE / HEAD / HAIR conflict -> **Image 1 wins**;
-- BODY MORPHOLOGY / PROPORTIONS / POSTURE conflict -> **Image 2 wins**;
-- Image 3 never overrides Image 1 or Image 2 on their owned dimensions;
-- scene, pose, camera, crop, lighting and clothing visible in CHARACTER artifacts are incidental unless separately owned by another authority.
+### Prompt baseline evidence
+Observed exact-stack failures of direct text-only full-body multi-view creation remain recorded in:
+- `02_EMPIRICAL/OBS-20260827-012_DIRECT_TEXT_MULTIVIEW_CHARACTER_FAILURE.md`.
 
-The generator should synthesize one coherent unchanged person from complementary multi-view evidence. Do **not** treat triptych panels as separate people, do not choose one panel as the whole identity, and do not blur distinctive identity features into a generic average.
+A later assistant-authored strengthened direct-triptych prompt performed worse than the previous user baseline and is discarded:
+- `02_EMPIRICAL/OBS-20260827-013_DIRECT_TRIPTYCH_PROMPT_REGRESSION.md`.
 
-#### TRAIT-LOCK
-A stable textual TRAIT-LOCK may supplement the accepted visual artifacts for repeated series generation.
-
-Freeze TRAIT-LOCK only **after** the corresponding visual artifacts pass QC. Every locked token must be supported by the accepted CHARACTER truth; do not invent or over-specify traits merely to fill the template.
-
-Face fields may include when useful:
-- eye shape/color;
-- nose geometry;
-- lip geometry;
-- eyebrow geometry/density;
-- stable distinctive marks with exact location;
-- base skin tone;
-- hair color/cut/texture/parting;
-- apparent age range.
-
-Body fields may include when useful:
-- relative apparent height class only if operationally useful;
-- build;
-- shoulder/hip relationship;
-- neutral posture;
-- limb length relative to torso.
-
-Once accepted for the series, keep the wording stable unless new evidence shows the lock is wrong. Stable wording is a case-level control tactic, not yet a universal model rule.
-
-#### Output-format isolation
-When the CHARACTER inputs are triptychs, their grid/panel layout is **input packaging only**.
-
-For ordinary series generation:
-- output is one unified photograph;
-- no grid, collage, panel borders, captions or triptych structure unless explicitly requested;
-- output pose, view, crop and camera come only from the current shot contract;
-- do not inherit the input triptych's view arrangement as scene composition.
-
-#### Shot-state separation
-For each series image, vary only the required shot-state controls:
-- LOCATION / SCENE;
-- POSE / ACTION;
-- CAMERA / COMPOSITION;
-- LIGHTING / COLOR treatment when required by the series contract.
-
-These shot-state controls must not redefine the accepted CHARACTER identity or body morphology.
+Therefore prompt changes must be driven by one observed failure at a time. More wording is not automatically more control.
 
 ### Current Spaces implementation state
-As of 2026-08-27 current repository truth is:
-- `CHARACTER_BRIEF` Text node exists and contains the accepted brief above;
-- `CHARACTER_ANCHOR_BUILD` Text node exists and is the current prompt-build location for CHARACTER generation;
-- no accepted persistent `@FASHION_CHARACTER` asset exists yet;
-- the current body-scale target is one photorealistic full-body studio triptych of the same person;
-- the next-stage two-artifact representation (portrait triptych + full-body triptych) is a current working direction, but is not yet recorded as an accepted final authority set in Spaces.
+Known current nodes/artifacts:
+- `CHARACTER_BRIEF` — accepted semantic brief;
+- `CHARACTER_ANCHOR_BUILD` — build text for `CHARACTER_IDENTITY_ANCHOR`;
+- `CHARACTER_IDENTITY_ANCHOR` — body-scale/full-body-triptych artifact path already being developed.
 
-Do not infer that images shown in ChatGPT or discussed conceptually already exist as accepted Spaces nodes/assets unless explicitly reported.
+Next added pair for the unified system:
+- `CHARACTER_FACE_BUILD` — Text build node;
+- `CHARACTER_FACE_ANCHOR` — portrait/head triptych image artifact.
 
-### Next CHARACTER action
-Keep the previous user baseline direct-triptych prompt as the current baseline and do **not** use the later assistant-authored strengthened replacement.
+Do not infer acceptance merely from node existence.
 
-The practical next step after the immediate body-triptych cycle is to design the portrait/face triptych as the complementary second CHARACTER artifact, so the accepted CHARACTER can later be controlled by two artifacts:
-- portrait/face triptych;
-- full-body triptych.
+### Immediate next action
+For the current already-developed person, use ROUTE A:
+
+`current CHARACTER_IDENTITY_ANCHOR -> CHARACTER_FACE_BUILD -> CHARACTER_FACE_ANCHOR`
+
+Run one portrait-triptych generation, QC it against the exact person in `CHARACTER_IDENTITY_ANCHOR`, and change only one prompt factor if a concrete failure is observed.
+
+Acceptance state of persistent `@FASHION_CHARACTER`: **NOT YET ACCEPTED** until the required visual artifacts pass QC.
 
 ## Current work position
-The immediate active production task is NEW CHARACTER full-body studio triptych generation and QC.
-
-Near-next work horizon: evolve CHARACTER from a single body-scale triptych candidate into a two-artifact representation combining face-scale and body-scale truth.
-
-When later synthesizing series shots, preserve the accepted PRODUCT/CHARACTER/ENVIRONMENT/STYLE authorities and vary only the shot-state dimensions required by the current shot contract.
+Immediate active task: create and QC `CHARACTER_FACE_ANCHOR` from the current `CHARACTER_IDENTITY_ANCHOR`, then use the accepted two-artifact CHARACTER representation for downstream work.
 
 ## Case precedence
-For case-specific mutable facts, this file is authoritative over:
-- old case wording embedded in system decisions;
-- historical prompt candidates;
-- old runtime snapshots;
-- superseded preparation drafts.
-
-System-level architecture/evidence rules still come from their own canonical owners; this file does not promote general model behavior.
+For case-specific mutable facts, this file is authoritative over historical decisions, historical prompts, deprecated runtime snapshots and superseded preparation drafts.
 
 ## Unknowns that matter now
-- whether the chosen PRODUCT triptych format is superior to alternatives generally;
-- ideal CHARACTER reference format/view set generally;
-- whether direct full-body triptych generation from the brief can be stabilized sufficiently without a separate anchor-first stage in the exact stack;
-- whether the future two-artifact CHARACTER representation materially improves continuity and identity control in the exact stack;
+- whether ROUTE B portrait-first materially improves full-body identity consistency in the exact stack;
+- whether the two-artifact CHARACTER representation materially improves downstream identity/body continuity;
+- ideal CHARACTER view counts generally;
 - exact current Spaces reference budget/settings;
 - nested resolved Text references vs direct Image Generator mentions;
 - whether prepared persistent authorities preserve fidelity adequately in matched exact-stack tests;
-- whether SCHEME-002 v0.2 materially improves controllability/fidelity over the previous flat five-role realization.
+- whether SCHEME-002 v0.2 materially improves controllability/fidelity over the previous realization.
 
 ## Update rule
-When the user changes a case-specific requirement, update this file in the same working cycle. Do not create a system DEC unless the change alters durable scope, authority, workflow architecture, reference policy, runtime/QC contract or promotion criteria.
+When the user changes a case-specific requirement, update this file in the same working cycle. Do not create a system DEC unless the change alters durable project scope, authority/evidence model, reusable workflow architecture, reference policy, runtime/QC contract or promotion criteria.
