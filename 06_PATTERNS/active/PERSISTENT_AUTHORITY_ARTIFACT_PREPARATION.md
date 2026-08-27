@@ -5,7 +5,7 @@
 **Scope:** SCHEME-002 / Magnific Spaces + Nano Banana Pro + apparel high-fidelity
 
 ## Purpose
-For each persistent semantic authority, build the most accurate, least ambiguous canonical artifact that can carry that layer's truth into repeated generation.
+For each persistent semantic authority, prepare the most accurate, least ambiguous canonical representation that can carry that layer's truth into repeated generation.
 
 Persistent authorities:
 - PRODUCT;
@@ -13,45 +13,23 @@ Persistent authorities:
 - ENVIRONMENT;
 - SERIES STYLE.
 
-The target is not the prettiest standalone image and not the maximum possible number of references. The target is the **maximum useful authority fidelity with minimum irrelevant/conflicting information**.
+The target is **maximum useful authority fidelity with minimum irrelevant/conflicting information**. A semantic authority may be represented by more than one physical channel when complementary information scales are materially useful.
 
-This preparation layer is upstream of runtime generation. A prepared authority artifact may itself be synthesized from temporary source references. After source-QC acceptance, the canonical prepared artifact becomes the preferred persistent authority; raw build packs remain provenance and are not automatically carried into every final generation.
+## General preparation doctrine
+For every persistent layer separate:
+1. truth owned by that layer;
+2. coverage needed to expose that truth;
+3. incidental information that must not become authority;
+4. QC required before acceptance;
+5. the minimum-sufficient runtime interface used downstream.
 
-## Systemic execution requirement
-Reusable preparation must not depend on ad-hoc operator memory or on a particular chat being present.
+A semantic authority does not imply one physical node/reference. Representation may use image references, multi-view artifacts, text or combinations. More inputs are not automatically better.
 
-For every recurring preparation step, the repository must own:
-1. the accepted input type;
-2. the semantic purpose of the step;
-3. the reusable build contract;
-4. the acceptance/QC gate;
-5. the rule for compiling the current runtime prompt.
+For narrow artifact-building tasks, current exact-stack test direction is **result-first prompting**:
 
-Case-specific data are inserted into that reusable contract. The operator must not invent a fresh preparation doctrine each time.
+`ALL INPUTS -> ONE NARROW TASK -> FIXED OUTPUT CONTRACT`
 
-## Core artifact principle
-For every persistent layer, separate:
-1. **truth that the layer owns**;
-2. **coverage needed to expose that truth**;
-3. **incidental information that should be suppressed or declared non-authoritative**;
-4. **QC criteria required before the artifact may be accepted as canonical**.
-
-A semantic authority does not imply one physical node or one image. The minimum sufficient physical representation may be one image, a multi-view sheet, several complementary images, text metadata, or a combination.
-
-More views/references are not automatically better. Add a view only when it closes a material information gap or fixes a measured failure. Every additional visual input also adds token load and possible incidental/conflicting evidence.
-
-## Canonical artifact requirements — all persistent layers
-A prepared authority artifact should maximize:
-- **coverage** — all stable truth needed downstream is visible or otherwise unambiguously represented;
-- **resolution/readability** — fidelity-critical features are large and clear enough to be represented reliably;
-- **view complementarity** — multiple views add missing geometry/identity information rather than repeating the same evidence;
-- **projection neutrality** — avoid perspective/camera distortion that falsely changes stable geometry;
-- **incidental suppression** — minimize unrelated clothing, pose, background, lighting, styling or scene cues;
-- **semantic purity** — the artifact should strongly express what this authority owns and weakly express unrelated dimensions;
-- **internal consistency** — all views must depict the same underlying truth without contradictions;
-- **downstream usability** — the artifact remains compact enough to use repeatedly without unnecessary multimodal complexity.
-
-Canonical acceptance requires source-QC. A generated/prepared artifact is not authoritative merely because it looks plausible.
+When all incoming images can be processed jointly without semantic ambiguity, do not spend runtime text explaining an internal reference map. Define the required output precisely and add only the minimum preservation/disambiguation needed. This is a working candidate supported by current CHARACTER runs, not a promoted universal rule.
 
 ---
 
@@ -60,8 +38,7 @@ Canonical acceptance requires source-QC. A generated/prepared artifact is not au
 ## Authority owned
 CHARACTER owns:
 - exact person identity;
-- face/head identity;
-- hair identity;
+- face/head/skin/hair identity;
 - stable body morphology and proportions.
 
 CHARACTER does **not** own:
@@ -70,353 +47,190 @@ CHARACTER does **not** own:
 - camera/composition;
 - environment;
 - current lighting;
-- series styling.
+- series style.
 
-Any clothing, pose, background, lighting and camera visible in a CHARACTER preparation artifact are incidental unless explicitly promoted by another authority contract.
+Preparation clothing, neutral pose, white background, triptych layout and studio capture conditions are packaging only unless another contract explicitly promotes them.
 
-## CHARACTER source modes
-There are two fundamental source modes.
+## Current canonical CHARACTER representation candidate
+CHARACTER is one semantic authority represented by exactly three complementary blocks:
 
-### MODE A — NEW CHARACTER
-Use when no accepted visual identity exists yet.
+`CHARACTER = CHARACTER_FACE_ANCHOR + CHARACTER_BODY_ANCHOR + CHARACTER_IDENTITY`
 
-Input:
-- `@CHARACTER_BRIEF` — semantic specification of stable person identity.
+### 1. CHARACTER_FACE_ANCHOR — Image
+Purpose: high-information face/head identity evidence.
 
-Process:
-`@CHARACTER_BRIEF -> CHARACTER_IDENTITY_ANCHOR -> normalization -> canonical CHARACTER artifact(s) -> QC -> @FASHION_CHARACTER`
+Current accepted preparation format:
+- horizontal triptych;
+- FRONT / 3/4 / PROFILE;
+- head-and-shoulders passport-like crop;
+- same person, scale and camera geometry;
+- neutral expression;
+- pure white background;
+- soft even studio light;
+- no labels/borders/additional elements.
 
-Critical distinction:
-- `@CHARACTER_BRIEF` specifies a class of acceptable people;
-- the accepted `CHARACTER_IDENTITY_ANCHOR` establishes one exact visual person from that possibility space.
-
-Before an anchor is accepted, multiple generated outputs may all satisfy the brief while depicting different people. After anchor acceptance, that anchor becomes the visual identity truth for downstream normalization.
-
-### MODE B — REFERENCE CHARACTER
-Use when a real/existing person's visual identity already exists in source image(s).
-
-Input:
-- actual source reference image(s) of that person.
-
-Process:
-`REFERENCE SOURCE(S) -> normalization -> canonical CHARACTER artifact(s) -> QC -> @FASHION_CHARACTER`
-
-Do **not** create a new identity anchor merely to restate an already existing person's identity unless a normalization step specifically requires one. A text brief may summarize the sources, but it does not supersede source-supported visual truth.
-
-### Shared downstream contract
-Both source modes converge into the same normalization/QC path. Do not maintain separate production definitions of CHARACTER for generated people and reference people.
-
----
-
-## `@CHARACTER_BRIEF` extraction/specification contract
-
-### Purpose
-`@CHARACTER_BRIEF` contains only the stable semantic identity specification of a person. It is not a fashion prompt and not a description of a particular photograph.
-
-### Allowed content
-Only when supported/required:
-- SEX / apparent AGE range;
-- stable BODY build and reliable relative proportions;
-- FACE / HEAD geometry;
-- SKIN base tone and genuinely stable visible characteristics;
-- HAIR color, length/cut, hairline and texture;
-- FACIAL HAIR;
-- a small set of genuinely distinctive stable identity features.
-
-### Forbidden contamination
-Do not include:
-- current clothing or styling;
-- pose, posture, gesture or action;
-- gaze direction or transient expression;
-- location/background;
-- lighting;
-- camera/lens/composition;
-- aesthetic labels such as handsome, beautiful, fashion model, editorial, cinematic, luxury, photogenic, confident, intense;
-- personality or social-type inference;
-- guessed measurements or invisible anatomy.
-
-### Evidence discipline
-When deriving the brief from references:
-1. include only directly visible or consistently supported stable features;
-2. if a feature cannot be established confidently, omit it rather than guess;
-3. do not infer absolute height without scale evidence;
-4. do not invent precise measurements;
-5. treat apparent color conservatively when lighting/white balance may distort it;
-6. prefer the clearest, least distorted, least stylized source when references conflict;
-7. if conflict remains unresolved, generalize or omit the feature rather than fabricate an average;
-8. do not let clothing, perspective or pose masquerade as body morphology.
-
-### Terminology and redundancy
-- use physically/visually meaningful descriptive terminology;
-- avoid vague hedging that adds no information;
-- do not fill every field merely to complete a template;
-- `DISTINCTIVE IDENTITY FEATURES` may only prioritize features already established elsewhere in the brief; it must not introduce new anatomical facts;
-- retain a feature only if it materially helps identity or stable morphology.
-
-### Canonical brief shape
-Use only the sections that carry useful supported information:
-
+Current result-first build candidate:
 ```text
-SEX / AGE
-...
+Use all input images together to preserve the exact identity of the same person.
 
-BODY
-...
+Create exactly three photorealistic head-and-shoulders studio portraits arranged horizontally:
 
-FACE / HEAD
-...
+LEFT — exact front view.
+CENTER — 45° three-quarter view, turning to the person's left.
+RIGHT — true 90° profile continuing in the same direction, with the nose pointing to the right side of the image.
 
-SKIN
-...
+The person must remain exactly the same across all three views.
 
-HAIR
-...
+Use identical framing in all three portraits: full head visible with a small margin above the hair, complete shoulders visible, lower crop at the upper chest, same head size and vertical position.
 
-FACIAL HAIR
-...
+Neutral expression. Eye-level camera. Soft even studio lighting. Uniform pure white background.
 
-DISTINCTIVE IDENTITY FEATURES
-...
+Exactly three portraits only. No text, labels, borders or additional elements.
 ```
 
-### Brief acceptance test
-Before accepting `@CHARACTER_BRIEF`, verify:
-- no unsupported detail;
-- no false precision;
-- no shot-state contamination;
-- no clothing/style contamination;
-- no aesthetic/personality labels;
-- no internal contradiction;
-- no feature introduced only in `DISTINCTIVE IDENTITY FEATURES`;
-- no description caused primarily by camera, light, pose or clothing.
+### 2. CHARACTER_BODY_ANCHOR — Image
+Purpose: stable body morphology/proportion evidence at full-body scale.
 
-If a characteristic is uncertain, **absence is more accurate than a plausible guess**.
+Current accepted preparation format:
+- horizontal triptych;
+- FRONT / 3/4 / SIDE;
+- same exact person and body proportions;
+- identical neutral standing state;
+- fitted neutral measurement clothing;
+- barefoot;
+- identical scale and camera geometry;
+- pure white background.
 
----
+Current result-first build candidate:
+```text
+Use all input images together to reconstruct the exact same person.
 
-## NEW CHARACTER — reusable IDENTITY ANCHOR build contract
+Create exactly three photorealistic full-body studio photographs arranged horizontally on a pure white background:
 
-### Purpose
-Create the first exact visual identity from an accepted `@CHARACTER_BRIEF`.
+LEFT — exact front view.
+CENTER — 45° three-quarter view, turning to the person's left.
+RIGHT — true 90° side view continuing in the same direction, with the person facing the right side of the image.
 
-### Runtime compiler rule
-For every NEW CHARACTER case, compile:
+Keep exactly the same person and the same body proportions in all three views.
 
-`RUNTIME PROMPT = accepted @CHARACTER_BRIEF + IDENTITY_ANCHOR_BUILD_CONTRACT`
+Use the same neutral standing position in every view: upright posture, arms relaxed slightly away from the torso, feet hip-width apart, head aligned with the body.
 
-The second term is the reusable contract below. It is not rewritten ad hoc for each person unless evidence shows a task-specific correction is required.
+Use identical simple fitted clothing in all three views: plain matte medium-gray short-sleeve T-shirt, plain matte medium-gray mid-thigh shorts, barefoot.
 
-### IDENTITY_ANCHOR_BUILD_CONTRACT
+Use identical framing and scale: complete body from head to feet fully visible, centered, equal margins above the head and below the feet, same body height in all three views.
 
-**TASK**
-- create one specific, coherent, photorealistic person matching the accepted `@CHARACTER_BRIEF`;
-- generate one neutral full-body front identity anchor;
-- purpose: establish exact visual identity and stable body morphology for later multi-view normalization.
+Straight level camera, neutral perspective, soft even studio lighting, pure white seamless background.
 
-**PRESENTATION**
-- full body visible head-to-feet with clear margins;
-- neutral upright technical standing state;
-- weight distributed approximately symmetrically;
-- arms relaxed and slightly separated from torso so body silhouette remains readable;
-- feet approximately hip/pelvis width;
-- head facing forward;
-- neutral facial expression.
+Exactly three full-body photographs only. No text, labels, borders or additional elements.
+```
 
-**PREPARATION CLOTHING**
-- plain fitted matte short-sleeve top;
-- plain fitted athletic shorts around mid-thigh;
-- neutral mid-tone where practical;
-- barefoot when body/leg proportion truth is needed;
-- no accessories, logos, prints, pockets, decorative trims or fashion styling.
+### 3. CHARACTER_IDENTITY — Text
+Purpose: semantic binding/disambiguation for the two visual artifacts. It is not a third visual description of the person.
 
-Preparation clothing is non-authoritative and exists only to expose morphology without nudity.
+Current accepted block:
+```text
+@CHARACTER_FACE_ANCHOR defines the exact face, head, skin and hair identity.
+@CHARACTER_BODY_ANCHOR defines the exact body morphology, proportions and physical build.
 
-**CAPTURE CONDITIONS**
-- plain neutral light-gray or equivalent neutral background;
-- broad soft neutral illumination;
-- natural skin/hair rendering;
-- centered subject;
-- perspective-neutral photographic geometry;
-- sufficient camera distance to avoid wide-angle face/body distortion;
-- no dramatic perspective, stylized grading, beauty-editorial treatment or environmental context.
+They are the same person. Use both together and preserve this exact person in the requested result.
 
-**SUCCESS CRITERIA**
-1. one distinctive internally coherent facial identity;
-2. body morphology consistent with `@CHARACTER_BRIEF`;
-3. realistic anatomy;
-4. clear readable body silhouette;
-5. natural non-stylized appearance;
-6. no accidental fashion/location/style authority.
+If they conflict, follow @CHARACTER_FACE_ANCHOR for face, head, skin and hair, and @CHARACTER_BODY_ANCHOR for body morphology, proportions and build.
 
-**FAIL CONDITIONS**
-- generic or weakly specified identity;
-- contradiction with accepted brief;
-- distorted anatomy/proportions;
-- heavy stylization/beautification;
-- fashion styling or environmental contamination;
-- pose/camera/light choices that obscure morphology.
+Their triptych layout, white studio background, neutral preparation pose and preparation clothing are reference packaging only and must not be reproduced unless explicitly requested.
+```
 
-### Anchor selection and promotion
-Generate enough alternatives to choose an identity; exact generation count is surface/cost dependent and is not fixed here as a universal optimum.
+## CHARACTER runtime interface
+The three blocks are one CHARACTER package, not three independent persistent authorities.
 
-Selection criterion is not attractiveness. Prefer the candidate with the strongest combination of:
-- brief fidelity;
-- distinctive coherent identity;
-- natural anatomy;
-- neutral reusable morphology evidence.
+When full CHARACTER truth is required:
+- use both image artifacts as first-class visual evidence when fidelity matters;
+- use `CHARACTER_IDENTITY` as semantic binding/context;
+- current task controls pose/action, clothing, environment, camera/composition and lighting unless another explicit authority controls one of them.
 
-Only after explicit acceptance does the chosen image become `CHARACTER_IDENTITY_ANCHOR` visual truth.
+Do not assume Magnific Group membership performs semantic fusion. Group is currently treated as organization/container unless exact-stack evidence proves more. The model-level fusion happens when relevant text/images reach the downstream generator.
 
-Do not continue multi-view normalization from an unaccepted anchor.
+## CHARACTER QC
+Accept only when:
+1. both artifacts depict the same person;
+2. face/head identity is internally stable across FACE views;
+3. body morphology/proportions are internally stable across BODY views;
+4. no meaningful perspective distortion changes morphology;
+5. preparation clothing does not obscure body truth materially;
+6. output packaging is clean and fixed;
+7. no conflicting identity/body evidence is introduced.
 
----
+Current known coverage limitation: rear/back identity and morphology remain underconstrained. Do not pretend the current FRONT/3/4/SIDE-PROFILE package contains exact rear truth.
 
-## Preparation objective after identity is established
-Create a compact visual representation that gives Nano Banana Pro enough complementary evidence to reconstruct the same person across changing pose, camera and clothing while minimizing unrelated fashion/scene cues.
+## Current evidence status
+The current case produced:
+- a usable accepted `CHARACTER_FACE_ANCHOR` from the short result-first prompt;
+- a good accepted `CHARACTER_BODY_ANCHOR` from the corresponding short result-first prompt.
 
-The artifact should expose two distinct information scales:
-1. **BODY MORPHOLOGY** — full-body proportion and volume truth;
-2. **HEAD / IDENTITY** — facial/head/hair microgeometry and identity truth.
+Evidence:
+- `02_EMPIRICAL/OBS-20260827-014_RESULT_FIRST_CHARACTER_PREPARATION.md`
 
-These are one semantic authority but may be represented by separate complementary visual inputs.
+This supports continuing the candidate but does not prove universal optimality of the prompts, triptych format or three-block package.
 
-## Current strongest CHARACTER normalization candidate
-**Candidate format:** two complementary multi-view artifacts.
+## Deferred CHARACTER backlog — NEW CHARACTER
+Not active now.
 
-### A. CHARACTER_BODY
-Preferred candidate views:
-- FRONT;
-- 3/4;
-- SIDE;
-- BACK.
+Future work must implement a new-character entry path that:
+1. starts from a semantic brief/specification;
+2. establishes one exact visual person;
+3. produces the same downstream canonical interface:
+   `CHARACTER_FACE_ANCHOR + CHARACTER_BODY_ANCHOR + CHARACTER_IDENTITY`;
+4. does not create a parallel incompatible CHARACTER definition.
 
-Purpose:
-- FRONT — shoulder/hip relationship, limb proportions, torso/leg ratio, bilateral body silhouette;
-- 3/4 — body depth, torso/pelvis transition, volumetric morphology;
-- SIDE — sagittal body profile, chest/abdomen/pelvis projection, head/neck/body relation;
-- BACK — back/shoulder width, rear torso/pelvis geometry, posterior leg shape and rear head/neck relation.
-
-### B. CHARACTER_HEAD
-Preferred candidate views:
-- FRONT;
-- 3/4;
-- PROFILE;
-- REAR 3/4 or BACK-OF-HEAD.
-
-Purpose:
-- FRONT — principal facial identity and symmetry;
-- 3/4 — facial depth, cheek/jaw/nose geometry;
-- PROFILE — nose/chin/jaw/forehead/cranial profile and ear placement;
-- REAR 3/4 / BACK-OF-HEAD — occipital/head shape, rear hair silhouette, fade/hairline and head-neck transition.
-
-`4 body + 4 head` is a **working engineering candidate**, not a validated universal optimum. The previous `3 body + 3 head` representation remains potentially sufficient for predominantly front/3/4 production. The added rear coverage is justified as a clear information-gap closure, but its exact production benefit must be validated in the exact stack.
-
-## Clothing / body-visibility candidate
-Do not seek nudity. For this task, the objective is morphology readability, not anatomical exposure.
-
-Preferred candidate clothing:
-- neutral fitted/compression short-sleeve top;
-- neutral fitted athletic shorts around mid-thigh;
-- no logos, prints, pockets, trims or strong texture where avoidable;
-- matte fabric;
-- no accessories;
-- barefoot when foot/leg proportion truth is useful.
-
-Prefer a neutral mid-tone garment over deep black when possible, because very dark clothing can suppress internal body-shape gradients and contour readability.
-
-The base layer is **measurement clothing**, not CHARACTER styling. It exists only to reveal morphology while remaining non-authoritative for downstream wardrobe.
-
-## Pose candidate for BODY capture
-Use a neutral technical standing state rather than a fashion pose:
-- upright neutral axial posture;
-- weight distributed symmetrically;
-- feet approximately pelvis/hip width;
-- arms relaxed and slightly separated from the torso so waist/side contour remains visible;
-- neutral head orientation appropriate to each requested view.
-
-Avoid exaggerated posing and avoid a full T-pose by default. The goal is morphology visibility with weak pose contamination.
-
-## Capture geometry candidate
-Across BODY views:
-- maintain consistent camera height;
-- maintain consistent camera distance;
-- maintain consistent subject scale;
-- minimize wide-angle perspective distortion;
-- use a relatively narrow/portrait-like field of view from sufficient distance;
-- keep neutral background and broad soft illumination.
-
-Across HEAD views:
-- avoid close wide-angle facial distortion;
-- maintain consistent head scale and camera geometry;
-- preserve natural skin/hair texture without stylized retouching;
-- use neutral expression unless expression itself is intentionally part of identity truth.
-
-These are preparation-quality controls, not downstream SERIES STYLE.
-
-## Text metadata
-Text may supplement visual CHARACTER truth when it adds objective, unambiguous information that pixels do not reliably encode, for example known height.
-
-Do not replace visual morphology with long subjective prose. Do not invent measurements or body classifications from appearance when they are not known.
-
-## CHARACTER source-QC gate
-Before accepting a prepared CHARACTER artifact as canonical, check independently:
-1. same person identity across all views;
-2. face/head geometry consistency;
-3. hair identity and hairline consistency;
-4. stable body proportions consistent across views;
-5. no perspective-induced false morphology;
-6. no material body-shape distortion caused by clothing;
-7. no view contains contradictory identity/body information;
-8. incidental clothing/pose/background/style is clearly non-authoritative;
-9. sufficient rear coverage for intended downstream shot range, or explicit acceptance that rear truth is unknown/underconstrained;
-10. resolution is sufficient for fidelity-critical face/hair/body boundaries.
-
-A visually attractive prepared image that changes the person is a failed CHARACTER authority.
-
-## Current CHARACTER physical representation recommendation
-For repeated fashion synthesis, the current strongest candidate is:
-
-`CHARACTER_BODY multi-view artifact + CHARACTER_HEAD multi-view artifact -> one semantic CHARACTER authority`
-
-This does **not** mean two mandatory permanent nodes on every Spaces canvas. It means two complementary visual evidence scales are currently the preferred candidate representation when both are needed.
+Exact staging/order for NEW CHARACTER remains to be designed/tested later.
 
 ---
 
 # PRODUCT authority preparation
 
-**Objective fixed; detailed optimal artifact contract still under active work.**
+**Current active next workstream.**
 
-The canonical PRODUCT artifact must maximize exact SKU truth while suppressing person/location/pose/style contamination. It must expose construction, distinctive design details, silhouette/fit invariants and material character sufficiently for downstream reconstruction.
+Objective: build the minimum necessary persistent PRODUCT representation that maximizes exact SKU truth while suppressing person/location/pose/style contamination.
 
-Do not invent a universal view count or preparation format here until current product work and exact-stack evidence justify it. Current product-specific truth remains in the active case; reusable product preparation will be specified separately and linked here when stabilized.
+The PRODUCT authority must preserve as needed:
+- exact garment/SKU identity;
+- construction and distinctive design details;
+- stable silhouette/fit invariants supported by source truth;
+- material character.
+
+Do not assume a universal physical format or view count. The immediate task is to determine the **minimum necessary PRODUCT / clothing block** for downstream synthesis before expanding the reusable contract.
+
+Current case truth remains in:
+- `cases/FASHION_CASE_001/CASE.md`
 
 ---
 
 # ENVIRONMENT authority preparation
 
-**Objective fixed; detailed optimal artifact contract not yet established.**
+Objective fixed; detailed reusable preparation contract not yet established.
 
-The canonical ENVIRONMENT artifact must maximize location identity, architecture/material truth and stable spatial relationships while minimizing accidental ownership of current camera framing, person, product and shot-specific lighting.
-
-Do not assume one panorama, one hero photo or a fixed number of views is universally optimal. Coverage geometry remains task/location dependent and experiment/research required.
+The canonical ENVIRONMENT representation must maximize location identity, architecture/material truth and stable spatial relationships while minimizing accidental ownership of current camera framing, person, product and shot-specific lighting.
 
 ---
 
 # SERIES STYLE authority preparation
 
-**Objective fixed; detailed optimal artifact contract not yet established.**
+Objective fixed; detailed reusable preparation contract not yet established.
 
 The canonical SERIES STYLE representation must maximize stable photographic-language information while avoiding accidental ownership of person, SKU, location geometry, current pose or exact current camera placement.
 
-A separate visual style artifact is optional. If the style can be specified sufficiently through text or is already consistently carried by another trusted source, do not add a style image solely to satisfy the semantic architecture.
+A separate visual style artifact is optional.
 
 ---
 
 ## Validation status
-This file is a reusable active candidate. The general goal — maximize authority truth while minimizing incidental information — is architecture-level guidance. Specific preparation formats, including CHARACTER `4+4`, remain candidates until controlled exact-stack evidence establishes their benefit.
+This file is an active reusable candidate, not an `OPERATIONAL_RULE`.
 
-Relevant mechanics research:
+Current CHARACTER interface is accepted for present workflow use but remains subject to downstream exact-stack validation. PRODUCT is the next active preparation problem.
+
+Relevant research:
 - `03_RESEARCH/NANO_BANANA_PRO_MULTIMODAL_REFERENCE_MECHANICS_20260827.md`
+- `03_RESEARCH/COMPOSITE_CHARACTER_IDENTITY_PACKAGE_20260827.md`
+- `03_RESEARCH/MAGNIFIC_SPACES_GROUP_SEMANTICS_20260827.md`
 
 Active semantic contract:
 - `06_PATTERNS/active/FASHION_CONTROL_ARCHITECTURE_V0_2.md`
