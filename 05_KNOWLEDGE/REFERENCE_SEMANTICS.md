@@ -1,14 +1,21 @@
 # REFERENCE_SEMANTICS
 
-**Status:** to be rebuilt
+**Status:** candidate domain; no promoted operational rule
 
-Questions to resolve:
-- when one source should own one semantic role;
-- whether explicit role mapping materially improves fidelity;
-- reference-count sweet spots by task, distinct from hard technical caps;
-- hierarchy between person, garment, location, previous-output and detail refs;
-- collage/triptych vs separated references;
-- when a generated winner becomes a trusted anchor;
-- when returning to original truth refs is preferable.
+Current durable boundaries:
+- semantic authority is not the same thing as a physical reference/node;
+- reference allocation follows required nonredundant information coverage;
+- several images of one authority do not automatically require separate textual role mapping;
+- explicit role/precedence text is justified for different authorities, genuine conflict/ambiguity, or measured benefit;
+- more references are not automatically better;
+- technical cap, vendor recommendation and task-specific optimum are distinct;
+- generated/prepared anchors require source-QC before becoming trusted persistent inputs.
 
-Do not promote old “2–3 refs” or any fixed cap until current official facts and experiments are reconciled.
+Open questions remain:
+- marginal value of additional same-PRODUCT visual evidence;
+- separate images vs composite when packaging pressure exists;
+- reference ordering/serialization in exact Magnific Spaces;
+- when a complementary information scale/detail view materially improves fidelity;
+- when returning to original truth sources is preferable to a prepared anchor.
+
+Do not promote fixed reference counts, one-role-one-image, fixed view sets or mandatory per-image role maps without exact-stack evidence.
