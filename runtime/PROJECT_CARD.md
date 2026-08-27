@@ -27,6 +27,8 @@ A semantic authority does not automatically imply one node/reference/text block.
 
 Use the split gate from `DEC-20260827-014`: split only for a real authority/conflict, information-scale/medium, lifecycle/reuse/optionality, platform or measured-control reason. Same owner + authority + lifecycle + consumer -> merge by default.
 
+A composite authority also does **not** imply that every downstream task must consume every physical component. Under `DEC-20260827-016`, select authority components by the actual value/QC target of the current artifact.
+
 ## Current architecture
 SCHEME-002 v0.2 remains the active working semantic model:
 - persistent truth: PRODUCT / CHARACTER / ENVIRONMENT / SERIES STYLE;
@@ -37,12 +39,14 @@ Current controlling decisions:
 - `DEC-20260827-012` — semantic control architecture;
 - `DEC-20260827-013` — CHARACTER = FACE + BODY + IDENTITY;
 - `DEC-20260827-014` — minimum-sufficient physical splitting, one `PRODUCT_SPEC`, conditional role maps, language neutrality;
-- `DEC-20260827-015` — CHARACTER/PRODUCT triptych packaging and accepted current `FASHION_PRODUCT`.
+- `DEC-20260827-015` — CHARACTER/PRODUCT triptych packaging and accepted current `FASHION_PRODUCT`;
+- `DEC-20260827-016` — derived `DRESSED_BODY_FIT`, task-value authority selection and one-pass outfit assembly default.
 
 Active contracts:
 - `06_PATTERNS/active/FASHION_CONTROL_ARCHITECTURE_V0_2.md`;
 - `06_PATTERNS/active/PERSISTENT_AUTHORITY_ARTIFACT_PREPARATION.md`;
-- `06_PATTERNS/active/FASHION_PRODUCT_TRIPTYCH_PREPARATION.md`.
+- `06_PATTERNS/active/FASHION_PRODUCT_TRIPTYCH_PREPARATION.md`;
+- `06_PATTERNS/active/FASHION_DRESSED_BODY_FIT_PREPARATION.md`.
 
 ## Current artifact packaging rule
 For current Banan fashion preparation:
@@ -52,7 +56,7 @@ For current Banan fashion preparation:
 - exact views may differ when information coverage requires it;
 - PRODUCT may use one or more triptych artifacts, but additional artifacts require split-gate justification.
 
-This is an accepted project requirement, not a universal claim about Nano Banana Pro optimality.
+Triptych packaging is an accepted project requirement, not a universal claim about Nano Banana Pro optimality.
 
 ## CHARACTER — accepted
 One semantic CHARACTER authority:
@@ -66,6 +70,8 @@ Visual artifacts:
 `CHARACTER_IDENTITY` binds both as the same person and resolves authority conflicts. Rear/back truth remains underconstrained. Group membership is organizational; no semantic fusion is assumed.
 
 `@FASHION_CHARACTER`: **ACCEPTED for downstream work**.
+
+Important runtime boundary: CHARACTER completeness does not force FACE + BODY + IDENTITY into every task. BODY-only preparation tasks use BODY authority when face identity is not a gating value.
 
 NEW CHARACTER creation remains deferred backlog and must converge to the same interface.
 
@@ -96,27 +102,64 @@ For same-PRODUCT source images, joint unlabeled visual evidence remains the defa
 
 `EXP-20260827-010` is optional/deferred evidence work, not a prerequisite for current acceptance.
 
+## DRESSED BODY / FIT — current production contour
+Canonical reusable contract:
+- `06_PATTERNS/active/FASHION_DRESSED_BODY_FIT_PREPARATION.md`.
+
+`DRESSED_BODY_FIT` is a **derived preparation artifact**, not a new persistent authority and not final CHARACTER identity.
+
+Current compiler:
+
+`CHARACTER_BODY_ANCHOR + FASHION_PRODUCT + REQUIRED SUPPORTING OUTFIT REFERENCES -> ONE DRESSED_BODY_FIT GENERATION`
+
+Current value/QC target:
+- exact current trousers/SKU;
+- correct trousers fit/volume/drape on the accepted body;
+- accepted body morphology/proportions;
+- correct supporting top/footwear;
+- coherent FRONT / 3/4 / SIDE full-body preparation result.
+
+Default exclusions:
+- no `CHARACTER_FACE_ANCHOR`;
+- no `CHARACTER_IDENTITY`;
+- no ENVIRONMENT;
+- no SERIES STYLE;
+- no final-shot complexity.
+
+Face resemblance is not a gating QC dimension here. Face truth already has its own accepted authority and will be reintroduced when a later final photograph requires it.
+
+### One-pass assembly
+Assemble the required outfit components in the same generation whenever practical instead of sequentially regenerating the body to add items one by one.
+
+This is a current workflow requirement to minimize repeated reconstruction and operator actions. Sequential degradation has been observed in production but is not promoted as a universal model law without sufficient evidence.
+
+Supporting garments/footwear may enter as direct references. Do not create full preparation pipelines for them until concrete fidelity/reuse/control needs justify the extra representation.
+
 ## Prompt language
 No English-by-default rule exists. Use the language that communicates the task most precisely. Keep language fixed when it is not the experimental variable. Accepted historical prompts may remain in their tested language without creating a language rule.
 
 ## Current checkpoint
-Completed enough for downstream use:
-- CHARACTER preparation;
-- current trousers PRODUCT preparation.
+Accepted inputs:
+- CHARACTER FACE truth;
+- CHARACTER BODY truth;
+- current trousers PRODUCT truth.
 
-Do not reopen either without a concrete downstream failure, explicit new asset task or backlog resumption.
+Current active work:
+- build/test one-pass `DRESSED_BODY_FIT` from accepted BODY + current trousers + required supporting outfit references.
 
-Next task is intentionally not inferred here; follow the user's next production objective.
+Do not reopen accepted FACE/BODY/PRODUCT preparation without a concrete failure or new asset requirement.
 
 ## Highest-priority remaining unknowns
-- downstream value/failure modes of accepted CHARACTER and FASHION_PRODUCT together;
+- actual fidelity of one-pass BODY + FASHION_PRODUCT transfer;
+- whether direct supporting top/footwear references are sufficient in the current case;
 - exact current Spaces Nano Banana Pro reference budget/settings and model-specific Seed availability;
 - direct Image Reference vs nested/resolved Text propagation;
 - Group multi-image output semantics;
 - ENVIRONMENT preparation contract;
 - SERIES STYLE preparation contract;
-- useful downstream runtime prompt detail;
-- matched validation of SCHEME-002.
+- useful final-shot runtime prompt detail;
+- matched validation of SCHEME-002;
+- conditions/repeatability of sequential degradation.
 
 Unknowns are not blanket blockers unless the current task depends on them.
 
