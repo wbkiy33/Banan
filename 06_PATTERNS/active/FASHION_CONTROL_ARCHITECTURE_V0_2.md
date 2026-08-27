@@ -72,6 +72,16 @@ Does not own:
 
 Conflict rule: STYLE may influence how the scene is photographed/rendered but cannot override factual authorities or current shot-state controls.
 
+## Persistent-authority artifact objective
+Each persistent authority should, when useful, be prepared as the most accurate canonical artifact for its own truth layer: maximize owned information, coverage and fidelity while minimizing unrelated/conflicting visual evidence.
+
+This is an **authority-artifact preparation goal**, not a requirement for one physical node per semantic layer. A canonical authority may use one image, a multi-view sheet, several complementary images, text metadata, or a combination, provided the representation is minimum-sufficient and passes source-QC.
+
+Detailed active preparation contract:
+- `06_PATTERNS/active/PERSISTENT_AUTHORITY_ARTIFACT_PREPARATION.md`
+
+Specific preparation geometries remain candidates until validated in the exact stack; do not promote a view count or format merely because it is visually comprehensive.
+
 ## Shot-state controls
 
 ### POSE / ACTION
@@ -157,6 +167,7 @@ The control separation is evidence-informed architecture and remains a hypothesi
 
 Research basis:
 - `03_RESEARCH/NANO_BANANA_PRO_FASHION_CONTROL_ARCHITECTURE_20260827.md`
+- `03_RESEARCH/NANO_BANANA_PRO_MULTIMODAL_REFERENCE_MECHANICS_20260827.md`
 
 Validation plan:
 - `04_EXPERIMENTS/EXP-20260827-008_FASHION_CONTROL_DIMENSION_SPLIT_PLAN.md`
