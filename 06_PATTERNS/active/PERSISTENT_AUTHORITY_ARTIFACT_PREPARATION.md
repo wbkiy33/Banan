@@ -1,11 +1,11 @@
 # PERSISTENT AUTHORITY ARTIFACT PREPARATION
 
-**Status:** ACTIVE WORKING CANDIDATE; not an `OPERATIONAL_RULE`  
+**Status:** ACTIVE WORKING CONTRACT  
 **Updated:** 2026-08-27  
 **Scope:** SCHEME-002 / Magnific Spaces + Nano Banana Pro + apparel high-fidelity
 
 ## Purpose
-For each persistent semantic authority, prepare the most accurate, least ambiguous representation that can carry that layer's truth into repeated generation.
+Prepare persistent semantic authorities with maximum useful truth, minimum ambiguity and minimum unnecessary physical controls.
 
 Persistent authorities:
 - PRODUCT;
@@ -13,85 +13,57 @@ Persistent authorities:
 - ENVIRONMENT;
 - SERIES STYLE.
 
-The target is **maximum useful authority fidelity with minimum irrelevant/conflicting information and minimum unnecessary physical controls**.
-
-## General preparation doctrine
-For every persistent layer separate:
-1. truth owned by that layer;
-2. coverage needed to expose that truth;
+## General doctrine
+For every authority separate:
+1. truth owned by the authority;
+2. information coverage required;
 3. incidental information that must not become authority;
-4. QC required before acceptance;
-5. the minimum-sufficient runtime interface used downstream.
+4. QC before acceptance;
+5. minimum-sufficient downstream interface.
 
-A semantic authority does not imply one physical node/reference. Representation may use image references, multi-view artifacts, text or combinations. More inputs are not automatically better.
+Semantic authority does not imply one physical node/reference. Apply the split gate from `DEC-20260827-014`; conceptual subdimensions alone do not justify extra artifacts.
 
-### Physical split gate
-Follow `DEC-20260827-014`.
-
-Create multiple physical blocks for one semantic authority only when a split provides a concrete function such as:
-- different authority/conflict semantics;
-- materially different information scale/medium;
-- independent lifecycle/reuse/optionality;
-- platform requirement;
-- measured quality/control benefit.
-
-If proposed blocks share the same owner, authority, lifecycle and consumer, merge them by default.
-
-Conceptual completeness does not justify graph complexity by itself.
-
-### Result-first preparation
-For narrow artifact-building tasks, current exact-stack direction is:
+Current narrow-build compiler hypothesis:
 
 `ALL RELEVANT INPUTS + MINIMUM SEMANTIC SPEC -> ONE NARROW TASK -> FIXED OUTPUT CONTRACT`
 
-When incoming images can be processed jointly without material semantic ambiguity, do not spend runtime text explaining an internal reference map. Define the required output precisely and add only the minimum semantic preservation/disambiguation needed.
+Same-authority images may be processed jointly without per-image labels unless ambiguity/conflict/QC demonstrates a need for role mapping.
 
-This is a working candidate supported by current CHARACTER runs and the first qualitative PRODUCT run, not a promoted universal rule.
-
-### Prompt language
 No English-by-default rule exists.
 
-Use the language that communicates the current task most precisely unless an exact-stack comparison establishes a material language effect. Keep language fixed when it is not the tested variable. Stable technical identifiers may remain English for workflow continuity.
+## Accepted triptych packaging policy
+Under `DEC-20260827-015`, visual preparation artifacts in the CHARACTER and PRODUCT contours are **triptychs**.
+
+- exactly three panels per accepted visual artifact;
+- prefer consistent view order/directional logic across triptychs where useful;
+- exact views may differ when another view better exposes the authority truth;
+- CHARACTER currently uses exactly two visual triptychs;
+- PRODUCT may use one or more triptychs, with additional artifacts justified by the split gate/information coverage.
+
+Triptych packaging is a project requirement, not a universal model-optimality claim.
 
 ---
 
-# CHARACTER authority preparation
+# CHARACTER
 
 ## Authority owned
-CHARACTER owns:
-- exact person identity;
-- face/head/skin/hair identity;
-- stable body morphology and proportions.
+CHARACTER owns exact person identity, face/head/skin/hair identity and stable body morphology/proportions. It does not own product, current pose/action, camera, environment, shot lighting or series style.
 
-CHARACTER does **not** own:
-- target product/SKU;
-- current pose/action;
-- camera/composition;
-- environment;
-- current lighting;
-- series style.
-
-Preparation clothing, neutral pose, white background, triptych layout and studio capture conditions are packaging only unless another contract explicitly promotes them.
-
-## Current canonical CHARACTER representation candidate
-CHARACTER is one semantic authority represented by exactly three complementary blocks:
+## Accepted representation
 
 `CHARACTER = CHARACTER_FACE_ANCHOR + CHARACTER_BODY_ANCHOR + CHARACTER_IDENTITY`
 
-### 1. CHARACTER_FACE_ANCHOR — Image
-Purpose: high-information face/head identity evidence.
-
-Current accepted preparation format:
-- horizontal triptych;
+### CHARACTER_FACE_ANCHOR — visual triptych
+Accepted format:
 - FRONT / 3/4 / PROFILE;
-- head-and-shoulders passport-like crop;
-- same person, scale and camera geometry;
+- head-and-shoulders;
+- same person and scale;
 - neutral expression;
 - pure white background;
 - soft even studio light;
 - no labels/borders/additional elements.
 
-Current tested result-first build candidate:
+Accepted build wording:
 ```text
 Use all input images together to preserve the exact identity of the same person.
 
@@ -110,22 +82,19 @@ Neutral expression. Eye-level camera. Soft even studio lighting. Uniform pure wh
 Exactly three portraits only. No text, labels, borders or additional elements.
 ```
 
-**Language note:** this English wording is retained because it is the wording used in the accepted current CHARACTER preparation path. It is not evidence that English is generally superior and does not create an English runtime policy.
+This wording remains English because it is the accepted tested wording; it does not establish an English preference.
 
-### 2. CHARACTER_BODY_ANCHOR — Image
-Purpose: stable body morphology/proportion evidence at full-body scale.
-
-Current accepted preparation format:
-- horizontal triptych;
+### CHARACTER_BODY_ANCHOR — visual triptych
+Accepted format:
 - FRONT / 3/4 / SIDE;
-- same exact person and body proportions;
-- identical neutral standing state;
+- same person/body proportions;
+- neutral standing state;
 - fitted neutral measurement clothing;
 - barefoot;
-- identical scale and camera geometry;
-- pure white background.
+- pure white background;
+- identical scale/camera geometry.
 
-Current tested result-first build candidate:
+Accepted build wording:
 ```text
 Use all input images together to reconstruct the exact same person.
 
@@ -148,12 +117,7 @@ Straight level camera, neutral perspective, soft even studio lighting, pure whit
 Exactly three full-body photographs only. No text, labels, borders or additional elements.
 ```
 
-**Language note:** same boundary as FACE; tested wording is provenance/current interface wording, not a reusable English preference.
-
-### 3. CHARACTER_IDENTITY — Text
-Purpose: semantic binding/disambiguation for the two visual artifacts. It is not a third visual description of the person.
-
-Current accepted block:
+### CHARACTER_IDENTITY — Text
 ```text
 @CHARACTER_FACE_ANCHOR defines the exact face, head, skin and hair identity.
 @CHARACTER_BODY_ANCHOR defines the exact body morphology, proportions and physical build.
@@ -165,169 +129,77 @@ If they conflict, follow @CHARACTER_FACE_ANCHOR for face, head, skin and hair, a
 Their triptych layout, white studio background, neutral preparation pose and preparation clothing are reference packaging only and must not be reproduced unless explicitly requested.
 ```
 
-## CHARACTER runtime interface
-The three blocks are one CHARACTER package, not three independent persistent authorities.
+The two image triptychs + identity text are one CHARACTER authority. Rear/back truth remains underconstrained. Group is organizational; no fusion semantics are assumed.
 
-When full CHARACTER truth is required:
-- use both image artifacts as first-class visual evidence when fidelity matters;
-- use `CHARACTER_IDENTITY` as semantic binding/context;
-- current task controls pose/action, clothing, environment, camera/composition and lighting unless another explicit authority controls one of them.
+`@FASHION_CHARACTER`: accepted for downstream work.
 
-Do not assume Magnific Group membership performs semantic fusion. Group is currently treated as organization/container unless exact-stack evidence proves more.
-
-## CHARACTER QC
-Accept only when:
-1. both artifacts depict the same person;
-2. face/head identity is internally stable across FACE views;
-3. body morphology/proportions are internally stable across BODY views;
-4. no meaningful perspective distortion changes morphology;
-5. preparation clothing does not obscure body truth materially;
-6. output packaging is clean and fixed;
-7. no conflicting identity/body evidence is introduced.
-
-Current known coverage limitation: rear/back identity and morphology remain underconstrained.
-
-## Current evidence status
-The current case produced:
-- a usable accepted `CHARACTER_FACE_ANCHOR`;
-- a good accepted `CHARACTER_BODY_ANCHOR`.
-
-Evidence:
-- `02_EMPIRICAL/OBS-20260827-014_RESULT_FIRST_CHARACTER_PREPARATION.md`
-
-This supports the current package but does not prove universal optimality of the prompts/triptych format.
-
-## Deferred CHARACTER backlog — NEW CHARACTER
-Not active now.
-
-Future work must implement a new-character entry path that converges to the same downstream interface:
-`CHARACTER_FACE_ANCHOR + CHARACTER_BODY_ANCHOR + CHARACTER_IDENTITY`.
+Deferred NEW CHARACTER work must converge to this same interface.
 
 ---
 
-# PRODUCT authority preparation
-
-**Current active workstream.**
+# PRODUCT
 
 ## Authority owned
-PRODUCT owns:
-- exact garment/SKU identity;
-- construction and distinctive design details;
-- stable proportions/cut;
-- material character;
-- stable worn silhouette/fit invariants supported by source truth.
+PRODUCT owns exact SKU identity, construction/design details, material character, stable proportions/cut and supported silhouette/fit/volume truth. It does not own person identity, current pose/action, camera, environment, shot lighting, series style or exact pose-dependent fold pattern.
 
-PRODUCT does **not** own:
-- person identity/body truth;
-- current pose/action;
-- camera/composition;
-- environment;
-- shot lighting;
-- series style;
-- exact pose-dependent fold pattern.
+## Accepted preparation interface
 
-## Current text interface candidate — PRODUCT_SPEC
-The default PRODUCT text channel is one block:
+`ALL RELEVANT PRODUCT VISUAL EVIDENCE + PRODUCT_SPEC -> PRODUCT_BUILD -> FASHION_PRODUCT`
 
-`PRODUCT_SPEC`
+### PRODUCT_SPEC
+One text source for **what exact PRODUCT/SKU this is**.
 
-It answers one semantic question: **what exact PRODUCT/SKU is this?**
+May contain:
+- product identity/category;
+- verified construction/design facts;
+- proportions/silhouette/stable fit/volume facts;
+- material character when text is useful;
+- verified absences/negative SKU facts;
+- targeted distinctions/corrections for ambiguity or known redesign risk.
 
-It may contain:
-- minimal product identity/category;
-- verified discrete product facts;
-- absence facts that images communicate weakly;
-- ambiguity/conflict resolution;
-- targeted corrections for measured product redesign failures.
+Does not own triptych layout, panel order, background, camera/framing, studio presentation or other output packaging.
 
-It should not automatically restate everything already clear in the visual evidence.
+`PRODUCT_TARGET + PRODUCT_CLARIFICATIONS` is not the current default interface; same-owner facts merge into `PRODUCT_SPEC` unless a real independent boundary is introduced.
 
-`PRODUCT_TARGET + PRODUCT_CLARIFICATIONS` is not the current production interface. Use such a split only if its independent effect is deliberately being tested or a later real lifecycle/authority boundary appears.
+### Visual evidence
+Use all relevant authoritative PRODUCT images as first-class evidence. For several images of the same PRODUCT, joint processing without per-image labels is the default-simple path. Add source-role/precedence only for real ambiguity/conflict or measured benefit.
 
-## Visual evidence
-Use all relevant authoritative PRODUCT images as first-class visual evidence.
+Construction, fit, material and detail are coverage dimensions, not mandatory separate artifacts.
 
-For multiple images of the same PRODUCT:
-- collective processing without per-image labels is the current simplest candidate;
-- do not assign a separate role to every image by default;
-- introduce local role/precedence text only when sources conflict, a detail is ambiguous, or measured QC shows the model needs the disambiguation.
+### PRODUCT_BUILD
+Execution contract for **what standardized PRODUCT artifact to produce now**.
 
-Information categories such as construction, worn fit, material and detail are **coverage dimensions**, not mandatory nodes.
+It owns triptych packaging, current panel views/order, white studio presentation, scale/framing/alignment and packaging exclusions. It must not redefine product truth.
 
-## PRODUCT_BUILD / execution boundary
-The current build task owns the requested artifact format, not `PRODUCT_SPEC`.
+Canonical prompt contract:
+- `06_PATTERNS/active/FASHION_PRODUCT_TRIPTYCH_PREPARATION.md`.
 
-Examples:
-- number/order of views;
-- white/studio background;
-- framing/scale;
-- no visible person/mannequin;
-- current triptych geometry.
+## PRODUCT physical representation
+Every accepted visual PRODUCT artifact is a triptych.
 
-A triptych may be a useful current test artifact without becoming the universal PRODUCT representation.
+A PRODUCT may use one or more triptychs. Add another only when nonredundant truth cannot be carried adequately by the current artifact and information coverage/QC justifies the split.
 
-## Current compiler candidate
+Current trousers case:
+- one accepted `FASHION_PRODUCT`;
+- FRONT / 3/4 / SIDE;
+- accepted for downstream use.
 
-`ALL RELEVANT PRODUCT VISUAL EVIDENCE + PRODUCT_SPEC -> ONE NARROW PRODUCT_BUILD TASK -> FIXED OUTPUT CONTRACT`
-
-First exact-stack qualitative evidence supports continuing this direction:
-- `02_EMPIRICAL/OBS-20260827-015_UNLABELED_PRODUCT_FUSION_FIRST_RUN.md`.
-
-Next matched test:
-- `04_EXPERIMENTS/EXP-20260827-010_PRODUCT_SPEC_COMPLEMENT_TEST.md`.
-
-## PRODUCT physical representation state
-Still **OPEN**.
-
-Do not assume:
-- one image;
-- two complementary artifacts;
-- triptych;
-- front/back/side;
-- fixed reference count;
-- dedicated detail/material node.
-
-Start with the smallest representation that exposes required product truth. Add a complementary visual channel only when information coverage/resolution or downstream QC demonstrates that the current representation is insufficient.
-
-## PRODUCT acceptance principle
-An accepted persistent PRODUCT representation must maximize exact SKU truth and minimize incidental person/pose/location/camera/style content. Product/SKU fidelity is gating; aesthetic quality does not compensate for redesign.
-
-Current case truth remains owned only by:
-- `cases/FASHION_CASE_001/CASE.md`.
+`EXP-20260827-010` is optional/deferred evidence work, not an acceptance prerequisite.
 
 ---
 
-# ENVIRONMENT authority preparation
+# ENVIRONMENT
+Objective established; detailed reusable preparation contract not yet accepted.
 
-Objective fixed; detailed reusable preparation contract not yet established.
+ENVIRONMENT should carry location identity, architecture/material truth and stable spatial relationships while avoiding accidental ownership of camera framing, person, PRODUCT and shot-specific state.
 
-The canonical ENVIRONMENT representation must maximize location identity, architecture/material truth and stable spatial relationships while minimizing accidental ownership of current camera framing, person, product and shot-specific lighting.
+# SERIES STYLE
+Objective established; detailed reusable preparation contract not yet accepted.
 
----
+STYLE should carry stable photographic language without overriding factual PRODUCT/CHARACTER/ENVIRONMENT truth or current shot state.
 
-# SERIES STYLE authority preparation
-
-Objective fixed; detailed reusable preparation contract not yet established.
-
-The canonical SERIES STYLE representation must maximize stable photographic-language information while avoiding accidental ownership of person, SKU, location geometry, current pose or exact current camera placement.
-
-A separate visual style artifact is optional.
-
----
-
-## Validation status
-This file is an active reusable candidate, not an `OPERATIONAL_RULE`.
-
-Current CHARACTER interface is accepted for present workflow use. PRODUCT text/preparation interface is now narrowed by `DEC-20260827-014`, while final physical PRODUCT representation remains under active exact-stack testing.
-
-Relevant research:
-- `03_RESEARCH/NANO_BANANA_PRO_MULTIMODAL_REFERENCE_MECHANICS_20260827.md`
-- `03_RESEARCH/PRODUCT_MINIMUM_REPRESENTATION_AND_SPEC_INTERFACE_20260827.md`
-- `03_RESEARCH/COMPOSITE_CHARACTER_IDENTITY_PACKAGE_20260827.md`
-- `03_RESEARCH/MAGNIFIC_SPACES_GROUP_SEMANTICS_20260827.md`
-
-Active semantic contract:
-- `06_PATTERNS/active/FASHION_CONTROL_ARCHITECTURE_V0_2.md`
+## Current checkpoint
+CHARACTER and current trousers PRODUCT preparation are accepted and should not be reopened without concrete downstream failure, explicit new asset work or backlog resumption.
 
 Current case truth:
-- `cases/FASHION_CASE_001/CASE.md`
+- `cases/FASHION_CASE_001/CASE.md`.
