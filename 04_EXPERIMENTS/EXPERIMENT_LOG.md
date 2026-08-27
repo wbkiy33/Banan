@@ -1,11 +1,20 @@
 # EXPERIMENT_LOG
 
-| ID | Date | Question | Variable | Cases | Result | Decision |
-|---|---|---|---|---|---|---|
-| `EXP-20260826-001` | 2026-08-26 | Does a resolved Text `@mention` persist through source rename? | source visible node name | same-Page Text→Text mention | mention target selectable; distinct UI token created; displayed label auto-updated after source rename; content-propagation after rename not yet tested | retain persistent-binding hypothesis; do not infer internal ID mechanism; continue foundation tests |
-| `EXP-20260826-002` | 2026-08-26 | Are Text-node visible names unique, and what happens on duplication? | duplication + manual rename | duplicate of `CURRENT_4822`, then same-name rename | duplicate auto-named `CURRENT_4822 #2`; existing MASTER mention stayed on original; manual rename allows many exact duplicate visible names | visible names are not unique identifiers; treat names as human/workflow labels; same-name picker test optional unless production uses duplicate names |
-| `EXP-20260827-009` | 2026-08-27 | Can many unlabeled same-PRODUCT images be fused into one standardized triptych with only a minimal target cue? | removal of per-image role map / minimal product text | first current trousers run | USER_OBSERVATION: result assessed as broadly not bad; no formal invariant scoring/repetition, so not an EXPERIMENT_RESULT | continue simplest collective-evidence path; next compare minimal vs enriched single `PRODUCT_SPEC`; do not restore per-image maps without observed need |
-| `EXP-20260827-010` | 2026-08-27 | Does one enriched `PRODUCT_SPEC` improve SKU fidelity vs category-only spec? | PRODUCT_SPEC information content | planned matched Russian A/B | NOT RUN | keep same visuals/build contract/language; test spec richness only |
+| ID | Date | Question | State / result | Current consequence |
+|---|---|---|---|---|
+| `EXP-20260826-001` | 2026-08-26 | Does a resolved Text `@mention` persist through source rename? | partial UI evidence; content propagation not fully tested | retain bounded binding hypothesis only |
+| `EXP-20260826-002` | 2026-08-26 | Are Text-node visible names unique and what happens on duplication? | duplicate auto-name observed; manual exact duplicate names allowed | visible names are human/workflow labels, not proven unique IDs |
+| `EXP-20260827-009` | 2026-08-27 | Can many unlabeled same-PRODUCT images be fused into a standardized triptych with minimal text? | USER_OBSERVATION: result broadly not bad; no formal repeated scoring | supported continuing the simple joint-evidence path; current PRODUCT later accepted by explicit production decision |
+| `EXP-20260827-010` | 2026-08-27 | Does enriched `PRODUCT_SPEC` outperform category-only spec? | NOT RUN; DEFERRED | optional evidence work only; not required for accepted `FASHION_PRODUCT` or next production task |
+
+## Current production checkpoint
+Under `DEC-20260827-015`:
+- CHARACTER visual preparation uses two accepted triptychs (FACE + BODY) plus IDENTITY text;
+- PRODUCT visual artifacts use triptych packaging;
+- current trousers use one accepted `FASHION_PRODUCT` = FRONT / 3/4 / SIDE;
+- current PRODUCT interface is `visual evidence + PRODUCT_SPEC -> PRODUCT_BUILD -> FASHION_PRODUCT`.
+
+This acceptance is a current production/architecture decision. Do not relabel it as an experimental proof that triptychs are universally optimal.
 
 Detailed records:
 - `04_EXPERIMENTS/EXP-20260826-001_MAGNIFIC_TEXT_MENTION_RENAME.md`
