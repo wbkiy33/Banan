@@ -1,18 +1,20 @@
 # PROMPT_FRAMING
 
-**Status:** candidate domain; not yet validated
+**Status:** candidate domain; no promoted operational rule
 
-Key candidate distinction to investigate:
-- operation/instruction framing: “replace/change/edit X”;
-- target-state/relational framing: describe the desired coherent final world/image;
-- fixed continuity contract + separate current shot request.
+Current durable distinctions:
+- repository/scheme knowledge is not automatically runtime prompt text;
+- runtime target is minimum sufficient specification, not minimum length;
+- task/output requirements should be separated from persistent authority truth;
+- visual References are first-class information channels;
+- explicit text is added for task, authority/conflict disambiguation, success criteria, or evidence-backed corrective detail;
+- prompt language is not project-fixed without exact-stack evidence.
 
-The recent MASTER + CURRENT SHOT practice is a high-priority empirical candidate, not yet a universal rule.
+Current preparation hypothesis:
+`ALL RELEVANT INPUTS + MINIMUM SEMANTIC SPEC -> ONE NARROW TASK -> FIXED OUTPUT CONTRACT`.
 
-Future output must distinguish:
-- reference role contract;
-- invariants;
-- allowed change space;
-- current shot intention;
-- photographic state/continuity;
-- failure conditions.
+For PRODUCT, the current text-side candidate is one `PRODUCT_SPEC`; current execution/output packaging belongs to `PRODUCT_BUILD`/runtime.
+
+Historical `MASTER + CURRENT_SHOT`, large invariant MASTERs and other older prompt topologies are provenance/comparison only unless a current case/active scheme explicitly selects them.
+
+No compact/full/negative-heavy framing becomes an OPERATIONAL_RULE without representative exact-stack evidence.
