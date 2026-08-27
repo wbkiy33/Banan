@@ -68,8 +68,6 @@ Acceptance state of the persistent `@FASHION_PRODUCT` asset: **UNKNOWN in reposi
 ## Current character
 Source mode: **NEW CHARACTER**.
 
-Current target: establish one exact photorealistic visual person from the accepted semantic brief, accept that person as the visual identity anchor, then derive additional views from that accepted image with explicit laterality.
-
 ### Accepted `@CHARACTER_BRIEF`
 ```text
 SEX / AGE
@@ -96,10 +94,8 @@ Strong straight eyebrows and a sharply defined jaw with a compact squared chin.
 
 Status: **ACCEPTED as current semantic specification**.
 
-The brief defines acceptable stable semantics but not one exact visual person. Exact visual identity becomes current truth only after one photorealistic anchor image is explicitly accepted.
-
-### Observed failure of direct text-only multi-view first synthesis
-Current exact-stack attempts showed material instability:
+### Observed failure relevant to direct multi-view generation
+Previous exact-stack attempts showed material instability:
 - drift toward 3D/CGI or character-sheet presentation instead of a photographed real human;
 - requested views not governed consistently as one rotation system;
 - left/right laterality not reliably fixed;
@@ -108,42 +104,57 @@ Current exact-stack attempts showed material instability:
 
 Evidence: `02_EMPIRICAL/OBS-20260827-012_DIRECT_TEXT_MULTIVIEW_CHARACTER_FAILURE.md`.
 
-Therefore the direct text-only one-shot triptych is **not the current production path** for this case.
+This evidence remains valid as model-behavior evidence, but it no longer determines the production path for the current case.
 
-### Current CHARACTER workflow
-1. `@CHARACTER_BRIEF` -> one photorealistic full-body frontal `CHARACTER_IDENTITY_ANCHOR` candidate.
-2. Explicitly QC and accept one candidate as exact visual identity truth.
-3. Use that accepted image as the visual reference authority to derive required additional views.
-4. Use one explicit subject-relative rotation direction consistently for all derived views; do not mix left and right within one canonical set.
-5. Assemble or retain the resulting views as the canonical CHARACTER representation only after cross-view QC.
+### Current CHARACTER production decision — direct canonical triptych
+Efficiency is now the current case priority. The separate FRONT-anchor generation/acceptance iteration is removed from the active production workflow.
 
-Current required final full-body coverage remains:
+The immediate target is one canonical photorealistic CHARACTER triptych generated in a single execution:
+- exactly three complete full-body views;
+- arranged horizontally left-to-right;
 - FRONT;
-- THREE-QUARTER (3/4);
-- SIDE.
+- SUBJECT'S LEFT THREE-QUARTER (~45°);
+- SUBJECT'S LEFT TRUE PROFILE (~90°);
+- all three depict the exact same unchanged person;
+- one consistent subject-relative rotation direction across the sequence;
+- plain seamless white/light-neutral studio environment with no meaningful scene content;
+- identical neutral preparation clothing;
+- realistic photographic human rendering, not CGI/3D/illustration/character-sheet aesthetics;
+- no labels, captions, arrows, borders, panel titles or other graphic annotations.
 
-The exact chosen canonical turn direction (subject-left or subject-right) must be fixed before derived-view generation.
+If `@CHARACTER_IDENTITY_ANCHOR` is used as an Image Reference in Spaces, it is authoritative for exact person identity and stable body morphology. The generated triptych must preserve that identity across all three views.
+
+If no accepted visual `@CHARACTER_IDENTITY_ANCHOR` exists for a specific run, the generator must instantiate one person from the accepted `@CHARACTER_BRIEF` and keep that same person internally consistent across all three views; the output itself is then the candidate canonical CHARACTER artifact subject to QC.
+
+The triptych is accepted only if:
+1. exactly three figures are present;
+2. all three are clearly the same person;
+3. views are materially distinct and ordered FRONT -> subject-left 3/4 -> subject-left profile;
+4. head, shoulders, torso, pelvis and legs rotate together consistently;
+5. body morphology and face identity do not drift between views;
+6. photographic realism is maintained;
+7. preparation clothing, scale, camera geometry and lighting remain consistent;
+8. background is visually empty/seamless and non-authoritative;
+9. no text or graphic panelization is introduced.
 
 Acceptance state of persistent `@FASHION_CHARACTER`: **NOT YET ACCEPTED**.
 
 ### Current Spaces implementation state
 As of 2026-08-27:
 - `CHARACTER_BRIEF` Text node exists and contains the accepted brief above;
-- `CHARACTER_ANCHOR_BUILD` Text node exists and resolves `@CHARACTER_BRIEF` by mention;
-- `CHARACTER_ANCHOR_BUILD` is connected by Text output to the Prompt input of the Image Generator named `CHARACTER_IDENTITY_ANCHOR`;
-- `CHARACTER_IDENTITY_ANCHOR` uses Nano Banana Pro;
-- no image Reference is connected for the first anchor-generation stage;
-- the current `CHARACTER_ANCHOR_BUILD` must generate **one photorealistic real human full-body frontal image**, not a triptych, model sheet, turnaround or 3D-style artifact;
-- no anchor candidate has yet been accepted as exact visual identity;
-- no accepted `@FASHION_CHARACTER` asset exists yet.
+- `CHARACTER_ANCHOR_BUILD` Text node exists;
+- the active case requirement is for `CHARACTER_ANCHOR_BUILD` to request the direct canonical triptych in one generation;
+- `CHARACTER_IDENTITY_ANCHOR` may be used as authoritative visual identity input when such an accepted Image Reference is actually present in Spaces;
+- otherwise `@CHARACTER_BRIEF` remains the semantic source for person creation;
+- the target output is the three-view canonical CHARACTER candidate, not an intermediate single-front asset.
 
-Do not infer that images shown in ChatGPT or discussed conceptually already exist as Spaces nodes/assets.
+Do not infer that an Image Reference exists unless the user explicitly confirms it or it is visible in current Spaces evidence.
 
 ### Next CHARACTER action
-Replace `CHARACTER_ANCHOR_BUILD` with the current reusable photorealistic single-front identity-anchor contract and generate candidate(s). Do not generate derived views until one anchor is explicitly accepted.
+Run one direct triptych generation with the strengthened current `CHARACTER_ANCHOR_BUILD` contract. Evaluate only observed failures from that output before changing the prompt again.
 
 ## Current work position
-The immediate active production task is NEW CHARACTER photorealistic identity-anchor creation and QC.
+The immediate active production task is direct NEW CHARACTER canonical triptych generation and QC.
 
 When later synthesizing series shots, preserve the accepted PRODUCT/CHARACTER/ENVIRONMENT/STYLE authorities and vary only the shot-state dimensions required by the current shot contract.
 
@@ -159,11 +170,11 @@ System-level architecture/evidence rules still come from their own canonical own
 ## Unknowns that matter now
 - whether the chosen PRODUCT triptych format is superior to alternatives generally;
 - ideal CHARACTER reference format/view set generally;
-- whether staged anchor-first generation materially improves cross-view identity/laterality consistency versus direct multi-view generation in the exact stack;
 - exact current Spaces reference budget/settings;
 - nested resolved Text references vs direct Image Generator mentions;
 - whether prepared persistent authorities preserve fidelity adequately in matched exact-stack tests;
-- whether SCHEME-002 v0.2 materially improves controllability/fidelity over the previous flat five-role realization.
+- whether SCHEME-002 v0.2 materially improves controllability/fidelity over the previous flat five-role realization;
+- whether the strengthened direct-triptych contract can reliably control identity, laterality and photographic realism in the exact current stack.
 
 ## Update rule
 When the user changes a case-specific requirement, update this file in the same working cycle. Do not create a system DEC unless the change alters durable scope, authority, workflow architecture, reference policy, runtime/QC contract or promotion criteria.
