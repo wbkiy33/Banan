@@ -194,10 +194,75 @@ Current reusable artifact packaging rule for these two contours:
 
 Do not reopen CHARACTER or PRODUCT preparation without a concrete downstream failure, explicit new SKU/character task, or explicit backlog resumption.
 
-## Current work frontier
-CHARACTER and current trousers PRODUCT preparation are complete enough to move to the next user-selected task.
+---
 
-Do not infer the next authority/task in advance. ENVIRONMENT, SERIES STYLE, downstream synthesis, NEW CHARACTER and further PRODUCT experiments remain available when explicitly selected or required by the next task.
+# CURRENT PRODUCTION CONTOUR — FULL-BODY DRESSING / FIT PREPARATION
+
+## Goal
+Create one new full-body preparation triptych by dressing the already accepted `CHARACTER_BODY_ANCHOR` in the already accepted `FASHION_PRODUCT` trousers and, in the same generation when required, the remaining outfit items such as top and footwear.
+
+The primary value of this artifact is **garment fit on the accepted body**: body-to-garment interaction, silhouette, volume, drape, placement and realistic physical integration across all three full-body views.
+
+This is not the stage for final face/identity rendering, environment, series style or final-shot photographic synthesis.
+
+## Current minimum input
+Core:
+- `CHARACTER_BODY_ANCHOR`;
+- `FASHION_PRODUCT`.
+
+Additional outfit references may be supplied in the same execution for top/upper garment and footwear. They do not require separate permanent preparation architecture unless their own fidelity/control later proves material.
+
+## Authority for this iteration
+`CHARACTER_BODY_ANCHOR` owns:
+- body morphology;
+- full-body proportions/build;
+- current three-view body geometry and preparation framing basis.
+
+Its neutral preparation clothing is packaging only and must be replaced by the requested outfit.
+
+`FASHION_PRODUCT` owns the exact trousers/SKU and must preserve the accepted trousers silhouette, extreme width/volume, construction and characteristic fit behavior when transferred onto the body.
+
+Additional top/footwear references, when present, own those requested garment/object appearances only. They must not redefine body morphology or trousers truth.
+
+## Deliberate non-input / non-goal
+`CHARACTER_FACE_ANCHOR` and `CHARACTER_IDENTITY` are **not required for this contour by default**.
+
+Reason: the current artifact is a distant full-body fit/preparation representation. Exact face identity is not the value being optimized here. Face truth is already preserved separately and will be reintroduced later when preparation artifacts are combined for real final photographs.
+
+Do not consume reference/prompt complexity on face preservation in this iteration unless a later concrete downstream need changes the task.
+
+## One-pass assembly requirement
+For this current production contour, assemble as much of the required outfit as practical in **one generation from the accepted source artifacts**, rather than sequentially regenerating the character to add trousers, then top, then footwear.
+
+This is a current workflow requirement intended to minimize successive regeneration of already-established visual truth. The user has repeatedly observed quality loss across sequential generations in prior production work; the exact general mechanism/repeatability remains an empirical question and is not promoted here as a universal Nano Banana Pro law.
+
+## Output requirement
+Target output remains one coherent full-body triptych aligned with the BODY/FASHION_PRODUCT preparation logic:
+- FRONT;
+- 3/4;
+- SIDE.
+
+All three panels should show:
+- the same accepted body morphology/proportions;
+- the same exact trousers/SKU;
+- the requested complete outfit for this iteration;
+- realistic garment-body contact, fit, volume and drape;
+- coherent clothing construction across views;
+- no visible remnants of BODY_ANCHOR preparation clothing unless intentionally part of the requested outfit.
+
+Primary QC order for this contour:
+1. exact trousers/SKU fidelity;
+2. realistic and correct trousers fit/volume/drape on the accepted body;
+3. accepted body morphology/proportions;
+4. correct supporting top/footwear realization;
+5. three-view coherence and photorealism.
+
+Face resemblance is not a gating QC dimension for this preparation artifact.
+
+## Current work frontier
+Design and test the minimum-sufficient one-pass dressing runtime using `CHARACTER_BODY_ANCHOR + FASHION_PRODUCT` first, then add the required top/footwear references in the same generation as needed.
+
+Do not add ENVIRONMENT, SERIES STYLE, FACE authority or final-shot complexity to this contour unless a concrete requirement makes them necessary.
 
 ## Case precedence
 This file overrides historical MASTERs, TEMP builds, previous prompt candidates, old product truth manifests and deprecated runtime snapshots for current mutable case truth.
