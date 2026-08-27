@@ -4,158 +4,140 @@
 **Status:** rebuild runtime; compact current-state owner
 
 ## Scope
-- Magnific Spaces only;
+- Magnific Spaces;
 - Nano Banana Pro through Spaces Image Generator;
 - apparel high-fidelity;
-- garment/SKU truth, person identity/body truth, photographic continuity.
+- priorities: garment/SKU truth, person identity/body truth, photographic continuity.
 
-Do not expand scope without change control.
+Git is durable source of truth; chat is working surface.
 
 ## Foundational execution doctrine
-Banan is a **knowledge-to-execution system**. Keep four levels separate:
-1. Project Instructions — compact behavior/routing/authority/persistence.
+Keep four levels separate:
+1. Project Instructions — behavior/routing/authority/persistence.
 2. Repository ontology/evidence — durable detailed knowledge.
 3. Reusable scheme contract — authorities/invariants/boundaries/conflicts.
 4. Runtime prompt — task-specific minimum sufficient specification.
 
-Rules:
-- more text is not automatically more control;
-- shorter is not automatically better;
-- visual References are first-class information channels;
-- full repository/MASTER depth does not imply full generator prompting;
-- state each instruction once unless evidence supports reinforcement;
-- preserve stable truth, vary intended shot state, regenerate derived folds/shadows/perspective/occlusion/background projection.
+More text is not automatically more control; shorter is not automatically better. Visual References are first-class information channels. Preserve stable truth; regenerate derived folds/shadows/perspective/occlusion/background projection unless specifically fixed by the task.
 
-Durable basis: `DEC-20260827-011`.
+Basis: `DEC-20260827-011`.
 
-## Minimum-representation doctrine
-Semantic authority does not imply one physical node/reference/text block.
+## Semantic authority vs physical representation
+A semantic authority does not automatically imply one node/reference/text block.
 
-Choose physical representation only after identifying required information coverage. Split one semantic authority only for a real reason: different authority/conflict rule, information scale/medium, lifecycle/reuse/independent optionality, platform requirement, or measured quality/control benefit.
-
-If owner + authority + lifecycle + downstream consumer are the same, merge by default.
-
-Durable basis: `DEC-20260827-014`.
-
-## Current authority routing
-- phase/gate -> `01_ROADMAP/PROGRESS.md`;
-- this compact project state -> `runtime/PROJECT_CARD.md`;
-- routing -> `runtime/SOURCE_INDEX.md`;
-- mutable production truth -> `cases/FASHION_CASE_001/CASE.md`;
-- current reusable candidates -> `06_PATTERNS/active/UNIVERSAL_SCHEME_WORKING_SET.md`.
-
-Historical decisions/prompts/TEMP files do not override these owners.
+Use the split gate from `DEC-20260827-014`: split only for a real authority/conflict, information-scale/medium, lifecycle/reuse/optionality, platform or measured-control reason. Same owner + authority + lifecycle + consumer -> merge by default.
 
 ## Current architecture
-SCHEME-002 v0.2 remains an active working candidate, not an `OPERATIONAL_RULE`.
-
-Semantic model:
+SCHEME-002 v0.2 remains the active working semantic model:
 - persistent truth: PRODUCT / CHARACTER / ENVIRONMENT / SERIES STYLE;
 - shot state: POSE-ACTION / CAMERA-COMPOSITION / LIGHTING;
 - execution: TASK + PRESERVATION/ALLOWED CHANGE + SUCCESS CRITERIA.
 
-Current decisions:
-- `DEC-20260827-012` — control architecture;
-- `DEC-20260827-013` — composite CHARACTER interface;
-- `DEC-20260827-014` — minimum-sufficient physical representation, PRODUCT_SPEC boundary and language-neutral runtime policy.
+Current controlling decisions:
+- `DEC-20260827-012` — semantic control architecture;
+- `DEC-20260827-013` — CHARACTER = FACE + BODY + IDENTITY;
+- `DEC-20260827-014` — minimum-sufficient physical splitting, one `PRODUCT_SPEC`, conditional role maps, language neutrality;
+- `DEC-20260827-015` — CHARACTER/PRODUCT triptych packaging and accepted current `FASHION_PRODUCT`.
 
 Active contracts:
 - `06_PATTERNS/active/FASHION_CONTROL_ARCHITECTURE_V0_2.md`;
-- `06_PATTERNS/active/PERSISTENT_AUTHORITY_ARTIFACT_PREPARATION.md`.
+- `06_PATTERNS/active/PERSISTENT_AUTHORITY_ARTIFACT_PREPARATION.md`;
+- `06_PATTERNS/active/FASHION_PRODUCT_TRIPTYCH_PREPARATION.md`.
 
-## Realized checkpoint
-### CHARACTER — implemented for current stage
-One semantic CHARACTER authority is represented by exactly:
+## Current artifact packaging rule
+For current Banan fashion preparation:
+- CHARACTER visual artifacts are triptychs;
+- PRODUCT visual artifacts are triptychs;
+- prefer consistent view order/directional logic across triptychs when useful;
+- exact views may differ when information coverage requires it;
+- PRODUCT may use one or more triptych artifacts, but additional artifacts require split-gate justification.
+
+This is an accepted project requirement, not a universal claim about Nano Banana Pro optimality.
+
+## CHARACTER — accepted
+One semantic CHARACTER authority:
 
 `CHARACTER_FACE_ANCHOR + CHARACTER_BODY_ANCHOR + CHARACTER_IDENTITY`
 
-- FACE Image -> face/head/skin/hair truth;
-- BODY Image -> body morphology/proportions/build truth;
-- IDENTITY Text -> binds both as one person, resolves conflicts, isolates preparation packaging.
+Visual artifacts:
+1. FACE portrait triptych — FRONT / 3/4 / PROFILE;
+2. BODY full-body triptych — FRONT / 3/4 / SIDE.
 
-Current FACE/BODY results are accepted for downstream workflow testing. Rear/back truth remains underconstrained. Group membership is organizational and is not assumed to fuse child inputs.
+`CHARACTER_IDENTITY` binds both as the same person and resolves authority conflicts. Rear/back truth remains underconstrained. Group membership is organizational; no semantic fusion is assumed.
 
-The accepted CHARACTER prompt wording happens to be English because that wording was tested; this is not a reusable English-prompt requirement.
+`@FASHION_CHARACTER`: **ACCEPTED for downstream work**.
 
-Deferred backlog: NEW CHARACTER creation must later converge into this same three-block interface.
+NEW CHARACTER creation remains deferred backlog and must converge to the same interface.
 
-### PRODUCT — current work frontier
-Persistent PRODUCT authority is required; final minimum sufficient physical representation remains **OPEN**.
+## PRODUCT — accepted for current trousers
+Current compiler:
 
-Current text-side preparation interface candidate is one:
+`ALL RELEVANT PRODUCT VISUAL EVIDENCE + PRODUCT_SPEC -> PRODUCT_BUILD -> FASHION_PRODUCT`
 
-`PRODUCT_SPEC`
+### PRODUCT_SPEC
+One PRODUCT text source answering **what exact SKU this is**. It may include product identity/category plus verified construction, proportions/silhouette/fit, material, absence facts and targeted disambiguation.
 
-It owns the textual part of what exact product/SKU this is. It may be minimal (`брюки`) or enriched with verified SKU facts that add useful disambiguation/correction.
+It does not own output packaging. Do not default to separate `PRODUCT_TARGET + PRODUCT_CLARIFICATIONS`.
 
-Do **not** default to:
-- `PRODUCT_TARGET + PRODUCT_CLARIFICATIONS` as separate permanent blocks;
-- one text block per product subdimension;
-- per-image role descriptions for several images of the same PRODUCT;
-- fixed product triptych/view/reference count.
+### PRODUCT_BUILD
+Execution text answering **what standardized PRODUCT artifact to produce now**. It owns triptych layout/views, white studio packaging, framing/scale consistency and packaging exclusions; it must not redefine SKU truth.
 
-Current preparation compiler candidate:
+Canonical reusable contract:
+- `06_PATTERNS/active/FASHION_PRODUCT_TRIPTYCH_PREPARATION.md`.
 
-`ALL RELEVANT PRODUCT VISUAL EVIDENCE + PRODUCT_SPEC -> ONE NARROW PRODUCT_BUILD TASK -> FIXED OUTPUT CONTRACT`
+### Current FASHION_PRODUCT
+Current trousers use exactly one accepted triptych:
 
-PRODUCT_BUILD/runtime owns the requested artifact presentation/layout; PRODUCT_SPEC does not.
+`FASHION_PRODUCT = FRONT + 3/4 + SIDE`
 
-First qualitative unlabeled-input run was reported by the user as broadly good enough to continue the simple collective-evidence direction. It is evidence, not acceptance of final PRODUCT representation.
+This `FASHION_PRODUCT` is **ACCEPTED for downstream work**.
 
-Evidence:
-- `02_EMPIRICAL/OBS-20260827-015_UNLABELED_PRODUCT_FUSION_FIRST_RUN.md`.
+For same-PRODUCT source images, joint unlabeled visual evidence remains the default-simple path; add per-image roles only for real ambiguity/conflict or measured benefit.
 
-Next matched test:
-- `04_EXPERIMENTS/EXP-20260827-010_PRODUCT_SPEC_COMPLEMENT_TEST.md`.
+`EXP-20260827-010` is optional/deferred evidence work, not a prerequisite for current acceptance.
 
-## Current prompting evidence
-Current CHARACTER preparation and first PRODUCT work support continuing the exact-stack candidate:
+## Prompt language
+No English-by-default rule exists. Use the language that communicates the task most precisely. Keep language fixed when it is not the experimental variable. Accepted historical prompts may remain in their tested language without creating a language rule.
 
-`ALL RELEVANT INPUTS + MINIMUM SEMANTIC SPEC -> ONE NARROW TASK -> FIXED OUTPUT CONTRACT`
+## Current checkpoint
+Completed enough for downstream use:
+- CHARACTER preparation;
+- current trousers PRODUCT preparation.
 
-This is not a universal short-prompt rule. Add text when it supplies missing semantic information, necessary authority/conflict resolution, success criteria or a measured corrective detail.
+Do not reopen either without a concrete downstream failure, explicit new asset task or backlog resumption.
 
-## Current project position
-1. authority/evidence and hot-layer ownership established;
-2. knowledge-to-runtime boundary established;
-3. SCHEME-002 semantic control model established as candidate;
-4. CHARACTER implemented as a concrete current interface;
-5. PRODUCT text/control boundary clarified (`PRODUCT_SPEC`, physical split gate);
-6. PRODUCT physical artifact/package still being empirically minimized;
-7. downstream integration/validation follows after required persistent inputs exist.
+Next task is intentionally not inferred here; follow the user's next production objective.
 
-Do not reopen completed layers without a concrete failure or explicit backlog resumption.
-
-## Highest-priority unknowns
-- final minimum sufficient PRODUCT physical representation;
-- PRODUCT source-QC/acceptance;
-- marginal benefit of enriched `PRODUCT_SPEC` vs minimal spec;
-- when same-PRODUCT inputs actually require per-image role mapping;
-- downstream value of composite CHARACTER;
-- exact current Spaces Nano Banana Pro reference budget/settings, including model-specific Seed availability;
+## Highest-priority remaining unknowns
+- downstream value/failure modes of accepted CHARACTER and FASHION_PRODUCT together;
+- exact current Spaces Nano Banana Pro reference budget/settings and model-specific Seed availability;
 - direct Image Reference vs nested/resolved Text propagation;
 - Group multi-image output semantics;
+- ENVIRONMENT preparation contract;
+- SERIES STYLE preparation contract;
 - useful downstream runtime prompt detail;
-- matched validation of SCHEME-002 (`EXP-20260827-008`).
+- matched validation of SCHEME-002.
 
-These are unknowns to characterize, not blockers to useful P2 production unless a specific run depends on them.
+Unknowns are not blanket blockers unless the current task depends on them.
+
+## Current authority routing
+- phase/gate -> `01_ROADMAP/PROGRESS.md`;
+- compact state -> this file;
+- routing -> `runtime/SOURCE_INDEX.md`;
+- mutable case truth -> `cases/FASHION_CASE_001/CASE.md`;
+- reusable current candidates -> `06_PATTERNS/active/UNIVERSAL_SCHEME_WORKING_SET.md`.
+
+Historical prompts/TEMP files do not override these owners.
 
 ## Project Instructions constraint
 Observed ChatGPT Project Instructions limit: **8000 characters**.
 
-Current canonical `runtime/REBUILD_ORCHESTRATOR_INSTRUCTIONS.md` is **7498 UTF-8 bytes** as reported by the GitHub contents API after compression on 2026-08-27. Therefore its character count is necessarily <=7498 and safely below the observed 8000-character limit.
-
-Git changes do not automatically update the external ChatGPT Project Instructions field; external synchronization remains a separate user action until P7 final instructions replace the rebuild set.
-
-## Next action
-Run/evaluate `EXP-20260827-010`: same unlabeled PRODUCT visual evidence and same standardized PRODUCT_BUILD contract, comparing minimal vs enriched **single `PRODUCT_SPEC`** in one fixed prompt language.
-
-Do not work ahead on ENVIRONMENT, SERIES STYLE, NEW CHARACTER or unrelated governance unless PRODUCT exposes a dependency.
+Current canonical `runtime/REBUILD_ORCHESTRATOR_INSTRUCTIONS.md` was last verified at **7498 UTF-8 bytes**, therefore <=7498 characters and below the observed limit. Recheck after future edits before handing the full instruction to the user.
 
 ## Startup
-Normal startup reads only:
+Read only:
 1. `01_ROADMAP/PROGRESS.md`
 2. `runtime/PROJECT_CARD.md`
 3. `runtime/SOURCE_INDEX.md`
 
-Everything else is cold until routed.
+Then route only what the task needs.
