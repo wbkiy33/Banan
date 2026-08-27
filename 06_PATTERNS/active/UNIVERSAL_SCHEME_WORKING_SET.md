@@ -1,8 +1,10 @@
 # UNIVERSAL SCHEME WORKING SET
 
-**Status:** active candidate index; not an OPERATIONAL_RULE  
+**Status:** active candidate index; not an `OPERATIONAL_RULE`  
 **Updated:** 2026-08-27  
 **Design constraints:** `06_PATTERNS/active/SCHEME_DESIGN_CONSTRAINTS.md`
+
+This file is the **selection index** for current reusable candidates. Root-level files in `06_PATTERNS/` are not active by presence; see `06_PATTERNS/README.md`.
 
 ## SCHEME-001 — Source-locked mosaic local edit
 Status: provisionally accepted working candidate after one user-run test; not promoted.
@@ -24,8 +26,9 @@ Active semantic contract:
 Persistent-authority preparation contract:
 - `06_PATTERNS/active/PERSISTENT_AUTHORITY_ARTIFACT_PREPARATION.md`
 
-Architecture decision:
-- `00_SYSTEM/DECISIONS/DEC-20260827-012.md`
+Current architecture decisions:
+- `00_SYSTEM/DECISIONS/DEC-20260827-012.md` — persistent truth + shot-state controls;
+- `00_SYSTEM/DECISIONS/DEC-20260827-013.md` — composite CHARACTER interface.
 
 Research basis:
 - `03_RESEARCH/NANO_BANANA_PRO_FASHION_CONTROL_ARCHITECTURE_20260827.md`
@@ -37,16 +40,15 @@ Research basis:
 3. `@FASHION_ENVIRONMENT` — physical location/spatial truth.
 4. `@FASHION_STYLE` — stable series-level photographic language.
 
-### Persistent-authority artifact goal
-For each persistent layer, prepare the most accurate canonical representation that maximizes owned truth and useful coverage while minimizing incidental/conflicting information. Preparation geometry and physical reference count are layer-specific candidates, not universal rules.
+These are semantic authorities, not mandatory one-node/one-image realizations.
 
-Current detailed preparation state:
-- CHARACTER — current accepted workflow candidate is one semantic authority represented by `CHARACTER_FACE_ANCHOR + CHARACTER_BODY_ANCHOR + CHARACTER_IDENTITY`; two complementary image scales plus a compact semantic binding block. Current exact-stack preparation results were accepted for downstream testing; NEW CHARACTER entry remains deferred backlog.
-- PRODUCT — next active preparation problem: determine the minimum necessary PRODUCT/clothing representation and authority block before expanding the contract.
-- ENVIRONMENT — artifact objective fixed; detailed reusable preparation contract not yet established.
-- SERIES STYLE — artifact objective fixed; visual artifact remains optional and detailed reusable preparation contract not yet established.
+### Current preparation state
+- **CHARACTER — implemented for current workflow testing:** one semantic authority represented by `CHARACTER_FACE_ANCHOR + CHARACTER_BODY_ANCHOR + CHARACTER_IDENTITY`. NEW CHARACTER entry is deferred backlog.
+- **PRODUCT — current active problem:** determine the minimum sufficient PRODUCT/clothing representation. No old triptych, fixed view count or fixed reference count is current merely by historical presence.
+- **ENVIRONMENT — not yet implemented as a detailed reusable preparation contract.**
+- **SERIES STYLE — not yet implemented as a detailed reusable preparation contract; separate visual artifact remains optional.**
 
-### Per-shot controls
+### Shot-state controls
 1. POSE / ACTION.
 2. CAMERA / COMPOSITION.
 3. LIGHTING.
@@ -57,24 +59,24 @@ TASK + PRESERVATION / ALLOWED CHANGE + SUCCESS CRITERIA.
 Core synthesis model:
 `PERSISTENT TRUTH + CURRENT SHOT STATE + EXECUTION CONTRACT -> one coherent photograph`
 
-A semantic control dimension is **not** a requirement for a separate physical reference/node. Choose the minimum sufficient representation for the current task. Existing aliases such as `@FASHION_POSE` may be used when a task-specific pose reference is useful, but pose is no longer treated as a persistent truth authority.
+A semantic control dimension is not a requirement for a separate physical reference/node. Choose the minimum sufficient representation.
 
-Under `DEC-20260827-011`, the full semantic contract is not presumed to be the optimal runtime generator prompt. Runtime text must be compiled as a minimum sufficient current-task specification.
+Under `DEC-20260827-011`, the full semantic contract is not presumed to be the optimal runtime generator prompt. Runtime text is compiled per task.
 
 Historical/full-contract baseline:
 - `06_PATTERNS/MASTER_FASHION_SYNTHESIS_FIVE_ROLE_V0_1_CANDIDATE.md`
 
-That file remains provenance and comparison material; it no longer owns the active SCHEME-002 semantic contract.
+That file is provenance/comparison only and no longer owns SCHEME-002 semantics.
 
-Prepared persistent image authorities may be built from temporary upstream references, but raw build packs do not remain permanent final-synthesis authorities after an accepted canonical asset exists.
+Prepared authorities may be built from temporary upstream sources, but raw build packs do not automatically remain in final synthesis after an accepted canonical representation exists.
 
-Current case-specific state and preparation geometry are not owned here. Read:
+Current case-specific state is owned only by:
 - `cases/FASHION_CASE_001/CASE.md`
 
 Validation plan:
 - `04_EXPERIMENTS/EXP-20260827-008_FASHION_CONTROL_DIMENSION_SPLIT_PLAN.md`
 
-Key unresolved questions remain experiment-required: actual benefit of the control split, prepared-reference formats, reference budget/order, nested Text-reference propagation, Group multi-image output behavior, exact-stack fidelity and useful runtime prompt detail.
+Key unresolved questions remain experiment-required: architecture benefit, PRODUCT representation, reference budget/order, nested Text-reference propagation, Group multi-image output behavior, exact-stack fidelity and useful runtime prompt detail.
 
 ## Routing rule
-This file owns only which reusable scheme candidates are active. It must not duplicate current case truth, phase state, research inventories or historical prompt versions.
+This file owns candidate selection only. It must not duplicate phase state, current case truth, research inventories or historical prompt versions.
