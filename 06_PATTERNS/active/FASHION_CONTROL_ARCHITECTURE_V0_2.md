@@ -16,6 +16,13 @@ Current physical/preparation candidates:
 Current case truth:
 - `cases/FASHION_CASE_001/CASE.md`
 
+## Global physical-realization rule
+Follow `DEC-20260827-014`.
+
+Semantic decomposition and physical graph decomposition are separate decisions. Do not create a physical node/text block/reference merely because a semantic subcategory can be named.
+
+Split one authority physically only for a concrete authority, information-scale, lifecycle, optionality, platform or measured-control reason. If candidate controls have the same owner, authority, lifecycle and consumer, merge them by default.
+
 ## Persistent truth authorities
 
 ### PRODUCT
@@ -23,13 +30,13 @@ Owns:
 - exact garment/SKU identity;
 - construction and distinctive product details;
 - material character;
-- stable silhouette/fit invariants supported by source truth.
+- stable proportions/cut and silhouette/fit invariants supported by source truth.
 
 Does not own person identity, current pose, camera, environment, shot lighting or series style.
 
 Conflict: PRODUCT overrides incidental garment cues in CHARACTER, pose/style/environment references or other inputs.
 
-Physical representation is not fixed by this semantic contract. The current workstream is explicitly determining the minimum sufficient PRODUCT/clothing representation.
+Physical representation remains task/evidence dependent. Current text-side preparation candidate is one `PRODUCT_SPEC`; conceptual construction/fit/material/detail categories do not automatically require separate nodes.
 
 ### CHARACTER
 Owns:
@@ -91,10 +98,17 @@ Every runtime execution resolves only what is needed from:
 
 Do not serialize this full contract into every generator prompt. Compile the minimum sufficient current-task specification under `DEC-20260827-011`.
 
+Output packaging/build instructions belong here in runtime execution, not inside persistent authority specifications such as `PRODUCT_SPEC`.
+
 ## Semantic authority ≠ physical input
 A semantic authority may be represented by one image, several images, text, resolved mentions or combinations. One image may contain information about several dimensions, but only explicitly assigned authority is binding.
 
-Physical realization is chosen by preparation/task evidence, not by a one-role-one-node doctrine.
+Physical realization is chosen by preparation/task evidence and the split gate, not by a one-role-one-node doctrine.
+
+Several images may all contribute jointly to one semantic authority. Per-image role text is conditional: use it when authority/ambiguity/conflict requires it, not merely because multiple images are present.
+
+## Prompt language
+Prompt language is not part of the semantic architecture. No English-by-default rule exists. Use the clearest task/operator language unless controlled exact-stack evidence establishes a material difference. Keep language fixed within matched comparisons when language is not the tested variable.
 
 ## Stable truth vs derived consequences
 Normally regenerate as consequences of persistent truth + current shot state:
@@ -123,9 +137,10 @@ Aesthetic success does not compensate for a gating factual-authority failure.
 ## Decision lineage
 - representation/runtime boundary: `DEC-20260827-011`;
 - current 4-persistent + 3-shot + execution architecture: `DEC-20260827-012`;
-- current composite CHARACTER interface: `DEC-20260827-013`.
+- current composite CHARACTER interface: `DEC-20260827-013`;
+- minimum-sufficient physical split + PRODUCT_SPEC policy: `DEC-20260827-014`.
 
 The prior five-role realization (`DEC-20260826-007`) is superseded and retained only as historical comparison.
 
 ## Evidence status
-This is an evidence-informed architecture candidate. Its exact-stack benefit remains unproven until matched testing (`EXP-20260827-008`).
+This is an evidence-informed architecture candidate. Its exact-stack benefit remains unproven until matched testing (`EXP-20260827-008`). PRODUCT physical representation remains under active P2 testing.
