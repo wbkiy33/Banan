@@ -1,12 +1,15 @@
 # PROMPT_PATTERN_REGISTRY
 
-| Pattern | Status | Scope | Evidence |
+**Role:** compact status index. Current reusable authority still comes only from `06_PATTERNS/active/` and canonical decisions.
+
+| Pattern | Status | Scope / meaning | Evidence / owner |
 |---|---|---|---|
-| MASTER + CURRENT SHOT | historical candidate | continuous photo series / multi-ref | direct current `OBS-20260826-003`; intermittent usefulness reported; retained for later matched comparison |
-| MASTER Continuous On-Location v1.1 | historical candidate | same scope; minimally corrected contract with separate CURRENT_SHOT dependency | derived from `OBS-20260826-003` + P2 structural analysis; superseded as current integration architecture by `DEC-20260826-003`, not disproven on image quality |
-| MASTER Continuous On-Location v1.2 generator-local shot | candidate / active | Magnific Spaces single-generator workflow | accepted integration architecture in `DEC-20260826-003`; no comparative performance result yet |
-| MASTER Continuous On-Location v1.2 alias-removal branch | deprecated | premature alias-removal branch | no performance evidence; deprecated by `DEC-20260826-002` because alias removal exceeded available evidence |
+| `ALL RELEVANT INPUTS + MINIMUM SEMANTIC SPEC -> ONE NARROW TASK -> FIXED OUTPUT CONTRACT` | active hypothesis | preparation/runtime compilation for narrow tasks | CHARACTER evidence `OBS-014`, PRODUCT qualitative evidence `OBS-015`; `DEC-011/014` |
+| single `PRODUCT_SPEC` + separate `PRODUCT_BUILD` | active PRODUCT candidate | current PRODUCT text/execution boundary | `DEC-014`, current `CASE.md`, `EXP-010` |
+| multiple same-authority images as joint unlabeled evidence | active bounded hypothesis | use when no demonstrated source conflict requires a role map | `OBS-015`; current PRODUCT work |
+| explicit per-reference role/precedence map | conditional candidate | different semantic authorities, real conflict/local precedence, or measured benefit | official guidance + `DEC-014`; not default for same-PRODUCT refs |
+| `MASTER + CURRENT SHOT` | historical candidate | prior continuous-series topology | provenance only; not current |
+| Continuous On-Location v1.1/v1.2 MASTERs | historical/superseded | prior prompt/topology realizations | root files are provenance stubs; current runtime governed by `DEC-011/012/014` |
+| five-role full-contract MASTER | historical comparison baseline | comparison material for prior SCHEME-002 realization | selected only as historical baseline by active working-set index |
 
-Allowed statuses: candidate / working / validated / deprecated / historical candidate.
-
-No pattern may be labeled validated without traceable evidence.
+No prompt pattern is an `OPERATIONAL_RULE` or `validated` merely because it is listed here. Promotion requires traceable exact-stack evidence.
