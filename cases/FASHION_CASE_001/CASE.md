@@ -18,11 +18,13 @@ Use SCHEME-002 v0.2 for reasoning:
 Controlling preparation decisions:
 - `DEC-20260827-013` — CHARACTER package;
 - `DEC-20260827-014` — semantic authority vs physical split + one `PRODUCT_SPEC`;
-- `DEC-20260827-015` — accepted CHARACTER/PRODUCT triptych packaging + current `FASHION_PRODUCT`.
+- `DEC-20260827-015` — accepted CHARACTER/PRODUCT triptych packaging + current `FASHION_PRODUCT`;
+- `DEC-20260827-016` — derived `DRESSED_BODY_FIT`, task-value authority selection and one-pass outfit assembly.
 
 Active preparation contracts:
 - `06_PATTERNS/active/PERSISTENT_AUTHORITY_ARTIFACT_PREPARATION.md`;
-- `06_PATTERNS/active/FASHION_PRODUCT_TRIPTYCH_PREPARATION.md`.
+- `06_PATTERNS/active/FASHION_PRODUCT_TRIPTYCH_PREPARATION.md`;
+- `06_PATTERNS/active/FASHION_DRESSED_BODY_FIT_PREPARATION.md`.
 
 ---
 
@@ -198,6 +200,12 @@ Do not reopen CHARACTER or PRODUCT preparation without a concrete downstream fai
 
 # CURRENT PRODUCTION CONTOUR — FULL-BODY DRESSING / FIT PREPARATION
 
+**Contour status:** ACCEPTED FOR CURRENT PRODUCTION TESTING.  
+**Artifact status:** not yet accepted; generation outcome still required.
+
+Canonical reusable contract:
+- `06_PATTERNS/active/FASHION_DRESSED_BODY_FIT_PREPARATION.md`.
+
 ## Goal
 Create one new full-body preparation triptych by dressing the already accepted `CHARACTER_BODY_ANCHOR` in the already accepted `FASHION_PRODUCT` trousers and, in the same generation when required, the remaining outfit items such as top and footwear.
 
@@ -234,7 +242,7 @@ Do not consume reference/prompt complexity on face preservation in this iteratio
 ## One-pass assembly requirement
 For this current production contour, assemble as much of the required outfit as practical in **one generation from the accepted source artifacts**, rather than sequentially regenerating the character to add trousers, then top, then footwear.
 
-This is a current workflow requirement intended to minimize successive regeneration of already-established visual truth. The user has repeatedly observed quality loss across sequential generations in prior production work; the exact general mechanism/repeatability remains an empirical question and is not promoted here as a universal Nano Banana Pro law.
+This is a current workflow requirement intended to minimize successive regeneration of already-established visual truth. Sequential degradation has been observed in prior production and is separately recorded as `OBS-20260827-016`; its exact general mechanism/repeatability is not promoted as a universal Nano Banana Pro law.
 
 ## Output requirement
 Target output remains one coherent full-body triptych aligned with the BODY/FASHION_PRODUCT preparation logic:
@@ -259,8 +267,45 @@ Primary QC order for this contour:
 
 Face resemblance is not a gating QC dimension for this preparation artifact.
 
+## Accepted first-run runtime baseline
+The following runtime is accepted as the current minimum-sufficient first-run baseline. It is a production candidate, not yet an empirically validated optimal prompt.
+
+```text
+Используй @CHARACTER_BODY_ANCHOR как неизменную основу тела и трёх полноразмерных видов.
+
+Одновременно одень этого персонажа в:
+- точные брюки из @FASHION_PRODUCT;
+- верх из @TOP_REF;
+- обувь из @FOOTWEAR_REF.
+
+Полностью замени нейтральную подготовительную одежду из @CHARACTER_BODY_ANCHOR на указанный комплект.
+
+Сохрани то же тело: его рост, пропорции, телосложение и морфологию. Не изменяй тело под одежду — реалистично посади одежду на существующее тело.
+
+@FASHION_PRODUCT является точным источником брюк. Сохрани тот же SKU: конструкцию, пропорции, экстремально широкий объём, силуэт и характер посадки. Не упрощай и не переосмысливай брюки как типовые спортивные штаны.
+
+@TOP_REF определяет верх.
+@FOOTWEAR_REF определяет обувь.
+Эти референсы не должны изменять тело или конструкцию брюк.
+
+Создай один фотореалистичный полноразмерный триптих:
+СЛЕВА — FRONT.
+ПО ЦЕНТРУ — 3/4.
+СПРАВА — SIDE.
+
+Во всех трёх видах покажи одно и то же тело и один и тот же полный комплект одежды.
+
+Одежда должна физически правдоподобно сидеть на теле: правильная посадка, объём, драпировка, складки, перекрытия между вещами и взаимодействие брюк с обувью.
+
+Сохрани одинаковый масштаб, кадрирование и положение персонажа во всех трёх панелях.
+
+Чистый белый фон. Нейтральный студийный свет. Без текста, подписей, рамок и дополнительных объектов.
+```
+
 ## Current work frontier
-Design and test the minimum-sufficient one-pass dressing runtime using `CHARACTER_BODY_ANCHOR + FASHION_PRODUCT` first, then add the required top/footwear references in the same generation as needed.
+Architecture and first-run runtime baseline for `DRESSED_BODY_FIT` are accepted for the current stage.
+
+Next production work is to execute/evaluate this contour with the actual required supporting outfit references or to proceed to the user's next explicitly selected task. Do not reopen the accepted contour architecture before concrete output evidence exposes a failure or a requirement changes.
 
 Do not add ENVIRONMENT, SERIES STYLE, FACE authority or final-shot complexity to this contour unless a concrete requirement makes them necessary.
 
