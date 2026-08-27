@@ -55,7 +55,7 @@ Current trousers:
 - `@FASHION_PRODUCT` accepted for downstream work.
 
 ### DRESSED BODY / FIT
-Current active production contour:
+Accepted current production contour:
 
 `CHARACTER_BODY_ANCHOR + FASHION_PRODUCT + required supporting outfit references -> one DRESSED_BODY_FIT generation`
 
@@ -69,6 +69,10 @@ For this contour:
 
 Canonical reusable contract:
 - `06_PATTERNS/active/FASHION_DRESSED_BODY_FIT_PREPARATION.md`.
+
+Current first-run minimum-sufficient runtime baseline is **ACCEPTED FOR CURRENT PRODUCTION TESTING** and stored in `cases/FASHION_CASE_001/CASE.md`.
+
+The contour/runtime acceptance is not acceptance of a generated artifact and is not evidence that the runtime is optimal. The first generated `DRESSED_BODY_FIT` must pass output QC before becoming accepted visual truth.
 
 Repeated sequential-regeneration degradation is captured qualitatively in `OBS-20260827-016`; exact mechanism/repeatability remains evidence work, not a universal model claim.
 
@@ -92,4 +96,4 @@ Do not delay useful production merely to complete phase bureaucracy.
 Do not duplicate mutable case details here.
 
 ## Execution order
-CHARACTER and current trousers PRODUCT preparation are accepted. Current work is `DRESSED_BODY_FIT`; do not reopen completed FACE/BODY/PRODUCT preparation without a concrete downstream failure, explicit new asset requirement or backlog resumption.
+CHARACTER and current trousers PRODUCT preparation are accepted. `DRESSED_BODY_FIT` contour architecture and first-run runtime baseline are accepted for current production testing. Proceed with the user's next selected task; if this contour is executed, judge the generated artifact before accepting it as visual truth. Do not reopen completed FACE/BODY/PRODUCT/DRESSED_BODY_FIT architecture without a concrete failure, changed requirement or backlog resumption.
