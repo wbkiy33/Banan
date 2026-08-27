@@ -53,6 +53,23 @@ State an instruction once by default. Do not duplicate information already carri
 
 Do not assume either short or long prompting is superior. Before promoting a verbosity/structure rule, compare representative `MINIMAL`, `BOUNDED` and `FULL CONTRACT` variants under controlled inputs and QC.
 
+## Result-first short runtime prompting — active hypothesis
+Current user production experience indicates that Nano Banana Pro may execute narrow, exact tasks more reliably when the runtime prompt is short and result-centered. Treat this as an **active test hypothesis**, not an `OPERATIONAL_RULE` until exact-stack evidence is sufficient.
+
+For tasks where the incoming images can be treated jointly as source evidence and no material source-role conflict must be resolved in text, test the following compiler behavior:
+- address **all incoming images collectively** rather than naming or mapping individual references;
+- do not describe where each source should be read unless that disambiguation is necessary to prevent a known conflict;
+- specify **one narrow transformation task**;
+- define the **output invariant** explicitly: count, order, framing/crop, background, viewpoint/geometry and other directly QC-checkable properties;
+- keep source-independent output requirements constant regardless of the number, type or arrangement of incoming images;
+- omit explanatory rationale, workflow prose, repeated preservation clauses and negative lists unless a measured failure justifies them;
+- judge the prompt by the produced artifact against QC, not by textual completeness.
+
+Canonical test shape:
+`ALL INPUT IMAGES -> ONE NARROW TASK -> FIXED OUTPUT CONTRACT`
+
+This hypothesis does **not** abolish semantic authority modeling in the reusable scheme. The full scheme still owns authority/conflict logic. The runtime compiler may omit that internal structure when the current task does not need it stated explicitly.
+
 ## Intake sequence
 Before rewriting an old prompt or scheme:
 1. isolate concrete-example contamination;
