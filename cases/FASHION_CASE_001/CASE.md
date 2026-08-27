@@ -51,6 +51,26 @@ Acceptance state of persistent `@FASHION_PRODUCT`: **NOT YET ACCEPTED**.
 
 Historical product preparation/evidence remains available through repository routing when materially needed; it does not own current representation.
 
+### Current first PRODUCT preparation test
+Test the simplest collective-evidence approach before introducing per-reference roles or a richer PRODUCT architecture.
+
+Input condition:
+- connect the available product images together as unlabeled visual evidence;
+- do not explain which source shows the waistband, pocket, cuff, silhouette or other detail;
+- use one minimal text block only to identify the target object as the trousers;
+- use one short result-first generator prompt that references that text block and asks the model to infer the same exact trousers from all connected images together.
+
+Requested artifact for this first test:
+- one standardized horizontal product triptych on pure white;
+- exactly three views: front / 45-degree three-quarter / true side;
+- the garment itself only, with no person, mannequin, hanger, props or scene;
+- preserve not only design details but the real worn-like overall shape/volume/fit behavior evidenced across the inputs, especially the extreme width and lower-leg/cuff relationship;
+- do not serialize known SKU details into the prompt yet unless required by a later corrective test.
+
+Purpose: measure how much exact SKU truth Nano Banana Pro can reconstruct from heterogeneous unlabeled visual evidence under `ALL INPUTS -> ONE NARROW TASK -> FIXED OUTPUT CONTRACT` before adding explicit reference roles or detail descriptions.
+
+This is a **test candidate**, not an accepted PRODUCT representation or universal triptych requirement.
+
 ---
 
 # CHARACTER — CURRENT ACCEPTED PACKAGE
@@ -114,7 +134,7 @@ Evidence:
 ---
 
 # Current work frontier
-**Now:** design the minimum necessary PRODUCT / clothing block.
+**Now:** run and evaluate the first minimal unlabeled-input PRODUCT triptych test recorded above.
 
 Do not work ahead on ENVIRONMENT, SERIES STYLE, NEW CHARACTER, Group internals or broad governance unless the PRODUCT task exposes a dependency.
 
