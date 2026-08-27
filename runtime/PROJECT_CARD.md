@@ -59,22 +59,51 @@ A semantic dimension does **not** require a separate physical reference/node. Us
 Active semantic contract:
 `06_PATTERNS/active/FASHION_CONTROL_ARCHITECTURE_V0_2.md`
 
+Persistent-authority preparation:
+`06_PATTERNS/active/PERSISTENT_AUTHORITY_ARTIFACT_PREPARATION.md`
+
 Decision:
 `00_SYSTEM/DECISIONS/DEC-20260827-012.md`
 
 The former five-role MASTER remains historical/full-contract baseline material and no longer owns active SCHEME-002 semantics.
 
+## Current CHARACTER state
+CHARACTER preparation is closed for the current stage and accepted for downstream workflow testing as one semantic package with exactly three blocks:
+
+`CHARACTER_FACE_ANCHOR + CHARACTER_BODY_ANCHOR + CHARACTER_IDENTITY`
+
+- FACE image -> exact face/head/skin/hair truth;
+- BODY image -> exact body morphology/proportions/build truth;
+- IDENTITY text -> semantic binding/conflict policy and packaging isolation.
+
+This is one CHARACTER authority, not three persistent authorities. Magnific Group membership is organizational and must not be assumed to fuse child data; exact multi-image Group output behavior remains unknown.
+
+Deferred backlog: implement NEW CHARACTER creation later so it converges into the same three-block CHARACTER interface. Do not work on it during the current PRODUCT task.
+
+## Current prompting evidence
+Short, precise result-first prompts produced an accepted usable FACE artifact and a good accepted BODY artifact in the current exact stack.
+
+Working candidate:
+`ALL INPUTS -> ONE NARROW TASK -> FIXED OUTPUT CONTRACT`
+
+This is evidence-supported for the current preparation runs but is not yet a universal prompting rule.
+
+Evidence:
+`02_EMPIRICAL/OBS-20260827-014_RESULT_FIRST_CHARACTER_PREPARATION.md`
+
 ## Highest-priority blockers
-- prepared PRODUCT/CHARACTER assets require explicit source-QC before becoming accepted authorities;
+- minimum sufficient PRODUCT/clothing representation and authority block are not yet resolved;
+- acceptance state of persistent PRODUCT remains unresolved until QC;
 - exact current Spaces reference budget/settings are not fully established;
 - nested/resolved Text-reference propagation vs direct generator mentions remains experiment-required;
+- Group multi-image output semantics remain unknown;
 - reusable preparation formats are candidates, not proven universal optima;
 - exact useful prompt detail for current Nano Banana Pro fashion synthesis remains experiment-required;
 - SCHEME-002 v0.2 control benefit remains hypothesis until matched exact-stack validation (`EXP-20260827-008`);
 - external ChatGPT Project Instructions remain unsynchronized until the user replaces the project field with the current `runtime/REBUILD_ORCHESTRATOR_INSTRUCTIONS.md`; Git edits do not automatically change that product setting.
 
 ## Next action
-Continue the current case from `cases/FASHION_CASE_001/CASE.md`. Apply SCHEME-002 v0.2 control separation when reasoning about references and shot changes, while compiling only the minimum sufficient runtime specification. Persist case corrections in `CASE.md`; route evidence/research/experiments through `SOURCE_INDEX.md` when required.
+Continue `cases/FASHION_CASE_001/CASE.md` with the **minimum necessary PRODUCT / clothing block**. Do not reopen CHARACTER unless downstream QC exposes a concrete failure or the NEW CHARACTER backlog is explicitly resumed.
 
 ## Startup contract
 Normal repository startup uses only:
