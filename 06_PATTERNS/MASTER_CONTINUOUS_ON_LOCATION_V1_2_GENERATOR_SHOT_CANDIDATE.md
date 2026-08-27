@@ -1,105 +1,15 @@
-# MASTER v1.2 CANDIDATE — Непрерывная fashion-фотосъёмка на локации
+# MASTER_CONTINUOUS_ON_LOCATION_V1_2_GENERATOR_SHOT — HISTORICAL PROVENANCE
 
-**Status:** CANDIDATE / not validated  
-**Created:** 2026-08-26  
-**Derived from:** user MASTER v1.1 + P2 prompt-contract analysis + Magnific Spaces generator-local prompt architecture  
-**Exact surface:** Magnific Spaces + Nano Banana Pro  
-**Evidence class:** prompt/workflow candidate; performance effectiveness remains HYPOTHESIS
+**Status:** COLD / SUPERSEDED / NOT CURRENT
 
-## Architecture
+This file preserved an older MASTER + generator-local-shot realization. That topology is no longer current and must not be reconstructed from this filename or Git search results.
 
-This v1.2 removes the separate `CURRENT_SHOT` Text node from the ordinary one-generator workflow.
+Current owners:
+- runtime doctrine -> `runtime/PROJECT_CARD.md`;
+- current case -> `cases/FASHION_CASE_001/CASE.md`;
+- reusable scheme -> `06_PATTERNS/active/`;
+- representation/runtime boundary -> `DEC-20260827-011`;
+- current control architecture -> `DEC-20260827-012`;
+- minimum physical splitting / PRODUCT_SPEC -> `DEC-20260827-014`.
 
-Stable series rules live in one Text node: `MASTER`.
-
-The Image Generator's own Prompt field becomes the shot-composition surface:
-
-```text
-[actual UI-resolved @mention to MASTER]
-
-КАДР
-<конкретные инструкции текущей фотографии>
-```
-
-Visual source images remain connected to Image Generator `Reference`.
-
-This is an integration/workflow simplification. It does not claim better image quality until compared under matched conditions.
-
----
-
-# МАСТЕР — Непрерывная fashion-фотосъёмка на локации v1.2
-
-## РЕФЕРЕНСЫ
-
-@BASE — авторитетный источник полных пропорций тела и телосложения модели, полной идентичности образа, дизайна и конструкции одежды, характера посадки, свойств и характера материалов, обуви, аксессуаров и стилизации одежды. @BASE не определяет лицо, голову, идентичность причёски, позу, положение камеры, кадрирование или компоновку фона.
-
-@MODEL_ID — авторитетный источник идентичности лица и головы с разных ракурсов, включая строение лица, индивидуальные черты, естественный тон кожи, линию роста волос и идентичность причёски.
-
-@LOCATION — авторитетный источник физической среды съёмки: её узнаваемой архитектуры, конструктивных элементов, материалов, базовых цветов материалов, масштаба и пространственных взаимосвязей.
-
-## МАСТЕР-ПРОМПТ
-
-Создай новую фотографию из той же непрерывной профессиональной fashion-фотосъёмки на локации, которая представлена в референсах.
-
-@BASE определяет стабильные полные пропорции тела и телосложение модели, полную идентичность образа, дизайн и конструкцию одежды, характер её посадки, свойства и характер материалов, обувь, аксессуары и стилизацию одежды. Сохраняй всё это неизменным и согласованным на протяжении всей серии. Видимый силуэт одежды, складки и драпировка могут естественным образом меняться в зависимости от позы, движения, силы тяжести, контакта с окружающими объектами, угла съёмки и перспективы, однако сама одежда должна оставаться тем же изделием — с тем же дизайном, конструкцией, пропорциями, характером посадки и идентичностью материала. Конкретная поза, положение камеры, кадрирование и компоновка фона, видимые в @BASE, не фиксированы.
-
-@MODEL_ID определяет точную идентичность лица и головы человека. Сохраняй одного и того же узнаваемого человека при любом ракурсе камеры: строение и пропорции лица, индивидуальные черты, естественный тон кожи, линию роста волос и идентичность причёски. Если новый ракурс показывает особенности лица, которые недостаточно ясно видны в @BASE, восстанавливай идентичность по @MODEL_ID. Естественным образом распространяй согласованность идентичности и естественного тона кожи на любые видимые открытые участки тела, не копируя освещение или цветовой оттенок из референса идентичности. Не приукрашивай, не идеализируй и не переосмысливай внешность человека.
-
-@LOCATION определяет реальную физическую среду, в которой проходит фотосъёмка. Модель естественным и физически достоверным образом находится в этой же локации. Сохраняй её узнаваемую архитектуру, конструктивные элементы, материалы, базовые цвета материалов, масштаб и пространственные взаимосвязи. Допускаются различные правдоподобные позиции модели и точки съёмки внутри этой локации. Не перерабатывай её дизайн и не заменяй её на обобщённую похожую среду. Если новый ракурс показывает участки, которые напрямую не видны в @LOCATION, экстраполируй их консервативно, исходя из видимой пространственной логики, и не придумывай характерные архитектурные элементы, не подтверждённые референсом.
-
-Иерархия полномочий референсов является строгой: @MODEL_ID определяет идентичность человека, лицо, голову, идентичность причёски и естественный тон кожи; @BASE определяет пропорции тела, телосложение, идентичность образа, конструкцию одежды, характер посадки, идентичность материала, обувь, аксессуары и стилизацию одежды; @LOCATION определяет физическую среду.
-
-Локальные инструкции конкретного кадра, добавленные после этого MASTER в Prompt Image Generator, могут определять только переменные текущей фотографии: позу или действие, выражение лица, положение камеры, угол обзора, композицию и кадрирование, характер перспективы и фокусного расстояния, точное положение внутри локации и фотографический акцент конкретного кадра. Они не могут переопределять фиксированное состояние, заданное референсами.
-
-Освещение конкретного кадра может меняться только в пределах, физически правдоподобных для одной и той же непрерывной фотосъёмки: могут изменяться взаимное положение камеры и модели относительно существующего света, акцент экспозиции и правдоподобное управляемое локальное освещение. Локальные инструкции кадра не должны превращать локацию в другое время суток, другое погодное состояние или несвязанную с исходной световую среду. Изменение таких условий относится к состоянию всей серии и требует изменения MASTER, а не локального задания одного кадра.
-
-Переменные конкретного кадра могут свободно меняться только при условии сохранения фиксированной идентичности человека, пропорций тела, идентичности образа, конструкции и характера посадки одежды, идентичности материалов и узнаваемой локации. Если локальный запрос кадра конфликтует с этим фиксированным состоянием, сохраняй фиксированное состояние и максимально приближайся к запрошенному кадру, вместо того чтобы разрешать конфликт за счёт дрейфа идентичности, редизайна одежды, изменения пропорций тела или редизайна локации.
-
-Результат должен выглядеть как оригинальная профессиональная fashion-фотография, действительно снятая в этой локации: естественная анатомия, физически согласованный контакт с окружающей средой, корректная перспектива, реалистичное взаимодействие модели, одежды, света и теней, достоверная текстура кожи, волос и ткани, чистое тональное разделение и естественная детализация, соответствующая оптическому разрешению объектива, без чрезмерной резкости, ореолов и синтетического микроконтраста.
-
-Избегай артефактов композитинга: никакого эффекта вклеенного фона, физически несогласованного контакта с окружением или неправдоподобных теней.
-
-Избегай артефактов синтетического рендеринга: никакой пластиковой или чрезмерно сглаженной кожи, восковой ткани, характерной для AI-enhancement текстуры и искусственной микродетализации.
-
-Сохраняй непрерывность серии: никаких необъяснимых изменений образа, редизайна одежды, дрейфа пропорций тела, дрейфа идентичности или не подтверждённого референсами редизайна локации.
-
----
-
-## Magnific Spaces integration
-
-### Text node
-
-Create one stable Text node named for workflow clarity, e.g. `MASTER`.
-
-Its content is the MASTER above. The MASTER itself contains no `CURRENT_SHOT` node, placeholder, or shot-specific text.
-
-### Image Generator Prompt field
-
-For each photograph, compose the generator-local prompt as:
-
-```text
-[actual UI-resolved @mention to the MASTER Text node]
-
-КАДР
-<shot-specific instructions written directly here>
-```
-
-The `@MASTER` reference must be an actual Magnific resolved mention token selected through the UI picker, not merely an assumed literal alias.
-
-### Reference input
-
-Connect the visual sources used for `@BASE`, `@MODEL_ID`, and `@LOCATION` to the Image Generator `Reference` input according to the experimental topology being tested.
-
-## Changes from v1.1
-
-1. Removed `@CURRENT_SHOT` from the reference taxonomy.
-2. Removed the separate CURRENT_SHOT Text-node dependency.
-3. Removed all repeated `@CURRENT_SHOT` mentions from the MASTER.
-4. Replaced them with generic rules governing local shot-specific instructions.
-5. Moved the actual changing shot request into the Image Generator's own Prompt field after one resolved `@MASTER` mention.
-6. Removed the v1.1 exception allowing a single shot to establish a new condition for the whole series; series-level time/weather/ambient-light changes belong to MASTER state.
-7. Kept the v1.1 BASE / MODEL_ID / LOCATION authority semantics and continuity contract otherwise intact.
-
-## Validation requirement
-
-Do not promote this topology or prompt as an OPERATIONAL_RULE yet. Compare it against the previous separate-CURRENT_SHOT topology under matched references, generator settings and shot requests when the current Nano Banana Pro Spaces surface is frozen sufficiently for a controlled comparison.
+The previous full candidate remains in Git history for historical comparison.
