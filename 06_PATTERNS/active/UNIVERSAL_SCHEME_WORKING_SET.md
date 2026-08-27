@@ -1,7 +1,7 @@
 # UNIVERSAL SCHEME WORKING SET
 
 **Status:** active candidate index; not an OPERATIONAL_RULE  
-**Updated:** 2026-08-26  
+**Updated:** 2026-08-27  
 **Design constraints:** `06_PATTERNS/active/SCHEME_DESIGN_CONSTRAINTS.md`
 
 ## SCHEME-001 — Source-locked mosaic local edit
@@ -18,7 +18,7 @@ Task invariant: perform only the requested local edit while preserving unrelated
 ## SCHEME-002 — Five-role fashion synthesis
 Status: active working candidate; not promoted.
 
-Active MASTER:
+Active MASTER / semantic contract:
 - `06_PATTERNS/MASTER_FASHION_SYNTHESIS_FIVE_ROLE_V0_1_CANDIDATE.md`
 
 Five semantic authorities:
@@ -31,12 +31,14 @@ Five semantic authorities:
 Synthesis contract:
 `PRODUCT + CHARACTER + ENVIRONMENT + STYLE + POSE -> one coherent photograph`
 
+Under `DEC-20260827-011`, the full MASTER documents the semantic contract; it is **not presumed to be the optimal runtime generator prompt**. Runtime text must be compiled as a minimum sufficient current-task specification and its useful verbosity remains experiment-required.
+
 Prepared persistent image authorities may be built from temporary upstream references, but raw build packs do not remain permanent final-synthesis authorities after an accepted canonical asset exists.
 
 Current case-specific state and preparation geometry are **not owned here**. Read:
 - `cases/FASHION_CASE_001/CASE.md`
 
-Key unresolved questions remain experiment-required: prepared-reference format, reference budget/order, nested Text-reference propagation, direct-vs-nested mention behavior and exact-stack fidelity.
+Key unresolved questions remain experiment-required: prepared-reference format, reference budget/order, nested Text-reference propagation, direct-vs-nested mention behavior, exact-stack fidelity and useful runtime prompt detail.
 
 ## Routing rule
 This file owns only which reusable scheme candidates are active. It must not duplicate current case truth, phase state, research inventories or historical prompt versions.
