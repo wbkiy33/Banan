@@ -17,6 +17,18 @@ The target is not the prettiest standalone image and not the maximum possible nu
 
 This preparation layer is upstream of runtime generation. A prepared authority artifact may itself be synthesized from temporary source references. After source-QC acceptance, the canonical prepared artifact becomes the preferred persistent authority; raw build packs remain provenance and are not automatically carried into every final generation.
 
+## Systemic execution requirement
+Reusable preparation must not depend on ad-hoc operator memory or on a particular chat being present.
+
+For every recurring preparation step, the repository must own:
+1. the accepted input type;
+2. the semantic purpose of the step;
+3. the reusable build contract;
+4. the acceptance/QC gate;
+5. the rule for compiling the current runtime prompt.
+
+Case-specific data are inserted into that reusable contract. The operator must not invent a fresh preparation doctrine each time.
+
 ## Core artifact principle
 For every persistent layer, separate:
 1. **truth that the layer owns**;
@@ -62,7 +74,204 @@ CHARACTER does **not** own:
 
 Any clothing, pose, background, lighting and camera visible in a CHARACTER preparation artifact are incidental unless explicitly promoted by another authority contract.
 
-## Preparation objective
+## CHARACTER source modes
+There are two fundamental source modes.
+
+### MODE A — NEW CHARACTER
+Use when no accepted visual identity exists yet.
+
+Input:
+- `@CHARACTER_BRIEF` — semantic specification of stable person identity.
+
+Process:
+`@CHARACTER_BRIEF -> CHARACTER_IDENTITY_ANCHOR -> normalization -> canonical CHARACTER artifact(s) -> QC -> @FASHION_CHARACTER`
+
+Critical distinction:
+- `@CHARACTER_BRIEF` specifies a class of acceptable people;
+- the accepted `CHARACTER_IDENTITY_ANCHOR` establishes one exact visual person from that possibility space.
+
+Before an anchor is accepted, multiple generated outputs may all satisfy the brief while depicting different people. After anchor acceptance, that anchor becomes the visual identity truth for downstream normalization.
+
+### MODE B — REFERENCE CHARACTER
+Use when a real/existing person's visual identity already exists in source image(s).
+
+Input:
+- actual source reference image(s) of that person.
+
+Process:
+`REFERENCE SOURCE(S) -> normalization -> canonical CHARACTER artifact(s) -> QC -> @FASHION_CHARACTER`
+
+Do **not** create a new identity anchor merely to restate an already existing person's identity unless a normalization step specifically requires one. A text brief may summarize the sources, but it does not supersede source-supported visual truth.
+
+### Shared downstream contract
+Both source modes converge into the same normalization/QC path. Do not maintain separate production definitions of CHARACTER for generated people and reference people.
+
+---
+
+## `@CHARACTER_BRIEF` extraction/specification contract
+
+### Purpose
+`@CHARACTER_BRIEF` contains only the stable semantic identity specification of a person. It is not a fashion prompt and not a description of a particular photograph.
+
+### Allowed content
+Only when supported/required:
+- SEX / apparent AGE range;
+- stable BODY build and reliable relative proportions;
+- FACE / HEAD geometry;
+- SKIN base tone and genuinely stable visible characteristics;
+- HAIR color, length/cut, hairline and texture;
+- FACIAL HAIR;
+- a small set of genuinely distinctive stable identity features.
+
+### Forbidden contamination
+Do not include:
+- current clothing or styling;
+- pose, posture, gesture or action;
+- gaze direction or transient expression;
+- location/background;
+- lighting;
+- camera/lens/composition;
+- aesthetic labels such as handsome, beautiful, fashion model, editorial, cinematic, luxury, photogenic, confident, intense;
+- personality or social-type inference;
+- guessed measurements or invisible anatomy.
+
+### Evidence discipline
+When deriving the brief from references:
+1. include only directly visible or consistently supported stable features;
+2. if a feature cannot be established confidently, omit it rather than guess;
+3. do not infer absolute height without scale evidence;
+4. do not invent precise measurements;
+5. treat apparent color conservatively when lighting/white balance may distort it;
+6. prefer the clearest, least distorted, least stylized source when references conflict;
+7. if conflict remains unresolved, generalize or omit the feature rather than fabricate an average;
+8. do not let clothing, perspective or pose masquerade as body morphology.
+
+### Terminology and redundancy
+- use physically/visually meaningful descriptive terminology;
+- avoid vague hedging that adds no information;
+- do not fill every field merely to complete a template;
+- `DISTINCTIVE IDENTITY FEATURES` may only prioritize features already established elsewhere in the brief; it must not introduce new anatomical facts;
+- retain a feature only if it materially helps identity or stable morphology.
+
+### Canonical brief shape
+Use only the sections that carry useful supported information:
+
+```text
+SEX / AGE
+...
+
+BODY
+...
+
+FACE / HEAD
+...
+
+SKIN
+...
+
+HAIR
+...
+
+FACIAL HAIR
+...
+
+DISTINCTIVE IDENTITY FEATURES
+...
+```
+
+### Brief acceptance test
+Before accepting `@CHARACTER_BRIEF`, verify:
+- no unsupported detail;
+- no false precision;
+- no shot-state contamination;
+- no clothing/style contamination;
+- no aesthetic/personality labels;
+- no internal contradiction;
+- no feature introduced only in `DISTINCTIVE IDENTITY FEATURES`;
+- no description caused primarily by camera, light, pose or clothing.
+
+If a characteristic is uncertain, **absence is more accurate than a plausible guess**.
+
+---
+
+## NEW CHARACTER — reusable IDENTITY ANCHOR build contract
+
+### Purpose
+Create the first exact visual identity from an accepted `@CHARACTER_BRIEF`.
+
+### Runtime compiler rule
+For every NEW CHARACTER case, compile:
+
+`RUNTIME PROMPT = accepted @CHARACTER_BRIEF + IDENTITY_ANCHOR_BUILD_CONTRACT`
+
+The second term is the reusable contract below. It is not rewritten ad hoc for each person unless evidence shows a task-specific correction is required.
+
+### IDENTITY_ANCHOR_BUILD_CONTRACT
+
+**TASK**
+- create one specific, coherent, photorealistic person matching the accepted `@CHARACTER_BRIEF`;
+- generate one neutral full-body front identity anchor;
+- purpose: establish exact visual identity and stable body morphology for later multi-view normalization.
+
+**PRESENTATION**
+- full body visible head-to-feet with clear margins;
+- neutral upright technical standing state;
+- weight distributed approximately symmetrically;
+- arms relaxed and slightly separated from torso so body silhouette remains readable;
+- feet approximately hip/pelvis width;
+- head facing forward;
+- neutral facial expression.
+
+**PREPARATION CLOTHING**
+- plain fitted matte short-sleeve top;
+- plain fitted athletic shorts around mid-thigh;
+- neutral mid-tone where practical;
+- barefoot when body/leg proportion truth is needed;
+- no accessories, logos, prints, pockets, decorative trims or fashion styling.
+
+Preparation clothing is non-authoritative and exists only to expose morphology without nudity.
+
+**CAPTURE CONDITIONS**
+- plain neutral light-gray or equivalent neutral background;
+- broad soft neutral illumination;
+- natural skin/hair rendering;
+- centered subject;
+- perspective-neutral photographic geometry;
+- sufficient camera distance to avoid wide-angle face/body distortion;
+- no dramatic perspective, stylized grading, beauty-editorial treatment or environmental context.
+
+**SUCCESS CRITERIA**
+1. one distinctive internally coherent facial identity;
+2. body morphology consistent with `@CHARACTER_BRIEF`;
+3. realistic anatomy;
+4. clear readable body silhouette;
+5. natural non-stylized appearance;
+6. no accidental fashion/location/style authority.
+
+**FAIL CONDITIONS**
+- generic or weakly specified identity;
+- contradiction with accepted brief;
+- distorted anatomy/proportions;
+- heavy stylization/beautification;
+- fashion styling or environmental contamination;
+- pose/camera/light choices that obscure morphology.
+
+### Anchor selection and promotion
+Generate enough alternatives to choose an identity; exact generation count is surface/cost dependent and is not fixed here as a universal optimum.
+
+Selection criterion is not attractiveness. Prefer the candidate with the strongest combination of:
+- brief fidelity;
+- distinctive coherent identity;
+- natural anatomy;
+- neutral reusable morphology evidence.
+
+Only after explicit acceptance does the chosen image become `CHARACTER_IDENTITY_ANCHOR` visual truth.
+
+Do not continue multi-view normalization from an unaccepted anchor.
+
+---
+
+## Preparation objective after identity is established
 Create a compact visual representation that gives Nano Banana Pro enough complementary evidence to reconstruct the same person across changing pose, camera and clothing while minimizing unrelated fashion/scene cues.
 
 The artifact should expose two distinct information scales:
@@ -71,7 +280,7 @@ The artifact should expose two distinct information scales:
 
 These are one semantic authority but may be represented by separate complementary visual inputs.
 
-## Current strongest CHARACTER preparation candidate
+## Current strongest CHARACTER normalization candidate
 **Candidate format:** two complementary multi-view artifacts.
 
 ### A. CHARACTER_BODY
