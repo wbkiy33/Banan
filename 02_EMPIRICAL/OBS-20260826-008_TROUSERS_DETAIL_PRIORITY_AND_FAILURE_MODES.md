@@ -1,41 +1,36 @@
-# OBS-20260826-008 — Current trousers detail priorities and failure modes
+# OBS-20260826-008 — Lower-cuff failure mode + historical trousers intake
 
 **Date:** 2026-08-26  
-**Status:** captured  
-**Type:** USER_OBSERVATION with supporting current-image evidence  
+**Status:** PARTIALLY VALID / product-fact portion superseded by current case truth  
 **Surface:** Magnific Spaces  
 **Model context:** Nano Banana Pro
 
-## User-stated product priorities
+## Valid USER_OBSERVATION
+A recurring observed failure in the current trousers work was that Nano Banana could reinterpret the lower leg as a stereotypical **gathered elastic jogger cuff**, instead of preserving the intended wide-leg-over-separate-band construction.
 
-- The current trousers are visually simple overall but **very wide**.
-- The small side tab label exists but is **non-gating** for generation and can be repaired in post if necessary.
-- A recurring important failure is that Nano Banana renders the lower leg as an obvious **gathered elastic jogger cuff**.
-- The real product has a narrower lower cuff/band, but the wide trouser leg normally **overhangs and partly hides it**. The cuff becomes clearly visible mainly when the leg is lifted/pulled/tensioned.
-- The waistband appearance matters: elastic construction, multiple horizontal stitch/seam rows, and a visibly constructed/attached band.
-- Pocket structure matters.
-- There are **no back pockets**.
-- There are **two side pockets only**, with slightly angled openings.
-- An internal drawstring exists in source truth, but for ordinary series shots the user is willing to simplify its visible treatment if necessary.
+This is model-behavior evidence under the conditions of those runs. It does not by itself establish the cause or a universal failure rate.
 
-## Current production weighting
+## Historical intake context — not current authority
+The original record also mixed in product requirements/details. Those facts are no longer owned here.
 
-High-leverage product truths:
-1. very wide silhouette/cut;
-2. two slightly angled side pockets only;
-3. no back pockets;
-4. elastic waistband construction and stitch-row character;
-5. lower-cuff behavior: wide fabric volume overhangs the narrower cuff/band and must not become a stereotypical exposed jogger cuff.
+Current product/SKU truth is owned only by:
+- `cases/FASHION_CASE_001/CASE.md`.
 
-Lower-priority detail:
-- small side tab label.
+### Explicit correction
+The old version of this record stated that an internal drawstring existed. That statement is **SUPERSEDED** by later current case truth:
+- no drawstring/cord;
+- no eyelets/grommets/tips.
 
-## Methodological note
+Do not use the historical drawstring statement in any current prompt, PRODUCT contract or QC.
 
-The internal drawstring is present in source truth. If ordinary production prompts suppress its visibility, this is a bounded production simplification, not evidence that the real SKU lacks a drawstring.
+## Current relevant failure target
+When evaluating this SKU, distinguish:
+- stable product construction: very-wide main leg + separate narrower lower cuff/band;
+- pose-dependent drape/overhang;
+- model failure: redesign into an exposed/gathered jogger elastic casing.
+
+Other current SKU facts must be read from the case rather than copied from this observation.
 
 ## Related
-
-- `02_EMPIRICAL/OBS-20260826-007_PRODUCT_PRIORITY.md`
-- `04_EXPERIMENTS/PRODUCT_FIRST_APPAREL_QC_V0_1.md`
-- `03_RESEARCH/NANO_BANANA_PRO_PRODUCT_REFERENCE_PRESENTATION_20260826.md`
+- `cases/FASHION_CASE_001/CASE.md`
+- `02_EMPIRICAL/OBS-20260826-011_TROUSERS_CONSTRUCTION_CORRECTION.md`
