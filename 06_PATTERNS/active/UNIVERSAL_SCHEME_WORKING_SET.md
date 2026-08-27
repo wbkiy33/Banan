@@ -15,30 +15,53 @@ Evidence:
 
 Task invariant: perform only the requested local edit while preserving unrelated source information and protected mosaic-boundary compatibility.
 
-## SCHEME-002 — Five-role fashion synthesis
+## SCHEME-002 — Fashion control architecture v0.2
 Status: active working candidate; not promoted.
 
-Active MASTER / semantic contract:
+Active semantic contract:
+- `06_PATTERNS/active/FASHION_CONTROL_ARCHITECTURE_V0_2.md`
+
+Architecture decision:
+- `00_SYSTEM/DECISIONS/DEC-20260827-012.md`
+
+Research basis:
+- `03_RESEARCH/NANO_BANANA_PRO_FASHION_CONTROL_ARCHITECTURE_20260827.md`
+
+### Persistent truth authorities
+1. `@FASHION_PRODUCT` — exact product/SKU truth.
+2. `@FASHION_CHARACTER` — exact person identity and stable body truth.
+3. `@FASHION_ENVIRONMENT` — physical location/spatial truth.
+4. `@FASHION_STYLE` — stable series-level photographic language.
+
+### Per-shot controls
+1. POSE / ACTION.
+2. CAMERA / COMPOSITION.
+3. LIGHTING.
+
+### Execution contract
+TASK + PRESERVATION / ALLOWED CHANGE + SUCCESS CRITERIA.
+
+Core synthesis model:
+`PERSISTENT TRUTH + CURRENT SHOT STATE + EXECUTION CONTRACT -> one coherent photograph`
+
+A semantic control dimension is **not** a requirement for a separate physical reference/node. Choose the minimum sufficient representation for the current task. Existing aliases such as `@FASHION_POSE` may be used when a task-specific pose reference is useful, but pose is no longer treated as a persistent truth authority.
+
+Under `DEC-20260827-011`, the full semantic contract is not presumed to be the optimal runtime generator prompt. Runtime text must be compiled as a minimum sufficient current-task specification.
+
+Historical/full-contract baseline:
 - `06_PATTERNS/MASTER_FASHION_SYNTHESIS_FIVE_ROLE_V0_1_CANDIDATE.md`
 
-Five semantic authorities:
-1. `@FASHION_PRODUCT` — product/SKU identity and construction.
-2. `@FASHION_CHARACTER` — person identity and stable body morphology.
-3. `@FASHION_ENVIRONMENT` — environment identity/spatial truth and lighting regime.
-4. `@FASHION_STYLE` — photographic capture and camera specification.
-5. `@FASHION_POSE` — pose/performance.
-
-Synthesis contract:
-`PRODUCT + CHARACTER + ENVIRONMENT + STYLE + POSE -> one coherent photograph`
-
-Under `DEC-20260827-011`, the full MASTER documents the semantic contract; it is **not presumed to be the optimal runtime generator prompt**. Runtime text must be compiled as a minimum sufficient current-task specification and its useful verbosity remains experiment-required.
+That file remains provenance and comparison material; it no longer owns the active SCHEME-002 semantic contract.
 
 Prepared persistent image authorities may be built from temporary upstream references, but raw build packs do not remain permanent final-synthesis authorities after an accepted canonical asset exists.
 
-Current case-specific state and preparation geometry are **not owned here**. Read:
+Current case-specific state and preparation geometry are not owned here. Read:
 - `cases/FASHION_CASE_001/CASE.md`
 
-Key unresolved questions remain experiment-required: prepared-reference format, reference budget/order, nested Text-reference propagation, direct-vs-nested mention behavior, exact-stack fidelity and useful runtime prompt detail.
+Validation plan:
+- `04_EXPERIMENTS/EXP-20260827-008_FASHION_CONTROL_DIMENSION_SPLIT_PLAN.md`
+
+Key unresolved questions remain experiment-required: actual benefit of the 4+3+1 split, prepared-reference format, reference budget/order, nested Text-reference propagation, direct-vs-nested mention behavior, exact-stack fidelity and useful runtime prompt detail.
 
 ## Routing rule
 This file owns only which reusable scheme candidates are active. It must not duplicate current case truth, phase state, research inventories or historical prompt versions.
