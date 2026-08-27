@@ -80,6 +80,13 @@ Current build source file `06_PATTERNS/FASHION_CHARACTER_TRIPTYCH_BUILD_TEMP.md`
 
 Acceptance state of persistent `@FASHION_CHARACTER`: **NOT YET RECORDED AS ACCEPTED**.
 
+### Current Spaces implementation state
+As of 2026-08-27, the character-preparation area in Magnific Spaces is **empty**: no CHARACTER source nodes, no BODY/HEAD prepared artifacts, no identity anchor and no accepted `@FASHION_CHARACTER` asset have been created there yet.
+
+Do not infer that images shown in ChatGPT or discussed conceptually already exist as Spaces nodes/assets. Implementation instructions must start from the actual empty Spaces state and explicitly create or upload the first source input according to the selected source mode:
+- NEW CHARACTER — establish a new visual identity first;
+- REFERENCE CHARACTER — upload the actual model reference(s) first.
+
 ## Current work position
 The immediate active production task is character-reference preparation/QC, after product-reference preparation work.
 
