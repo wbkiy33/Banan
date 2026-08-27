@@ -24,15 +24,18 @@ Rules:
 - visual References are first-class information channels;
 - full repository/MASTER depth does not imply full generator prompting;
 - state each instruction once unless evidence supports reinforcement;
-- preserve stable truth, vary intended shot state, regenerate derived folds/shadows/perspective/occlusion/background projection;
-- **semantic decomposition does not imply physical graph decomposition**;
-- split one authority into nodes/texts/references only for a real authority/information-scale/lifecycle/platform/evidence reason;
-- same owner + same authority + same lifecycle + same consumer -> merge by default;
-- prompt language is not architecture-fixed; no English-by-default quality rule exists.
+- preserve stable truth, vary intended shot state, regenerate derived folds/shadows/perspective/occlusion/background projection.
 
-Durable basis:
-- `DEC-20260827-011` — knowledge/runtime boundary;
-- `DEC-20260827-014` — minimum-sufficient physical splitting + prompt-language neutrality.
+Durable basis: `DEC-20260827-011`.
+
+## Minimum-representation doctrine
+Semantic authority does not imply one physical node/reference/text block.
+
+Choose physical representation only after identifying required information coverage. Split one semantic authority only for a real reason: different authority/conflict rule, information scale/medium, lifecycle/reuse/independent optionality, platform requirement, or measured quality/control benefit.
+
+If owner + authority + lifecycle + downstream consumer are the same, merge by default.
+
+Durable basis: `DEC-20260827-014`.
 
 ## Current authority routing
 - phase/gate -> `01_ROADMAP/PROGRESS.md`;
@@ -51,12 +54,10 @@ Semantic model:
 - shot state: POSE-ACTION / CAMERA-COMPOSITION / LIGHTING;
 - execution: TASK + PRESERVATION/ALLOWED CHANGE + SUCCESS CRITERIA.
 
-A semantic authority does not require one physical node/reference.
-
 Current decisions:
 - `DEC-20260827-012` — control architecture;
 - `DEC-20260827-013` — composite CHARACTER interface;
-- `DEC-20260827-014` — minimum-sufficient physical split + `PRODUCT_SPEC` interface.
+- `DEC-20260827-014` — minimum-sufficient physical representation, PRODUCT_SPEC boundary and language-neutral runtime policy.
 
 Active contracts:
 - `06_PATTERNS/active/FASHION_CONTROL_ARCHITECTURE_V0_2.md`;
@@ -119,7 +120,7 @@ This is not a universal short-prompt rule. Add text when it supplies missing sem
 2. knowledge-to-runtime boundary established;
 3. SCHEME-002 semantic control model established as candidate;
 4. CHARACTER implemented as a concrete current interface;
-5. PRODUCT text/control boundary now clarified (`PRODUCT_SPEC`, physical split gate);
+5. PRODUCT text/control boundary clarified (`PRODUCT_SPEC`, physical split gate);
 6. PRODUCT physical artifact/package still being empirically minimized;
 7. downstream integration/validation follows after required persistent inputs exist.
 
@@ -142,7 +143,7 @@ These are unknowns to characterize, not blockers to useful P2 production unless 
 ## Project Instructions constraint
 Observed ChatGPT Project Instructions limit: **8000 characters**.
 
-Before any future handoff, count the actual current instruction characters again.
+Current canonical `runtime/REBUILD_ORCHESTRATOR_INSTRUCTIONS.md` is **7498 UTF-8 bytes** as reported by the GitHub contents API after compression on 2026-08-27. Therefore its character count is necessarily <=7498 and safely below the observed 8000-character limit.
 
 Git changes do not automatically update the external ChatGPT Project Instructions field; external synchronization remains a separate user action until P7 final instructions replace the rebuild set.
 
