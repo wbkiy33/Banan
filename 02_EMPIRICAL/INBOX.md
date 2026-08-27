@@ -52,7 +52,9 @@ Record only direct current-surface evidence for unresolved mechanics such as:
 Do not infer Google API or standalone Magnific behavior as Spaces fact.
 
 ### D. Sequential degradation
-When a concrete repeated-generation/edit chain occurs, capture the starting authority, each pass, first visible degradation, affected dimensions and any branch-from-authority counterexample.
+Current user-reported production observation: repeated sequential image-generation passes have degraded already-established visual quality in prior work. The current full-body dressing contour therefore intentionally attempts to combine required garment additions in one generation from accepted source artifacts rather than adding clothing through successive regeneration passes.
+
+This observation is operationally relevant but not yet a promoted universal model rule. When a concrete repeated-generation/edit chain occurs, capture the starting authority, each pass, first visible degradation, affected dimensions and any branch-from-authority counterexample.
 
 Do not manufacture a dedicated test during unrelated production unless the question becomes blocking.
 
