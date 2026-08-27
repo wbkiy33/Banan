@@ -23,13 +23,15 @@ Active semantic contract:
 
 Active preparation contracts:
 - `06_PATTERNS/active/PERSISTENT_AUTHORITY_ARTIFACT_PREPARATION.md`;
-- `06_PATTERNS/active/FASHION_PRODUCT_TRIPTYCH_PREPARATION.md`.
+- `06_PATTERNS/active/FASHION_PRODUCT_TRIPTYCH_PREPARATION.md`;
+- `06_PATTERNS/active/FASHION_DRESSED_BODY_FIT_PREPARATION.md`.
 
 Current decisions:
 - `DEC-20260827-012` — persistent truth + shot-state controls;
 - `DEC-20260827-013` — CHARACTER = FACE + BODY + IDENTITY;
 - `DEC-20260827-014` — physical split gate + consolidated `PRODUCT_SPEC`;
-- `DEC-20260827-015` — triptych packaging for CHARACTER/PRODUCT + current `FASHION_PRODUCT` acceptance.
+- `DEC-20260827-015` — triptych packaging for CHARACTER/PRODUCT + current `FASHION_PRODUCT` acceptance;
+- `DEC-20260827-016` — derived dressed-body fit preparation + task-value authority selection + one-pass outfit assembly default.
 
 ### Persistent semantic authorities
 1. `@FASHION_PRODUCT` — exact product/SKU truth.
@@ -39,10 +41,25 @@ Current decisions:
 
 Semantic authority and physical representation remain separate concepts.
 
+### Derived preparation artifacts
+A derived preparation artifact may combine only the subset of persistent truth required by its own value without becoming a new persistent authority.
+
+Current accepted derived contour:
+
+`CHARACTER_BODY_ANCHOR + PRIMARY PRODUCT/FASHION_PRODUCT + REQUIRED SUPPORTING OUTFIT REFERENCES -> DRESSED_BODY_FIT`
+
+`DRESSED_BODY_FIT` owns no new identity. It carries body-to-garment fit/integration truth for later synthesis.
+
+For this contour:
+- FACE/IDENTITY are not default inputs because exact face identity is not a gating value of the distant full-body fit artifact;
+- ENVIRONMENT/STYLE are not default inputs;
+- assemble required outfit components in one generation when practical;
+- supporting top/footwear may be direct references until concrete fidelity/control needs justify stronger preparation.
+
 ### Physical-realization policy
 Apply `DEC-20260827-014` before creating extra physical controls: conceptual subdimensions do not automatically become nodes/artifacts.
 
-Current accepted packaging exception/policy under `DEC-20260827-015`:
+Current accepted packaging policy under `DEC-20260827-015`:
 - CHARACTER visual artifacts are triptychs;
 - PRODUCT visual artifacts are triptychs;
 - prefer consistent panel order/directional logic where useful;
@@ -57,6 +74,8 @@ Current accepted packaging exception/policy under `DEC-20260827-015`:
 - IDENTITY = text binder/conflict policy.
 
 `@FASHION_CHARACTER` is accepted for downstream work. NEW CHARACTER entry remains deferred backlog.
+
+The complete CHARACTER interface is not automatically serialized or physically connected to every character-related task. Select only the components required by the current artifact value.
 
 ### PRODUCT — current accepted interface
 
@@ -73,6 +92,23 @@ Current trousers:
 
 `EXP-20260827-010` remains optional/deferred evidence work, not an acceptance prerequisite.
 
+### DRESSED BODY / FIT — current derived preparation contour
+Canonical contract:
+- `06_PATTERNS/active/FASHION_DRESSED_BODY_FIT_PREPARATION.md`.
+
+Default compiler:
+
+`BODY + PRIMARY PRODUCT + REQUIRED SUPPORTING OUTFIT REFERENCES -> ONE DRESSED-BODY GENERATION`
+
+Default QC priority:
+1. primary PRODUCT/SKU fidelity;
+2. correct fit/volume/drape on accepted BODY;
+3. BODY morphology/proportions;
+4. supporting outfit fidelity;
+5. cross-view coherence/photorealism.
+
+Face resemblance is not a gating QC dimension for this contour.
+
 ### Prompt language
 No English-by-default rule. Use the clearest task/operator language and keep language fixed when it is not the tested variable.
 
@@ -87,13 +123,15 @@ Detailed reusable preparation contracts are not yet accepted. Do not infer them 
 ### Execution contract
 TASK + PRESERVATION / ALLOWED CHANGE + SUCCESS CRITERIA.
 
-Core synthesis model:
+Core final-synthesis model:
 
 `PERSISTENT TRUTH + CURRENT SHOT STATE + EXECUTION CONTRACT -> one coherent photograph`
+
+Derived preparation artifacts such as `DRESSED_BODY_FIT` may be used as compact high-value references in that later synthesis without replacing their source authorities.
 
 The full semantic contract is not automatically serialized into every generator prompt; compile task-specific minimum-sufficient runtime text under `DEC-20260827-011`.
 
 Current case-specific truth is owned only by:
 - `cases/FASHION_CASE_001/CASE.md`.
 
-Current preparation checkpoint is complete enough to proceed to the next user-selected production task. Do not reopen CHARACTER/current PRODUCT preparation without a concrete failure, new asset requirement or explicit backlog resumption.
+Current production frontier is dressed-body / fit preparation using accepted BODY + current trousers PRODUCT, with supporting outfit items added in the same pass when required.
