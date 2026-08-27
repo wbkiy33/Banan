@@ -102,7 +102,7 @@ For same-PRODUCT source images, joint unlabeled visual evidence remains the defa
 
 `EXP-20260827-010` is optional/deferred evidence work, not a prerequisite for current acceptance.
 
-## DRESSED BODY / FIT — current production contour
+## DRESSED BODY / FIT — accepted current production contour
 Canonical reusable contract:
 - `06_PATTERNS/active/FASHION_DRESSED_BODY_FIT_PREPARATION.md`.
 
@@ -131,23 +131,29 @@ Face resemblance is not a gating QC dimension here. Face truth already has its o
 ### One-pass assembly
 Assemble the required outfit components in the same generation whenever practical instead of sequentially regenerating the body to add items one by one.
 
-This is a current workflow requirement to minimize repeated reconstruction and operator actions. Sequential degradation has been observed in production but is not promoted as a universal model law without sufficient evidence.
+This is an accepted current workflow requirement to minimize repeated reconstruction and operator actions. Sequential degradation has been observed in production (`OBS-20260827-016`) but is not promoted as a universal model law without sufficient evidence.
 
 Supporting garments/footwear may enter as direct references. Do not create full preparation pipelines for them until concrete fidelity/reuse/control needs justify the extra representation.
+
+### Current runtime status
+The first minimum-sufficient runtime baseline for `BODY + FASHION_PRODUCT + TOP_REF + FOOTWEAR_REF -> DRESSED_BODY_FIT` is **ACCEPTED FOR CURRENT PRODUCTION TESTING** and stored in `cases/FASHION_CASE_001/CASE.md`.
+
+This is acceptance of the contour/runtime baseline, not acceptance of a generated artifact and not evidence that the prompt is optimal.
 
 ## Prompt language
 No English-by-default rule exists. Use the language that communicates the task most precisely. Keep language fixed when it is not the experimental variable. Accepted historical prompts may remain in their tested language without creating a language rule.
 
 ## Current checkpoint
-Accepted inputs:
+Accepted preparation/system inputs:
 - CHARACTER FACE truth;
 - CHARACTER BODY truth;
-- current trousers PRODUCT truth.
+- current trousers PRODUCT truth;
+- `DRESSED_BODY_FIT` contour architecture and first-run runtime baseline.
 
-Current active work:
-- build/test one-pass `DRESSED_BODY_FIT` from accepted BODY + current trousers + required supporting outfit references.
+Not yet accepted:
+- actual generated `DRESSED_BODY_FIT` artifact.
 
-Do not reopen accepted FACE/BODY/PRODUCT preparation without a concrete failure or new asset requirement.
+Next production work follows the user's next selected task. If this contour is executed, evaluate the resulting artifact before promoting it to accepted visual truth. Do not reopen accepted FACE/BODY/PRODUCT/DRESSED_BODY_FIT architecture without a concrete failure or changed requirement.
 
 ## Highest-priority remaining unknowns
 - actual fidelity of one-pass BODY + FASHION_PRODUCT transfer;
