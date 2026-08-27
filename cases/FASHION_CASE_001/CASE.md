@@ -91,21 +91,21 @@ Strong straight eyebrows and a sharply defined jaw with a compact squared chin.
 
 Status: **ACCEPTED semantic specification**.
 
-### Canonical CHARACTER physical representation — current case candidate
-Use exactly two complementary visual artifacts when both are available:
+### Canonical CHARACTER physical representation — ACCEPTED current pair
+The person is represented by exactly two complementary canonical visual artifacts:
 
 1. `CHARACTER_FACE_ANCHOR`
    - portrait/head triptych: FRONT / 3/4 / PROFILE;
    - authoritative for exact face/head identity, skin identity, hair identity and hairline.
 
-2. `CHARACTER_IDENTITY_ANCHOR`
+2. `CHARACTER_BODY_ANCHOR`
    - full-body studio triptych: FRONT / 3/4 / SIDE;
-   - authoritative for body morphology, relative proportions and neutral posture;
-   - its visible face is subordinate to `CHARACTER_FACE_ANCHOR` once the face artifact is accepted.
+   - authoritative for exact body morphology, relative proportions and stable physical build;
+   - its visible face is subordinate to `CHARACTER_FACE_ANCHOR` if any conflict appears.
 
-Together these two artifacts form the current visual basis of semantic `@FASHION_CHARACTER`.
+Together these two artifacts form the visual basis of semantic `@FASHION_CHARACTER` and describe one and the same exact person.
 
-These names are actual case artifact names. Do not introduce a separate entity named `FULL-BODY TRIPTYCH`; that phrase may only describe the content of `CHARACTER_IDENTITY_ANCHOR`.
+The previous case name `CHARACTER_IDENTITY_ANCHOR` for the body-scale artifact is superseded by `CHARACTER_BODY_ANCHOR` because identity is carried by the canonical pair, not by the body artifact alone.
 
 ### Current runtime-prompting hypothesis
 For narrow artifact-preparation tasks, current test direction is **result-first prompting**:
@@ -116,30 +116,26 @@ The generator prompt should not name or explain individual references when the t
 
 This is a current exact-stack working hypothesis based on user-observed improvement with short, precise tasks. It is **not yet a promoted universal rule**. Control by output QC and change one factor at a time when a concrete failure appears.
 
-### Two entry routes
+### Canonical downstream CHARACTER authority block
+Use this compact block whenever the current task must use this person:
 
-#### ROUTE A — current/backfill route: existing body-scale identity artifact
-Use when a usable `CHARACTER_IDENTITY_ANCHOR` already exists.
+```text
+@CHARACTER_FACE_ANCHOR defines the exact face, head, skin and hair identity.
+@CHARACTER_BODY_ANCHOR defines the exact body morphology, proportions and physical build.
 
-`CHARACTER_IDENTITY_ANCHOR -> CHARACTER_FACE_BUILD -> CHARACTER_FACE_ANCHOR`
+They are the same person. Use both together and preserve this exact person in the requested result.
 
-Purpose: extract/normalize a high-resolution face/head authority from the exact person already established in the existing body-scale artifact.
+If they conflict, follow @CHARACTER_FACE_ANCHOR for face/head/skin/hair and @CHARACTER_BODY_ANCHOR for body morphology/proportions/build.
 
-Do **not** regenerate `CHARACTER_IDENTITY_ANCHOR` merely because `CHARACTER_FACE_ANCHOR` was added. Rebuild the body artifact only if QC shows a concrete face/identity/body failure that the added face authority is intended to correct.
+Their triptych layout, white studio background, neutral preparation pose and preparation clothing are reference packaging only and must not be reproduced unless the current task explicitly requests them.
+```
 
-#### ROUTE B — NEW CHARACTER from semantic brief
-Preferred candidate order for a new person when no accepted visual identity exists:
-
-`@CHARACTER_BRIEF -> CHARACTER_FACE_BUILD -> CHARACTER_FACE_ANCHOR -> CHARACTER_ANCHOR_BUILD -> CHARACTER_IDENTITY_ANCHOR`
-
-Rationale at case level: establish high-resolution face/head identity before asking for the same person at full-body scale, where facial evidence is smaller and easier to drift.
-
-This ordering is a working case candidate, not yet a promoted universal rule.
+This block supplies only persistent CHARACTER truth. The current task remains authoritative for pose/action, clothing, environment, camera/composition and lighting unless another explicit authority controls one of those dimensions.
 
 ### Authority/conflict policy
 When both artifacts exist:
 - FACE / HEAD / SKIN / HAIR conflict -> `CHARACTER_FACE_ANCHOR` wins;
-- BODY MORPHOLOGY / PROPORTIONS / NEUTRAL POSTURE conflict -> `CHARACTER_IDENTITY_ANCHOR` wins;
+- BODY MORPHOLOGY / PROPORTIONS / PHYSICAL BUILD conflict -> `CHARACTER_BODY_ANCHOR` wins;
 - clothing, triptych layout, studio background, camera and lighting visible in either preparation artifact are incidental and non-authoritative for downstream scene generation;
 - all triptych panels jointly describe one unchanged person; do not treat panels as separate identities and do not choose one panel as the whole identity.
 
@@ -163,31 +159,22 @@ Therefore prompt changes must be driven by one observed failure at a time. More 
 ### Current Spaces implementation state
 Known current nodes/artifacts:
 - `CHARACTER_BRIEF` — accepted semantic brief;
-- `CHARACTER_ANCHOR_BUILD` — build text for `CHARACTER_IDENTITY_ANCHOR`;
-- `CHARACTER_IDENTITY_ANCHOR` — body-scale/full-body-triptych artifact path being normalized;
-- `CHARACTER_FACE_BUILD` — Text build node;
-- `CHARACTER_FACE_ANCHOR` — portrait/head triptych image artifact.
+- `CHARACTER_FACE_BUILD` — build text for `CHARACTER_FACE_ANCHOR`;
+- `CHARACTER_FACE_ANCHOR` — accepted portrait/head triptych artifact;
+- `CHARACTER_BODY_BUILD` — build text for `CHARACTER_BODY_ANCHOR`;
+- `CHARACTER_BODY_ANCHOR` — accepted full-body triptych artifact.
 
-Current `CHARACTER_FACE_ANCHOR` result: **provisionally accepted for continued workflow testing**. Result was judged usable but not excellent; revisit only if later QC or downstream behavior shows a material identity problem.
+Both canonical CHARACTER artifacts are accepted as good current results. They may be revisited later if downstream QC exposes a material identity/body problem.
 
-### Immediate next action
-Build/QC the second CHARACTER artifact, `CHARACTER_IDENTITY_ANCHOR`, using the same result-first prompting hypothesis:
-- all available input images may contribute jointly;
-- fixed horizontal full-body triptych;
-- FRONT / 3/4 / SIDE in one continuous rotation direction;
-- same exact person and stable body morphology;
-- neutral measurement clothing, neutral standing state, white background, identical scale/camera geometry.
-
-Acceptance state of persistent `@FASHION_CHARACTER`: **NOT YET ACCEPTED** until `CHARACTER_IDENTITY_ANCHOR` passes QC alongside the provisionally accepted face artifact.
+Acceptance state of persistent `@FASHION_CHARACTER`: **ACCEPTED for downstream workflow testing** as the pair `CHARACTER_FACE_ANCHOR + CHARACTER_BODY_ANCHOR`.
 
 ## Current work position
-Immediate active task: create and QC `CHARACTER_IDENTITY_ANCHOR` as the second complementary CHARACTER artifact, then evaluate the two-artifact representation in downstream work.
+CHARACTER preparation is complete for the current workflow stage. Subsequent tasks requiring this person should use the canonical downstream CHARACTER authority block plus the current task-specific instructions.
 
 ## Case precedence
 For case-specific mutable facts, this file is authoritative over historical decisions, historical prompts, deprecated runtime snapshots and superseded preparation drafts.
 
 ## Unknowns that matter now
-- whether ROUTE B portrait-first materially improves full-body identity consistency in the exact stack;
 - whether the two-artifact CHARACTER representation materially improves downstream identity/body continuity;
 - ideal CHARACTER view counts generally;
 - exact current Spaces reference budget/settings;
