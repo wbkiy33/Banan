@@ -68,7 +68,7 @@ Acceptance state of the persistent `@FASHION_PRODUCT` asset: **UNKNOWN in reposi
 ## Current character
 Source mode: **NEW CHARACTER**.
 
-Target: establish one new exact visual person from an accepted semantic brief, then normalize that accepted identity into the current case's clean character reference while minimizing clothing, pose, environment, lighting and camera-style contamination.
+Target: establish one new exact visual person directly as a clean multi-view CHARACTER candidate from the accepted semantic brief, minimizing unnecessary intermediate re-synthesis and reducing opportunities for identity drift.
 
 ### Accepted `@CHARACTER_BRIEF`
 ```text
@@ -96,14 +96,17 @@ Strong straight eyebrows and a sharply defined jaw with a compact squared chin.
 
 Status: **ACCEPTED as current semantic specification**.
 
-This brief does not yet define one exact visual person. Exact visual identity will exist only after an `IDENTITY_ANCHOR` candidate is explicitly accepted.
+This brief does not by itself define one exact visual person. Exact visual identity becomes current truth only after one internally consistent multi-view candidate is explicitly accepted.
 
-### Current case view requirement after identity establishment
-- front;
-- three-quarter (3/4);
-- side.
+### Current direct multi-view requirement
+First visual synthesis should already provide all currently required full-body views of the same exact person in one coherent artifact:
+- FRONT;
+- THREE-QUARTER (3/4);
+- SIDE.
 
-This current case requirement supersedes the older front / true-side / rear preparation wording for this case. The older wording remains historical provenance and is not current case truth.
+The three views must be generated as one identity-consistent set under matched neutral preparation conditions. A separate single-front identity-anchor stage is no longer required for this case.
+
+This is a **current case efficiency decision**, not yet a validated universal rule for all CHARACTER workflows. If exact-stack evidence shows that direct multi-view generation harms identity consistency or fidelity, revisit it empirically.
 
 Current build source file `06_PATTERNS/FASHION_CHARACTER_TRIPTYCH_BUILD_TEMP.md` contains older view geometry and therefore must not be used verbatim without case correction.
 
@@ -112,22 +115,21 @@ Acceptance state of persistent `@FASHION_CHARACTER`: **NOT YET ACCEPTED**.
 ### Current Spaces implementation state
 As of 2026-08-27:
 - `CHARACTER_BRIEF` Text node exists and contains the accepted brief above;
-- `CHARACTER_ANCHOR_BUILD` Text node exists and contains the reusable identity-anchor build contract;
-- `CHARACTER_ANCHOR_BUILD` resolves `@CHARACTER_BRIEF` by mention;
+- `CHARACTER_ANCHOR_BUILD` Text node exists and resolves `@CHARACTER_BRIEF` by mention;
 - `CHARACTER_ANCHOR_BUILD` is connected by Text output to the Prompt input of the Image Generator named `CHARACTER_IDENTITY_ANCHOR`;
 - `CHARACTER_IDENTITY_ANCHOR` uses Nano Banana Pro;
 - no image Reference is connected at this stage;
-- no anchor candidate has yet been accepted as exact visual identity;
-- no BODY/HEAD normalized artifact exists yet;
+- the existing single-front build wording must now be replaced by the current direct multi-view build wording;
+- no multi-view candidate has yet been accepted as exact visual identity;
 - no accepted `@FASHION_CHARACTER` asset exists yet.
 
 Do not infer that images shown in ChatGPT or discussed conceptually already exist as Spaces nodes/assets.
 
 ### Next CHARACTER action
-Run controlled identity-anchor candidate sampling from the unchanged accepted brief and unchanged reusable build contract. All candidates in one selection round must use identical prompt content and execution settings; only model sampling may differ. Explicitly accept one candidate before any downstream multi-view normalization.
+Keep the existing node topology, revise `CHARACTER_ANCHOR_BUILD` so that it generates one coherent FRONT | 3/4 | SIDE full-body triptych of the same exact person, then run controlled candidate sampling with unchanged prompt/settings within a selection round. Explicitly accept one internally consistent triptych before downstream use.
 
 ## Current work position
-The immediate active production task is NEW CHARACTER identity-anchor candidate generation and QC.
+The immediate active production task is direct NEW CHARACTER multi-view candidate generation and QC.
 
 When later synthesizing series shots, preserve the accepted PRODUCT/CHARACTER/ENVIRONMENT/STYLE authorities and vary only the shot-state dimensions required by the current shot contract.
 
@@ -143,6 +145,7 @@ System-level architecture/evidence rules still come from their own canonical own
 ## Unknowns that matter now
 - whether the chosen PRODUCT triptych format is superior to alternatives generally;
 - ideal CHARACTER reference format/view set generally;
+- whether direct multi-view first synthesis improves efficiency without reducing identity/body fidelity in the exact stack;
 - exact current Spaces reference budget/settings;
 - nested resolved Text references vs direct Image Generator mentions;
 - whether prepared persistent authorities preserve fidelity adequately in matched exact-stack tests;
