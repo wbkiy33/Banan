@@ -7,7 +7,7 @@
 Does separating persistent truth from shot-state controls improve controllability and fidelity versus the prior flat five-role realization, without increasing physical reference count unnecessarily?
 
 ## Hypothesis
-SCHEME-002 v0.2 (4 persistent + 3 shot + 1 execution contract) will reduce semantic interference and make pose/camera/lighting changes more controllable while preserving PRODUCT/CHARACTER/ENVIRONMENT truth at least as well as the prior five-role realization.
+SCHEME-002 v0.2 (4 persistent + 3 shot + execution contract) will reduce semantic interference and make pose/camera/lighting changes more controllable while preserving PRODUCT/CHARACTER/ENVIRONMENT truth at least as well as the prior five-role realization.
 
 ## Fixed inputs
 Use the same accepted source truth for both variants:
@@ -17,7 +17,11 @@ Use the same accepted source truth for both variants:
 - same STYLE authority;
 - same target shot intent;
 - same model/surface/settings;
-- same physical reference count wherever possible.
+- same physical inputs wherever possible.
+
+**CHARACTER realization for any future run must use the then-current canonical CHARACTER package, not reconstruct the obsolete single-triptych design from old decisions. As of 2026-08-27 this is `CHARACTER_FACE_ANCHOR + CHARACTER_BODY_ANCHOR + CHARACTER_IDENTITY` under `DEC-20260827-013`.**
+
+PRODUCT realization must likewise use the current accepted PRODUCT representation at run time; it is presently unresolved and must not be assumed from historical triptych candidates.
 
 ## Independent variable
 Semantic/runtime control contract:
@@ -28,6 +32,8 @@ Semantic/runtime control contract:
 - ENVIRONMENT including lighting
 - STYLE including camera
 - POSE
+
+Variant A is a historical comparison contract only; do not revive its old physical preparation assumptions.
 
 ### Variant B — SCHEME-002 v0.2 split
 Persistent:
@@ -44,10 +50,10 @@ Shot state:
 Execution:
 - TASK + PRESERVATION / ALLOWED CHANGE.
 
-Do not add references to Variant B merely to mirror semantic dimensions. Physical input count is controlled unless a separate follow-up experiment explicitly tests reference realization.
+Do not add references to Variant B merely to mirror semantic dimensions. Physical input count is controlled unless a separate follow-up experiment tests reference realization.
 
 ## Controlled variables
-- source images;
+- source truth/accepted authorities;
 - current task/shot;
 - model and exposed settings;
 - output dimensions/aspect ratio;
@@ -87,7 +93,7 @@ Also record whether changing one requested shot dimension caused unintended drif
 - unresolved Spaces reference-order/binding semantics;
 - unequal reference quality;
 - different prompt verbosity rather than architecture;
-- reference count differences;
+- physical reference count differences;
 - settings changes between runs.
 
 ## Results
