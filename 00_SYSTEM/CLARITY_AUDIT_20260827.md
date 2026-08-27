@@ -1,17 +1,9 @@
 # Banan — Repository clarity audit 2026-08-27
 
-**Status:** AUDIT COMPLETE THROUGH PRODUCT ARCHITECTURE CLEANUP  
-**Scope:** current-vs-history clarity, authority/physical representation, PRODUCT preparation, prompt/reference architecture  
-**Phase:** unchanged; `01_ROADMAP/PROGRESS.md` remains sole phase owner
+**Status:** CURRENT PASS COMPLETE  
+**Scope:** current-vs-history clarity, PRODUCT/CHARACTER preparation, authority/physical representation, prompt/runtime boundaries
 
-## Purpose
-Ensure a new operator can recover one unambiguous current Banan state without reviving superseded MASTERs, fixed reference maps, competing SKU truth, unnecessary physical nodes, stale experiment topology or unsupported prompt-language assumptions.
-
-Git history preserves prior wording; the working tree exposes current authority through explicit routing/status.
-
----
-
-## Current authority model
+## Current owners
 - phase/gate -> `01_ROADMAP/PROGRESS.md`;
 - compact state -> `runtime/PROJECT_CARD.md`;
 - routing -> `runtime/SOURCE_INDEX.md`;
@@ -19,172 +11,96 @@ Git history preserves prior wording; the working tree exposes current authority 
 - reusable current candidates -> `06_PATTERNS/active/`;
 - architecture lineage -> `00_SYSTEM/DECISIONS/INDEX.md`.
 
-Historical MASTERs, TEMP builds, old manifests, deferred experiment plans and superseded research do not own current execution.
+Historical MASTERs/TEMP builds/old manifests do not own current truth.
 
 ## Current controlling decisions
 - `DEC-20260826-010` — single-owner/hot-layer state;
 - `DEC-20260827-011` — knowledge/scheme/runtime boundary;
 - `DEC-20260827-012` — SCHEME-002 persistent truth + shot state;
-- `DEC-20260827-013` — accepted composite CHARACTER interface;
-- `DEC-20260827-014` — minimum-sufficient physical split, consolidated PRODUCT_SPEC, conditional reference-role mapping and language neutrality.
+- `DEC-20260827-013` — CHARACTER = FACE + BODY + IDENTITY;
+- `DEC-20260827-014` — physical split gate, one `PRODUCT_SPEC`, conditional per-image roles, language neutrality;
+- `DEC-20260827-015` — accepted triptych packaging for CHARACTER/PRODUCT + current `FASHION_PRODUCT`.
 
----
+## Resolved ambiguity classes
 
-# Ambiguity classes corrected
+### Current truth vs historical prompts
+Old MASTER-centric workflow files are provenance/cold. Current execution is recovered only from current owners/active contracts.
 
-## 1. Accepted-at-the-time workflow decisions looked current
-Old MASTER-centric, five-role and single-triptych realizations remain traceable decisions/history but are explicitly superseded in `00_SYSTEM/DECISIONS/INDEX.md`.
+### Mutable SKU truth duplication
+`CASE.md` is sole current SKU owner. Historical manifests are provenance only.
 
-## 2. Root-level long MASTER files could win by search/length
-Misleading full prompt files were converted to provenance stubs while full historical content remains in Git history, including:
-- Continuous On-Location v1.1;
-- v1.2 generator-shot;
-- v1.2 Magnific-safe;
-- trousers v1.3/v1.4;
-- MASTER+SHOT/current-shot integration notes;
-- old case-specific PRODUCT build material.
+### Semantic category vs physical node
+Construction/fit/material/detail are information dimensions, not automatic separate nodes/artifacts. Extra physical controls require the `DEC-014` split gate.
 
-`06_PATTERNS/PROMPT_PATTERN_REGISTRY.md` was also corrected: old v1.2 is no longer marked `active`.
+### PRODUCT text fragmentation
+Current PRODUCT text source is one `PRODUCT_SPEC`; no permanent `PRODUCT_TARGET + PRODUCT_CLARIFICATIONS` split.
 
-## 3. Mutable SKU truth existed outside CASE
-Historical PRODUCT truth manifests duplicated current trousers truth and one contained a superseded drawstring statement.
+### PRODUCT execution boundary
+`PRODUCT_BUILD` separately owns **what standardized artifact to produce now**. `PRODUCT_SPEC` owns **what exact SKU this is**.
 
-Correction:
-- `CASE.md` is sole mutable SKU owner;
-- old truth manifests are provenance stubs;
-- experiments may freeze a case snapshot but do not create a second current truth owner.
+### Same-PRODUCT reference mapping
+Multiple images of the same PRODUCT may be used jointly without per-image labels. Role/precedence maps are conditional on real ambiguity/conflict or measured benefit.
 
-## 4. Semantic categories leaked into physical graph design
-Conceptual dimensions such as construction, fit, material and detail had started to imply separate physical artifacts/nodes.
+### Prompt language
+No English-by-default rule. Accepted English CHARACTER wording remains provenance/current tested wording only.
 
-Correction under `DEC-20260827-014`:
-- conceptual category = information/coverage dimension;
-- physical split requires concrete functional/evidence justification;
-- same owner + authority + lifecycle + consumer -> merge by default.
+### Triptych packaging
+This is no longer an open physical-format question for CHARACTER/PRODUCT.
 
-## 5. PRODUCT target and corrections were unnecessarily split
-`PRODUCT_TARGET + PRODUCT_CLARIFICATIONS` had no durable authority/lifecycle boundary.
+Under `DEC-015`:
+- every CHARACTER visual artifact is a triptych;
+- every PRODUCT visual artifact is a triptych;
+- consistent view order/directional logic is preferred but not mandatory;
+- exact view semantics may vary with information coverage;
+- CHARACTER currently uses two visual triptychs;
+- current trousers PRODUCT uses one accepted `FASHION_PRODUCT` = FRONT / 3/4 / SIDE;
+- extra PRODUCT triptychs still require information/QC justification.
 
-Correction:
-- current text-side candidate = one `PRODUCT_SPEC`;
-- it may be minimal or enriched with verified SKU facts;
-- PRODUCT_BUILD/runtime separately owns current task/output format.
+This is an accepted project requirement, not a claim of universal Nano Banana Pro optimality.
 
-## 6. Per-image role maps were becoming an implicit default
-Official Google examples support explicit roles when multiple images have distinct intended functions. Earlier Banan research over-generalized that into one-role-per-reference guidance.
+### PRODUCT_SPEC experiment state
+`EXP-20260827-010` is deferred/optional and no longer controls current acceptance or next production work.
 
-Correction:
-- same-PRODUCT images -> joint evidence first when no concrete conflict exists;
-- per-image role/local precedence -> only for different authorities, genuine ambiguity/conflict or measured benefit;
-- affected reference-role/product-presentation research was converted to historical/bounded provenance.
+### Project Instructions limit
+Canonical rebuild instructions were previously verified below the observed 8000-character limit. Any later edit must be rechecked before user handoff.
 
-## 7. Old PRODUCT experiments encoded obsolete topology
-`EXP-004`, `EXP-006` and `EXP-007` still assumed combinations of MASTER, separate truth manifests, predeclared physical roles or explicit per-image role maps.
+## Current checkpoint
 
-Correction:
-- those plans are now explicitly DEFERRED/HISTORICAL;
-- current experiment sequence is owned by `EXP-009` observation + `EXP-010` PRODUCT_SPEC complement test.
+### CHARACTER
+Accepted:
+- `CHARACTER_FACE_ANCHOR` — portrait triptych;
+- `CHARACTER_BODY_ANCHOR` — full-body triptych;
+- `CHARACTER_IDENTITY` — text binding/conflict policy;
+- `@FASHION_CHARACTER` accepted downstream.
 
-## 8. Research backlog had become a second current-state owner
-It called UI/binding work an `ACTIVE P2 blocker`, routed to old experiments and described separate role-labelled references as the strongest PRODUCT hypothesis.
+### PRODUCT
+Accepted current interface:
 
-Correction:
-- `RESEARCH_BACKLOG.md` is now open questions only;
-- UNKNOWN is not a blanket blocker;
-- current architecture/next action remain in PROJECT_CARD + CASE.
+`ALL RELEVANT PRODUCT VISUAL EVIDENCE + PRODUCT_SPEC -> PRODUCT_BUILD -> FASHION_PRODUCT`
 
-## 9. SOURCE_REGISTRY mixed source facts with architecture recommendations
-The registry contained correct source material but also stale “required next” assumptions and current-manifest language.
+Current trousers:
+- one accepted PRODUCT triptych;
+- FRONT / 3/4 / SIDE;
+- `@FASHION_PRODUCT` accepted downstream.
 
-Correction:
-- registry now catalogs sources + applicability boundaries only;
-- current research needs are phrased as questions;
-- mutable SKU truth remains outside the registry;
-- DeepMind multilingual/short-vs-detailed prompt guidance is explicitly recorded.
+Canonical reusable PRODUCT build contract:
+- `06_PATTERNS/active/FASHION_PRODUCT_TRIPTYCH_PREPARATION.md`.
 
-## 10. Knowledge shells contained stale current candidates
-`05_KNOWLEDGE/PROMPT_FRAMING.md` still called MASTER + CURRENT SHOT a high-priority candidate; reference semantics lacked the current split gate.
-
-Correction:
-- MASTER topologies are historical unless explicitly selected;
-- current preparation hypothesis and PRODUCT_SPEC boundary are reflected in the shells;
-- one-role-one-image/fixed reference count are not promoted.
-
-## 11. English became an accidental default
-Accepted CHARACTER prompts are English because those exact wordings were tested, not because English was proven superior.
-
-Correction:
-- no project-wide English default;
-- prompt language is chosen for clarity/task needs;
-- matched tests keep language fixed unless language itself is the variable;
-- Russian-vs-English performance remains experiment-required if it ever becomes material.
-
-## 12. Seed semantics were overstated
-Generic Spaces documentation exposes Seed as model-dependent; this does not establish Nano Banana Pro-specific availability in the user's current inspector.
-
-Correction:
-- exact Nano Banana Pro Seed availability in current Spaces = `UNKNOWN` until observed;
-- this unknown does not block unrelated PRODUCT work.
-
-## 13. Canonical Project Instructions exceeded the intended safety margin
-After the first PRODUCT architecture pass, `runtime/REBUILD_ORCHESTRATOR_INSTRUCTIONS.md` was 9673 UTF-8 bytes, inconsistent with the observed <=8000-character product limit and the requirement to leave margin.
-
-Correction:
-- instructions were compressed without removing startup/authority/split-gate/PRODUCT_SPEC/exact-surface/persistence/image-tool rules;
-- GitHub contents API now reports **7498 UTF-8 bytes**;
-- therefore character count is necessarily <=7498 and below the observed 8000-character limit.
-
----
-
-# Current realized checkpoint
-
-## CHARACTER
-Closed for the current stage:
-
-`CHARACTER_FACE_ANCHOR + CHARACTER_BODY_ANCHOR + CHARACTER_IDENTITY`
-
-Do not reopen without a concrete downstream failure or explicit backlog resumption.
-
-## PRODUCT
-Current text/execution boundary:
-
-`ALL RELEVANT PRODUCT VISUAL EVIDENCE + PRODUCT_SPEC -> ONE NARROW PRODUCT_BUILD TASK -> FIXED OUTPUT CONTRACT`
-
-- `PRODUCT_SPEC` = textual PRODUCT/SKU truth needed by the current execution;
-- PRODUCT visual inputs = high-bandwidth visual evidence;
-- PRODUCT_BUILD = what artifact/result to make now;
-- final persistent PRODUCT physical artifact/package = still OPEN and evidence-driven.
-
-First same-PRODUCT unlabeled-input run:
-- `OBS-20260827-015` / `EXP-009 Run 1` — qualitatively broadly promising; not formally scored.
-
-Current next matched test:
-- `EXP-20260827-010` — minimal vs enriched **single PRODUCT_SPEC**, with visuals/build contract/language held fixed.
-
----
-
-# Remaining legitimate unknowns
-- final minimum sufficient PRODUCT physical representation;
-- marginal benefit of enriched PRODUCT_SPEC;
-- exact point where same-PRODUCT sources need explicit role/local precedence;
-- exact current Spaces Nano Banana Pro reference maximum/settings;
-- Nano Banana Pro-specific Seed/inspector controls;
-- direct Reference vs nested/resolved image mention propagation;
+## Remaining legitimate unknowns
+- downstream interaction/failure modes of accepted CHARACTER + PRODUCT;
+- exact current Spaces Nano Banana Pro reference/settings/Seed surface details;
+- direct Reference vs nested/resolved Text propagation;
 - Group multi-image output semantics;
-- downstream benefit/failure modes of composite CHARACTER;
-- matched benefit of SCHEME-002;
-- useful downstream runtime detail;
-- sequential degradation/branching behavior.
+- ENVIRONMENT preparation;
+- SERIES STYLE preparation;
+- downstream runtime prompt detail;
+- matched SCHEME-002 benefit.
 
 These are evidence questions, not repository ambiguity and not blanket blockers.
 
-## Final audit result
-A full repository tree inventory plus targeted review of current/hot/active and high-risk historical PRODUCT/prompt/reference files found **no known remaining current/hot/active contradiction in the audited contour**.
+## Audit result
+Known current/hot/active PRODUCT and CHARACTER preparation semantics are aligned:
 
-Cold decisions, migration files, empirical history and `legacy/` intentionally preserve obsolete/rejected ideas, but canonical routing/status prevents them from owning current execution.
+**authority truth -> required coverage -> accepted triptych artifact(s) -> task-specific runtime -> QC/evidence**.
 
-Current project direction is now singular:
-
-**truth/authority -> required information coverage -> minimum physical representation -> task-specific runtime -> QC/evidence**.
-
-Proceed with `EXP-20260827-010`; add PRODUCT complexity only when a concrete information/control failure requires it.
+Current CHARACTER and trousers PRODUCT preparation are closed enough to move to the next user-selected task.
