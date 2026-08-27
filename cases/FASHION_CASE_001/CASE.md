@@ -107,6 +107,15 @@ Together these two artifacts form the current visual basis of semantic `@FASHION
 
 These names are actual case artifact names. Do not introduce a separate entity named `FULL-BODY TRIPTYCH`; that phrase may only describe the content of `CHARACTER_IDENTITY_ANCHOR`.
 
+### Current runtime-prompting hypothesis
+For narrow artifact-preparation tasks, current test direction is **result-first prompting**:
+
+`ALL INPUT IMAGES -> ONE NARROW TASK -> FIXED OUTPUT CONTRACT`
+
+The generator prompt should not name or explain individual references when the task can be expressed unambiguously over the complete set of input images. The runtime prompt should primarily define the required final artifact, fixed geometry/order/background/framing and only the minimum preservation constraints needed to obtain it.
+
+This is a current exact-stack working hypothesis based on user-observed improvement with short, precise tasks. It is **not yet a promoted universal rule**. Control by output QC and change one factor at a time when a concrete failure appears.
+
 ### Two entry routes
 
 #### ROUTE A — current/backfill route: existing body-scale identity artifact
@@ -155,25 +164,24 @@ Therefore prompt changes must be driven by one observed failure at a time. More 
 Known current nodes/artifacts:
 - `CHARACTER_BRIEF` — accepted semantic brief;
 - `CHARACTER_ANCHOR_BUILD` — build text for `CHARACTER_IDENTITY_ANCHOR`;
-- `CHARACTER_IDENTITY_ANCHOR` — body-scale/full-body-triptych artifact path already being developed.
-
-Next added pair for the unified system:
+- `CHARACTER_IDENTITY_ANCHOR` — body-scale/full-body-triptych artifact path being normalized;
 - `CHARACTER_FACE_BUILD` — Text build node;
 - `CHARACTER_FACE_ANCHOR` — portrait/head triptych image artifact.
 
-Do not infer acceptance merely from node existence.
+Current `CHARACTER_FACE_ANCHOR` result: **provisionally accepted for continued workflow testing**. Result was judged usable but not excellent; revisit only if later QC or downstream behavior shows a material identity problem.
 
 ### Immediate next action
-For the current already-developed person, use ROUTE A:
+Build/QC the second CHARACTER artifact, `CHARACTER_IDENTITY_ANCHOR`, using the same result-first prompting hypothesis:
+- all available input images may contribute jointly;
+- fixed horizontal full-body triptych;
+- FRONT / 3/4 / SIDE in one continuous rotation direction;
+- same exact person and stable body morphology;
+- neutral measurement clothing, neutral standing state, white background, identical scale/camera geometry.
 
-`current CHARACTER_IDENTITY_ANCHOR -> CHARACTER_FACE_BUILD -> CHARACTER_FACE_ANCHOR`
-
-Run one portrait-triptych generation, QC it against the exact person in `CHARACTER_IDENTITY_ANCHOR`, and change only one prompt factor if a concrete failure is observed.
-
-Acceptance state of persistent `@FASHION_CHARACTER`: **NOT YET ACCEPTED** until the required visual artifacts pass QC.
+Acceptance state of persistent `@FASHION_CHARACTER`: **NOT YET ACCEPTED** until `CHARACTER_IDENTITY_ANCHOR` passes QC alongside the provisionally accepted face artifact.
 
 ## Current work position
-Immediate active task: create and QC `CHARACTER_FACE_ANCHOR` from the current `CHARACTER_IDENTITY_ANCHOR`, then use the accepted two-artifact CHARACTER representation for downstream work.
+Immediate active task: create and QC `CHARACTER_IDENTITY_ANCHOR` as the second complementary CHARACTER artifact, then evaluate the two-artifact representation in downstream work.
 
 ## Case precedence
 For case-specific mutable facts, this file is authoritative over historical decisions, historical prompts, deprecated runtime snapshots and superseded preparation drafts.
