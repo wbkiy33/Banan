@@ -68,7 +68,7 @@ Acceptance state of the persistent `@FASHION_PRODUCT` asset: **UNKNOWN in reposi
 ## Current character
 Source mode: **NEW CHARACTER**.
 
-Target: establish one new exact visual person directly as a clean multi-view CHARACTER candidate from the accepted semantic brief, minimizing unnecessary intermediate re-synthesis and reducing opportunities for identity drift.
+Current target: establish one exact photorealistic visual person from the accepted semantic brief, accept that person as the visual identity anchor, then derive additional views from that accepted image with explicit laterality.
 
 ### Accepted `@CHARACTER_BRIEF`
 ```text
@@ -96,19 +96,33 @@ Strong straight eyebrows and a sharply defined jaw with a compact squared chin.
 
 Status: **ACCEPTED as current semantic specification**.
 
-This brief does not by itself define one exact visual person. Exact visual identity becomes current truth only after one internally consistent multi-view candidate is explicitly accepted.
+The brief defines acceptable stable semantics but not one exact visual person. Exact visual identity becomes current truth only after one photorealistic anchor image is explicitly accepted.
 
-### Current direct multi-view requirement
-First visual synthesis should already provide all currently required full-body views of the same exact person in one coherent artifact:
+### Observed failure of direct text-only multi-view first synthesis
+Current exact-stack attempts showed material instability:
+- drift toward 3D/CGI or character-sheet presentation instead of a photographed real human;
+- requested views not governed consistently as one rotation system;
+- left/right laterality not reliably fixed;
+- view distinction or ordering may drift;
+- labels/captions were not consistently controlled.
+
+Evidence: `02_EMPIRICAL/OBS-20260827-012_DIRECT_TEXT_MULTIVIEW_CHARACTER_FAILURE.md`.
+
+Therefore the direct text-only one-shot triptych is **not the current production path** for this case.
+
+### Current CHARACTER workflow
+1. `@CHARACTER_BRIEF` -> one photorealistic full-body frontal `CHARACTER_IDENTITY_ANCHOR` candidate.
+2. Explicitly QC and accept one candidate as exact visual identity truth.
+3. Use that accepted image as the visual reference authority to derive required additional views.
+4. Use one explicit subject-relative rotation direction consistently for all derived views; do not mix left and right within one canonical set.
+5. Assemble or retain the resulting views as the canonical CHARACTER representation only after cross-view QC.
+
+Current required final full-body coverage remains:
 - FRONT;
 - THREE-QUARTER (3/4);
 - SIDE.
 
-The three views must be generated as one identity-consistent set under matched neutral preparation conditions. A separate single-front identity-anchor stage is no longer required for this case.
-
-This is a **current case efficiency decision**, not yet a validated universal rule for all CHARACTER workflows. If exact-stack evidence shows that direct multi-view generation harms identity consistency or fidelity, revisit it empirically.
-
-Current build source file `06_PATTERNS/FASHION_CHARACTER_TRIPTYCH_BUILD_TEMP.md` contains older view geometry and therefore must not be used verbatim without case correction.
+The exact chosen canonical turn direction (subject-left or subject-right) must be fixed before derived-view generation.
 
 Acceptance state of persistent `@FASHION_CHARACTER`: **NOT YET ACCEPTED**.
 
@@ -118,18 +132,18 @@ As of 2026-08-27:
 - `CHARACTER_ANCHOR_BUILD` Text node exists and resolves `@CHARACTER_BRIEF` by mention;
 - `CHARACTER_ANCHOR_BUILD` is connected by Text output to the Prompt input of the Image Generator named `CHARACTER_IDENTITY_ANCHOR`;
 - `CHARACTER_IDENTITY_ANCHOR` uses Nano Banana Pro;
-- no image Reference is connected at this stage;
-- the existing single-front build wording must now be replaced by the current direct multi-view build wording;
-- no multi-view candidate has yet been accepted as exact visual identity;
+- no image Reference is connected for the first anchor-generation stage;
+- the current `CHARACTER_ANCHOR_BUILD` must generate **one photorealistic real human full-body frontal image**, not a triptych, model sheet, turnaround or 3D-style artifact;
+- no anchor candidate has yet been accepted as exact visual identity;
 - no accepted `@FASHION_CHARACTER` asset exists yet.
 
 Do not infer that images shown in ChatGPT or discussed conceptually already exist as Spaces nodes/assets.
 
 ### Next CHARACTER action
-Keep the existing node topology, revise `CHARACTER_ANCHOR_BUILD` so that it generates one coherent FRONT | 3/4 | SIDE full-body triptych of the same exact person, then run controlled candidate sampling with unchanged prompt/settings within a selection round. Explicitly accept one internally consistent triptych before downstream use.
+Replace `CHARACTER_ANCHOR_BUILD` with the current reusable photorealistic single-front identity-anchor contract and generate candidate(s). Do not generate derived views until one anchor is explicitly accepted.
 
 ## Current work position
-The immediate active production task is direct NEW CHARACTER multi-view candidate generation and QC.
+The immediate active production task is NEW CHARACTER photorealistic identity-anchor creation and QC.
 
 When later synthesizing series shots, preserve the accepted PRODUCT/CHARACTER/ENVIRONMENT/STYLE authorities and vary only the shot-state dimensions required by the current shot contract.
 
@@ -145,7 +159,7 @@ System-level architecture/evidence rules still come from their own canonical own
 ## Unknowns that matter now
 - whether the chosen PRODUCT triptych format is superior to alternatives generally;
 - ideal CHARACTER reference format/view set generally;
-- whether direct multi-view first synthesis improves efficiency without reducing identity/body fidelity in the exact stack;
+- whether staged anchor-first generation materially improves cross-view identity/laterality consistency versus direct multi-view generation in the exact stack;
 - exact current Spaces reference budget/settings;
 - nested resolved Text references vs direct Image Generator mentions;
 - whether prepared persistent authorities preserve fidelity adequately in matched exact-stack tests;
