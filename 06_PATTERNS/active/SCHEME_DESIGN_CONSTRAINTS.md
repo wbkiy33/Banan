@@ -3,8 +3,8 @@
 **Status:** active workstream contract; not evidence and not an OPERATIONAL_RULE  
 **Updated:** 2026-08-27
 
-## Universal-scheme boundary
-Reusable schemes must remain content-neutral. Current product, person, location or shot details may be test instances but must not become universal semantic rules.
+## Reusable-scheme boundary
+Reusable schemes must remain **case-neutral within their declared scope**, not domain-neutral. Apparel-specific reusable semantics are allowed when they belong to the declared scope; current SKU, person, location or shot details must not become universal semantic rules.
 
 For each addressable reference/input role define:
 - semantic role name;
@@ -15,11 +15,22 @@ For each addressable reference/input role define:
 
 For each scheme define:
 - task invariant;
-- stable semantic contract;
-- per-generation variable scope;
+- persistent truth authorities;
+- per-shot control dimensions;
+- execution/preservation contract;
 - required inputs;
 - optional inputs;
 - out-of-scope controls.
+
+A **semantic control dimension is not automatically a physical node/reference requirement**. Physical realization must be minimum-sufficient for the task and may use image references, text, resolved mentions or already adequate trusted inputs.
+
+## Stable truth vs shot state
+For serial synthesis, distinguish:
+1. persistent truth that should remain stable across the series;
+2. current shot state that may intentionally change;
+3. derived physical/projection consequences that should normally be regenerated.
+
+Do not lock folds, shadows, perspective, occlusion or current background projection as independent truth when they should result from stable truth + current pose/camera/lighting.
 
 ## Representation stack and runtime compilation
 Follow `DEC-20260827-011`.
@@ -47,11 +58,11 @@ Before rewriting an old prompt or scheme:
 1. isolate concrete-example contamination;
 2. identify redundancy, contradictions and ambiguous authority boundaries;
 3. extract reusable semantic functions;
-4. separate stable semantics from case content;
+4. separate persistent truth from shot-state controls;
 5. separate full semantic contract from runtime text;
 6. mark material unknowns;
 7. build the clean candidate;
-8. check namespace uniqueness and universality;
+8. check namespace uniqueness and case-neutrality within scope;
 9. keep candidate status until evidence supports promotion.
 
 ## Namespace
