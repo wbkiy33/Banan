@@ -17,20 +17,27 @@ For current apparel/product/person requirements and current work frontier:
 
 Do not infer current case truth from old prompt candidates, historical decisions, empirical records or deprecated runtime snapshots.
 
-## Reusable scheme design
-Only when designing/revising a reusable scheme or its runtime compilation:
+## Reusable scheme / representation design
+Only when designing/revising a reusable scheme, physical authority representation or runtime compilation:
 - `06_PATTERNS/active/SCHEME_DESIGN_CONSTRAINTS.md`
 - `06_PATTERNS/active/UNIVERSAL_SCHEME_WORKING_SET.md`
-- only the active contracts explicitly linked by that working-set index.
+- only active contracts explicitly linked by that working-set index.
 
-`06_PATTERNS/README.md` defines the authority boundary. Root-level historical/TEMP/older MASTER candidates are cold unless the active index explicitly selects one.
+For the current minimum-representation / PRODUCT_SPEC boundary specifically:
+- `00_SYSTEM/DECISIONS/DEC-20260827-014.md`
+- `03_RESEARCH/PRODUCT_MINIMUM_REPRESENTATION_AND_SPEC_INTERFACE_20260827.md`
+
+`06_PATTERNS/README.md` defines the authority boundary. Root-level historical/TEMP/older MASTER candidates and superseded research are cold unless explicitly required for provenance/audit.
 
 ## Prompt/instruction architecture rationale
 The operational summary is already in `runtime/PROJECT_CARD.md`. Only when auditing/changing durable architecture read:
-- `00_SYSTEM/DECISIONS/INDEX.md` first for current decision lineage;
-- `00_SYSTEM/DECISIONS/DEC-20260827-011.md`;
+- `00_SYSTEM/DECISIONS/INDEX.md` first;
+- `00_SYSTEM/DECISIONS/DEC-20260827-011.md` — knowledge/scheme/runtime boundary;
+- `00_SYSTEM/DECISIONS/DEC-20260827-014.md` — physical split gate, PRODUCT_SPEC, prompt-language neutrality;
 - `03_RESEARCH/PROMPT_RUNTIME_BOUNDARY_20260827.md`;
-- `03_RESEARCH/CONTINUOUS_FASHION_PHOTO_CONTROL_ONTOLOGY_20260826.md` only when the ontology itself is material.
+- task-specific current research selected by the decision/active contract.
+
+`03_RESEARCH/CONTINUOUS_FASHION_PHOTO_CONTROL_ONTOLOGY_20260826.md` is historical provenance, not a current architecture source.
 
 ## Empirical intake
 When the user reports actual production behavior/outcomes:
@@ -46,12 +53,14 @@ When current Magnific Spaces / Nano Banana Pro / UI facts are needed:
 - `03_RESEARCH/SOURCE_REGISTRY.md`
 - task-specific research only.
 
+Do not research externally when current case + repository already answer the question.
+
 ## Experiments
 When designing or recording a controlled test:
 - `04_EXPERIMENTS/EXPERIMENT_PROTOCOL.md`
-- relevant plan/result only.
+- relevant **current** plan/result only.
 
-A plan is never a result.
+A plan is never a result. Historical/deferred experiment plans do not define current topology.
 
 ## Promotion / durable rules
 Only for synthesis/promotion:
