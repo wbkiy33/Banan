@@ -135,150 +135,99 @@ Primary QC:
 
 Face resemblance is not a gating QC dimension for this preparation artifact.
 
-First minimum-sufficient runtime baseline is accepted for production testing. Exact baseline:
-
-```text
-Используй @CHARACTER_BODY_ANCHOR как неизменную основу тела и трёх полноразмерных видов.
-
-Одновременно одень этого персонажа в:
-- точные брюки из @FASHION_PRODUCT;
-- верх из @TOP_REF;
-- обувь из @FOOTWEAR_REF.
-
-Полностью замени нейтральную подготовительную одежду из @CHARACTER_BODY_ANCHOR на указанный комплект.
-
-Сохрани то же тело: его рост, пропорции, телосложение и морфологию. Не изменяй тело под одежду — реалистично посади одежду на существующее тело.
-
-@FASHION_PRODUCT является точным источником брюк. Сохрани тот же SKU: конструкцию, пропорции, экстремально широкий объём, силуэт и характер посадки. Не упрощай и не переосмысливай брюки как типовые спортивные штаны.
-
-@TOP_REF определяет верх.
-@FOOTWEAR_REF определяет обувь.
-Эти референсы не должны изменять тело или конструкцию брюк.
-
-Создай один фотореалистичный полноразмерный триптих:
-СЛЕВА — FRONT.
-ПО ЦЕНТРУ — 3/4.
-СПРАВА — SIDE.
-
-Во всех трёх видах покажи одно и то же тело и один и тот же полный комплект одежды.
-
-Одежда должна физически правдоподобно сидеть на теле: правильная посадка, объём, драпировка, складки, перекрытия между вещами и взаимодействие брюк с обувью.
-
-Сохрани одинаковый масштаб, кадрирование и положение персонажа во всех трёх панелях.
-
-Чистый белый фон. Нейтральный студийный свет. Без текста, подписей, рамок и дополнительных объектов.
-```
-
-This is acceptance of the contour/runtime baseline, not acceptance of a generated `DRESSED_BODY_FIT` artifact and not evidence that the prompt is optimal.
+First minimum-sufficient runtime baseline is accepted for production testing and is owned by the canonical reusable contract/current Git history. This is acceptance of the contour/runtime baseline, not acceptance of a generated `DRESSED_BODY_FIT` artifact and not evidence that the prompt is optimal.
 
 ---
 
-# CURRENT USER-SELECTED WORKSTREAM — ENVIRONMENT / SPATIAL CONTROL
+# CURRENT USER-SELECTED WORKSTREAM — ENVIRONMENT / VIEWFINDER CONTROL
 
 ## Status
-Fresh research and experiment design. **No physical ENVIRONMENT preparation contract is accepted yet.**
+Fresh research and controlled production testing. **No physical ENVIRONMENT preparation contract is accepted yet.**
 
-Current research synthesis:
+Research/provenance:
 - `03_RESEARCH/ENVIRONMENT_SPATIAL_CONTROL_20260828.md`.
 
-## Requirement
-ENVIRONMENT is a unique spatial-control contour. Do not copy CHARACTER/PRODUCT triptych topology or create a generated canonical environment artifact by default.
+## Current requirement
+Treat an incoming location image as the **current viewfinder image**: one camera-dependent view into a physical space.
 
-Input may be one or more arbitrary images of a physical space. People/transient objects may first be cleaned when necessary.
+The immediate task is not general scene editing and not subject insertion. First determine the minimum control model that lets the operator intentionally change that view while preserving the identity and coherent structure of the same environment.
 
-The goal is to learn the minimum-effort method that provides maximum useful control of the **same environment**, including where achievable:
-- clean temporary people/objects;
-- extend/outpaint left/right/up/down;
-- crop/reframe;
-- move closer/farther;
-- change camera orientation;
-- translate/navigate the camera through space;
-- reveal previously unseen areas without unnecessarily redesigning the place;
-- later integrate the accepted dressed character/face into that environment physically rather than as a foreground cutout over a background.
+Current test image: supplied red/white parking-garage interior.
 
-## Semantic boundary
-ENVIRONMENT owns persistent physical-place truth:
-- location identity;
-- architecture/structural landmarks;
-- material identity;
-- stable spatial/scale relationships;
-- explicitly required fixed scene elements.
+## Active viewfinder model
+For current testing, use the minimum complete perspective-camera control set:
 
-ENVIRONMENT does not own current camera projection/framing or shot-specific lighting.
+1. **CAMERA TRANSLATION — 3 DoF**
+   - left / right;
+   - up / down;
+   - forward / backward.
 
-Source images are factual visual evidence. Cleaned plates, outpaints, novel views and reconstructed 3D scenes are derived working representations unless separately validated.
+2. **CAMERA ROTATION — 3 DoF**
+   - yaw: look left / right;
+   - pitch: look up / down;
+   - roll: rotate horizon/viewfinder clockwise / counter-clockwise.
 
-## Spatial-operation boundary
-Do not collapse physically distinct operations into vague commands.
+3. **FIELD OF VIEW / FOCAL BEHAVIOR — 1 control**
+   - wider / narrower field of view while distinguishing this from camera translation.
+
+4. **FRAME — output boundary**
+   - aspect ratio / orientation and, when needed, crop/reframe inside the projected image.
+
+Operational shorthand:
+
+`MOVE + LOOK + LENS/FOV + FRAME -> TARGET VIEW`
+
+This is an execution/test vocabulary, not four mandatory nodes and not a new semantic authority layer.
+
+The supplied image is the zero/baseline view. Camera operations are specified as deltas relative to that view unless a later representation provides an absolute coordinate system.
+
+## Critical distinction
+Do not use ambiguous commands such as “отдалиться” without specifying the intended physical operation.
 
 Examples:
-- “zoom out” may mean canvas expansion, dolly backward, wider FoV, or crop/rescale;
-- “move left” may mean reframe/pan, camera translation left, or camera yaw left.
+- camera backward = translation; perspective/parallax may change;
+- wider FoV = camera position stays fixed, viewing cone changes;
+- crop/scale = no new scene geometry;
+- yaw left = rotate camera left;
+- translate left = move camera left and reveal parallax/occluded content.
 
-Current experiment vocabulary only:
-1. CLEAN;
-2. CROP/REFRAME;
-3. EXPAND/OUTPAINT;
-4. FOV/OPTICAL FRAMING;
-5. CAMERA ROTATION;
-6. CAMERA TRANSLATION;
-7. NOVEL-VIEW REVEAL;
-8. SCENE-STATE EDIT;
-9. SUBJECT INTEGRATION.
+Previously listed CLEAN / OUTPAINT / SCENE-STATE / SUBJECT-INTEGRATION operations are not part of this first viewfinder-control minimum. They may be tested later as separate tasks when needed.
 
-These are test dimensions, not mandatory physical nodes.
+## Evidence boundary
+A single 2D view does not contain factual evidence for geometry hidden behind columns, outside the frame or behind the camera. When camera movement exposes such regions, Nano Banana must infer/reconstruct them.
 
-## Candidate paths — none accepted yet
-A. raw/cleaned location references directly into Nano Banana / reference-native synthesis;
-B. Magnific Spaces `Expand Image` + `Change Camera Angle` spatial edits;
-C. adjacent Magnific `3D Scenes` as a navigable spatial representation;
-D. hybrid: use Change Camera/3D Scenes only as target-camera/spatial scaffold, then Nano Banana Pro for final high-fidelity synthesis.
+Therefore evaluate two things separately:
+1. **control fidelity** — did the requested camera/view change occur correctly?;
+2. **environment fidelity** — did the same location remain coherent without unnecessary redesign?
 
-Branch D is currently a strong hypothesis, not an architecture decision.
+A plausible unseen continuation is not automatically promoted to factual ENVIRONMENT truth.
 
-## First experiment requirement
-Use a real location with several overlapping photographs from different camera positions.
+## 3D Scenes
+Magnific 3D Scenes is **excluded from the current test program** because initial user testing produced poor results.
 
-Hold one or more real views back as **ground truth**. Generate those target viewpoints from a smaller input subset and compare against the real held-out images.
+Keep it only as adjacent research/provenance. Do not propose or use it as the current solution unless the user explicitly reopens that branch later.
 
-Start with one input image. Add a second/third only if it carries nonredundant spatial truth and improves measured control/fidelity.
+## First practical test sequence
+Use the same supplied parking-garage image as the baseline for every first-order test. Do not chain generated outputs.
 
-Baseline transformations should branch from authoritative source images rather than from prior generated views unless sequential behavior itself is being tested.
+Test one variable family at a time:
+1. translation backward / forward;
+2. translation left / right;
+3. translation up / down;
+4. yaw left / right;
+5. pitch up / down;
+6. roll;
+7. wider / narrower FoV;
+8. frame/aspect change.
 
-First comparisons:
-- expand/outpaint;
-- modest/medium/extreme horizontal camera change;
-- vertical camera change;
-- close/far framing;
-- true camera-translation requests;
-- 1 vs 2 vs 3 overlapping references;
-- direct Nano Banana vs Spaces Change Camera vs 3D Scenes vs hybrid spatial scaffold.
+Start with modest changes, then increase amplitude only after the operation is correctly understood and the environment remains coherent.
 
-## Subject-integration boundary
-Do not optimize person insertion before establishing a spatial-control baseline.
-
-Later subject-integration QC must include:
-1. PRODUCT/SKU fidelity;
-2. body/fit fidelity;
-3. face identity where required;
-4. scene-relative scale;
-5. floor/surface contact;
-6. perspective compatibility;
-7. environment occlusion;
-8. lighting/contact shadows;
-9. depth/atmospheric/color integration.
-
-A result that looks like a composited cutout fails even if the individual references are recognizable.
+Do not yet add CHARACTER, PRODUCT, cleaning, scene-state editing or other unrelated objectives.
 
 ## Current work frontier
-Build/select the held-out-view location benchmark and run the simplest single-source spatial-control tests first.
+Design the smallest prompt/control commands for the baseline parking-garage image and test whether Nano Banana Pro can independently execute `MOVE`, `LOOK`, `LENS/FOV` and `FRAME` without conflating them or redesigning the environment.
 
-Do not yet create:
-- an ENVIRONMENT triptych;
-- a mandatory generated ENVIRONMENT image;
-- a fixed reference-count rule;
-- mandatory per-image location labels;
-- a permanent 3D pipeline.
+Only after this minimum viewfinder control is characterized should the project decide whether additional representations or operations are needed.
 
 ## Case precedence
 This file overrides historical MASTERs, TEMP builds, previous prompt candidates, old product truth manifests and deprecated runtime snapshots for current mutable case truth.
