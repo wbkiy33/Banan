@@ -3,102 +3,108 @@
 **Status:** PLAN — NOT RESULT
 
 ## Question
-Does current Magnific `3D Scenes`, starting from one uploaded environment image, produce a spatial scaffold that is useful enough for Banan camera control before subject integration?
+Does current Magnific `3D Scenes`, starting from one environment reference, provide a spatial scaffold useful enough for Banan camera control before subject integration?
 
-## Hypothesis
-A single-image 3D Scenes reconstruction will preserve enough stable location structure for modest camera movement and FoV control to be useful as a target-camera scaffold, but fidelity will degrade as the camera reveals geometry not constrained by the source image.
+## Important path split
+Current UI evidence shows two different mechanisms that must not be conflated:
+
+A. **Generated-world path**  
+`Location: Image -> Generate 3D scene -> navigable generated world`
+
+B. **Explicit blockout path**  
+`reference image -> Magnific AI assistant -> scene-tool calls -> coarse explicit 3D geometry`
+
+`OBS-20260828-017` is an observation of path B only. Its poor viewport appearance is not a result for path A.
+
+This experiment is now split into `A` and `B` subfamilies. Compare them only after each has been evaluated on its own terms.
+
+## Hypotheses
+### A — generated-world scaffold
+A single-image generated world may preserve enough stable location structure for modest camera movement and FoV control, with fidelity degrading as the camera reveals source-unconstrained geometry.
+
+### B — explicit blockout scaffold
+A coarse scene does not need photographic viewport fidelity if its geometry can communicate camera pose, scale, placement and occlusion structure to the HQ renderer, which then reconstructs photographic appearance from authoritative environment evidence.
 
 ## Exact surface/model
 - Magnific `3D Scenes`, current account UI on 2026-08-28;
-- image-to-scene reconstruction backed by World Labs Marble/3DGS according to the World Labs Magnific case study;
-- **Standard capture only for this first experiment**;
-- no Nano Banana Pro HQ render in the baseline.
+- current documented location-generation path where available;
+- current agentic scene-building assistant path as directly observed;
+- Standard and HQ are separate stages;
+- World Labs case study reports Nano Banana Pro in HQ rendering.
 
-## Fixed inputs
-- the user's already uploaded single test environment image;
-- same generated 3D scene for all baseline captures;
-- no subject/character/product;
-- no added 3D objects;
-- no HQ prompt;
-- same aspect ratio unless aspect ratio itself is being inspected later.
+## Fixed source
+- user's parking-garage environment reference image;
+- no CHARACTER/PRODUCT yet;
+- same target camera across compared Standard/HQ captures where practical.
 
+# Subexperiment A — generated world
 ## Independent variable
-Camera operation inside the same reconstructed world.
-
-Treat operations as separate subfamilies rather than vague “zoom/move” commands:
-1. camera rotation;
-2. lateral camera translation;
-3. forward/back camera translation;
+Camera operation inside one generated world:
+1. rotation;
+2. lateral translation;
+3. forward/back translation;
 4. FoV change.
 
-Do not combine several large changes in the first baseline.
+## Output
+- `A-S0` source-like camera;
+- `A-S1` modest rotation;
+- `A-S2` modest lateral translation;
+- `A-S3` modest forward/back translation;
+- `A-S4` FoV-only change.
 
-## Controlled variables
-- same reconstructed world;
-- same source image;
-- Standard quality;
-- no environment edits;
-- no scene-state changes;
-- no subject integration;
-- no sequential regeneration of the world.
+## QC
+- source-visible landmark identity;
+- topology/spatial relationships;
+- material stability;
+- real parallax/occlusion response;
+- newly revealed geometry quality;
+- camera repeatability.
 
-## Output set
-Minimum useful baseline:
-- `S0` — initial/original-like camera view;
-- `S1` — modest camera rotation from S0;
-- `S2` — modest lateral camera translation from S0;
-- `S3` — modest backward/forward camera translation from S0;
-- `S4` — FoV-only change from S0 with camera position/orientation otherwise unchanged.
+# Subexperiment B — explicit blockout as renderer control
+## Fixed state
+Use the currently built coarse garage blockout or a corrected minimal version of it.
 
-Optional after the modest set passes:
-- one medium translation/rotation revealing materially new geometry.
+## Primary test
+Choose one useful camera in the coarse 3D scene and capture/render the exact same camera through HQ.
 
-## Predefined QC criteria
-### Location identity
-- source-visible architectural landmarks remain recognizably the same objects;
-- major materials/colors do not arbitrarily change;
-- stable layout relationships remain plausible and mutually compatible.
+If the HQ interface allows the original garage image to be supplied/referenced, use it as authoritative appearance/environment evidence. Do not ask HQ to invent a different garage.
 
-### Spatial control
-- the requested physical operation is actually distinguishable;
-- translation creates plausible parallax/occlusion change rather than only crop/pan;
-- FoV change does not masquerade as camera translation;
-- camera can be positioned repeatably enough for shot design.
+## Question
+Does HQ:
+1. preserve the blockout's camera position/orientation/FoV and major topology;
+2. recover photographic appearance from the source evidence;
+3. avoid reproducing crude primitive geometry literally;
+4. keep the same location identity/material language;
+5. produce a result useful as a target empty environment view?
 
-### Novel-view reveal
-- newly revealed areas do not force major contradictions with source-visible structure;
-- note every invented/unstable region separately from source-supported regions.
+## Success criterion for B
+The blockout may look visually poor in the viewport and still pass if it functions as a low-cost spatial control representation and the HQ result is photographically credible while retaining intended spatial constraints.
 
-### Efficiency
-- operator actions are low enough that the scaffold is practically useful;
-- Standard captures remain cheap enough for iterative blocking.
+It fails if HQ either:
+- beautifies the crude block geometry without recovering location truth; or
+- ignores the 3D camera/topology and freely redesigns the scene.
 
 ## Failure categories
 - `F1` geometry/topology mutation;
 - `F2` landmark identity drift;
-- `F3` material drift;
-- `F4` fake translation: crop/pan-like behavior without convincing parallax;
-- `F5` severe holes/blur/splat artifacts;
-- `F6` unusable newly revealed geometry;
-- `F7` camera control too coarse/unstable for production blocking.
-
-## Confounders to record
-- source resolution;
-- source lighting/exposure;
-- source lens/distortion;
-- amount of visible depth and occlusion;
-- whether the source itself contains transient people/objects;
-- any account/UI option not documented publicly;
-- whether the initial reconstructed camera matches the original image closely.
+- `F3` material/location drift;
+- `F4` fake translation / no useful parallax;
+- `F5` severe 3D artifacts;
+- `F6` unusable invented geometry;
+- `F7` camera control too coarse/unstable;
+- `F8` HQ literalizes crude blockout instead of reconstructing source appearance;
+- `F9` HQ ignores blockout spatial constraints.
 
 ## Results
+### Path B current observation
+A first assistant-built garage blockout exists and is visibly crude. This is recorded as `OBS-20260828-017`; it is **input state / observation**, not experiment success or failure.
+
+### Controlled results
 `PENDING USER EXECUTION`.
 
-Do not infer a result from vendor claims or visual plausibility alone.
+## Decision gate
+- If B succeeds, retain explicit 3D blockout as a high-value minimum-sufficient camera/spatial control candidate for Banan.
+- If B fails but A succeeds, retain generated-world scaffold only.
+- If both fail materially, compare direct Change Camera / Nano Banana reference-native synthesis instead of forcing a 3D layer.
 
-## Interpretation gate
-- If modest rotation/translation/FoV passes, retain 3D Scenes as a spatial-scaffold candidate and run a separate **Standard vs HQ at identical camera** test.
-- If modest movement already breaks location truth materially, do not spend subject-integration effort on this scene; first test stronger source evidence / additional overlapping environment references or compare against Change Camera/direct Nano Banana.
-
-## Decision
-`PENDING`.
+No path is promoted before controlled results.
