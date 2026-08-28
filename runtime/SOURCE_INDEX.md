@@ -1,6 +1,6 @@
 # SOURCE_INDEX — ROUTER
 
-**Updated:** 2026-08-27  
+**Updated:** 2026-08-28  
 **Role:** routing table only. This file does not own current state, case truth, experiment backlog or prompt history.
 
 ## Startup
@@ -12,7 +12,7 @@ Read only:
 Then load only the contour required by the task.
 
 ## Current production case
-For current apparel/product/person requirements and current work frontier:
+For current apparel/product/person/environment requirements and current work frontier:
 - `cases/FASHION_CASE_001/CASE.md`
 
 Do not infer current case truth from old MASTERs, historical decisions, empirical records or deprecated runtime snapshots.
@@ -31,6 +31,12 @@ For full-body garment-on-body / outfit-fit preparation specifically:
 - `06_PATTERNS/active/FASHION_DRESSED_BODY_FIT_PREPARATION.md`.
 
 This contour is a derived preparation stage, not a new persistent authority. Route FACE/IDENTITY only when the actual task requires face identity; do not add the full CHARACTER package automatically to BODY/fit work.
+
+For current ENVIRONMENT / spatial-control research specifically:
+- `03_RESEARCH/ENVIRONMENT_SPATIAL_CONTROL_20260828.md`;
+- `03_RESEARCH/SOURCE_REGISTRY.md` for source boundaries/current official evidence.
+
+ENVIRONMENT physical representation is not accepted yet. Do not infer a triptych, generated canonical environment image, fixed reference count or permanent 3D pipeline from CHARACTER/PRODUCT preparation.
 
 Root-level/historical/TEMP/older MASTER files are cold unless the active index explicitly selects one.
 
