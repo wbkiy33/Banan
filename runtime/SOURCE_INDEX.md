@@ -33,10 +33,13 @@ For full-body garment-on-body / outfit-fit preparation specifically:
 This contour is a derived preparation stage, not a new persistent authority. Route FACE/IDENTITY only when the actual task requires face identity; do not add the full CHARACTER package automatically to BODY/fit work.
 
 For current ENVIRONMENT / spatial-control research specifically:
-- `03_RESEARCH/ENVIRONMENT_SPATIAL_CONTROL_20260828.md`;
-- `03_RESEARCH/SOURCE_REGISTRY.md` for source boundaries/current official evidence.
+- `03_RESEARCH/ENVIRONMENT_GOOGLE_CONTROL_BASELINE_20260828.md` — current evidence-backed Google-native starting baseline + explicit UNKNOWNs;
+- `03_RESEARCH/ENVIRONMENT_SPATIAL_CONTROL_20260828.md` — broader spatial-control research / experiment design;
+- `03_RESEARCH/SOURCE_REGISTRY.md` — source boundaries/current official evidence.
 
-ENVIRONMENT physical representation is not accepted yet. Do not infer a triptych, generated canonical environment image, fixed reference count or permanent 3D pipeline from CHARACTER/PRODUCT preparation.
+`06_PATTERNS/active/ENVIRONMENT_VIEW_CONTROL_V0_1.md` is suspended and must not be used as a current production contract unless explicitly reopened as an experimental variant.
+
+ENVIRONMENT physical representation is not accepted yet. Do not infer a triptych, generated canonical environment image, fixed reference count, pseudo-machine camera DSL or permanent 3D pipeline from CHARACTER/PRODUCT preparation.
 
 Root-level/historical/TEMP/older MASTER files are cold unless the active index explicitly selects one.
 
