@@ -147,87 +147,126 @@ Fresh research and controlled production testing. **No physical ENVIRONMENT prep
 Research/provenance:
 - `03_RESEARCH/ENVIRONMENT_SPATIAL_CONTROL_20260828.md`.
 
-## Current requirement
-Treat an incoming location image as the **current viewfinder image**: one camera-dependent view into a physical space.
+## Domain requirement
+ENVIRONMENT is a unique spatial-control contour. The input may contain any physical environment; the control method must not depend on scene-specific object names, architecture, landmarks or hand-authored descriptions.
 
-The immediate task is not general scene editing and not subject insertion. First determine the minimum control model that lets the operator intentionally change that view while preserving the identity and coherent structure of the same environment.
+Treat the incoming image as the **current camera view / current viewfinder** of one coherent physical environment.
 
-Current test image: supplied red/white parking-garage interior.
+The first objective is to determine the minimum scene-agnostic interface that lets the operator request another view of the same environment with maximum controllability and minimum prompt/input complexity.
 
-## Active viewfinder model
-For current testing, use the minimum complete perspective-camera control set:
+Do not copy CHARACTER/PRODUCT triptych topology into this contour.
 
-1. **CAMERA TRANSLATION — 3 DoF**
-   - left / right;
-   - up / down;
-   - forward / backward.
+## Minimum operational representation
+Current first hypothesis uses only:
 
-2. **CAMERA ROTATION — 3 DoF**
-   - yaw: look left / right;
-   - pitch: look up / down;
-   - roll: rotate horizon/viewfinder clockwise / counter-clockwise.
+1. **SOURCE_VIEW** — one incoming image connected as visual Reference; it is the current viewfinder and authoritative evidence for everything visibly present.
+2. **VIEW_CONTROL** — one Text/Prompt instruction defining the requested change of view and preservation invariant.
+3. **TARGET_VIEW** — generated output image.
 
-3. **FIELD OF VIEW / FOCAL BEHAVIOR — 1 control**
-   - wider / narrower field of view while distinguishing this from camera translation.
+Physical topology:
 
-4. **FRAME — output boundary**
-   - aspect ratio / orientation and, when needed, crop/reframe inside the projected image.
+`SOURCE_VIEW + VIEW_CONTROL -> TARGET_VIEW`
 
-Operational shorthand:
+Do not create separate nodes for translation, rotation, FoV, frame or scene description unless evidence later shows a concrete control benefit.
 
-`MOVE + LOOK + LENS/FOV + FRAME -> TARGET VIEW`
+## Minimum viewfinder control model
+The requested target view is fully described, at the current level, by three control groups:
 
-This is an execution/test vocabulary, not four mandatory nodes and not a new semantic authority layer.
+### 1. CAMERA POSE
+Position + orientation relative to SOURCE_VIEW.
 
-The supplied image is the zero/baseline view. Camera operations are specified as deltas relative to that view unless a later representation provides an absolute coordinate system.
+Position changes:
+- left / right;
+- up / down;
+- forward / backward.
 
-## Critical distinction
-Do not use ambiguous commands such as “отдалиться” without specifying the intended physical operation.
+Orientation changes:
+- yaw left / right;
+- pitch up / down;
+- roll clockwise / counter-clockwise.
 
-Examples:
-- camera backward = translation; perspective/parallax may change;
-- wider FoV = camera position stays fixed, viewing cone changes;
-- crop/scale = no new scene geometry;
-- yaw left = rotate camera left;
-- translate left = move camera left and reveal parallax/occluded content.
+### 2. FIELD OF VIEW
+- unchanged;
+- wider;
+- narrower.
 
-Previously listed CLEAN / OUTPAINT / SCENE-STATE / SUBJECT-INTEGRATION operations are not part of this first viewfinder-control minimum. They may be tested later as separate tasks when needed.
+Keep this concept distinct from moving the camera forward/backward.
+
+### 3. OUTPUT FRAME
+- aspect ratio/orientation;
+- optional crop/reframe after projection.
+
+Operationally, `CAMERA POSE + FOV + FRAME` is one target-view specification, not three required physical blocks.
+
+## Generic preservation invariant
+The VIEW_CONTROL prompt must be scene-agnostic and preserve the same environment without enumerating what the image contains.
+
+Current minimum baseline wording:
+
+```text
+Используй входящее изображение как текущий вид камеры одного физически связного пространства.
+
+Создай новый вид этого же пространства из указанной целевой конфигурации камеры.
+
+Сохрани всё, что входящее изображение визуально устанавливает о самом пространстве: его идентичность, геометрию, материалы, масштаб и пространственные отношения. Не заменяй и не переосмысливай пространство как другое похожее место.
+
+Если новая конфигурация камеры открывает области, которых не видно во входящем изображении, восстанови только необходимое продолжение пространства максимально согласованно с доступными визуальными данными.
+
+TARGET VIEW:
+[оператор указывает только требуемое изменение CAMERA POSE / FOV / FRAME]
+```
+
+This baseline is a production hypothesis, not yet an accepted optimal prompt.
+
+## Operator rule
+For each run, the operator changes only `TARGET VIEW` unless a concrete failure requires additional clarification.
+
+Examples of valid scene-agnostic target instructions:
+- move the camera backward; keep orientation, camera height and FoV unchanged;
+- move the camera left; keep orientation and FoV unchanged;
+- keep camera position fixed; yaw 30 degrees right; keep FoV unchanged;
+- keep camera pose fixed; make FoV wider;
+- move camera slightly backward and left, yaw slightly right, keep pitch/roll unchanged, use a slightly wider FoV, output portrait 4:5.
+
+Do not mention scene contents merely to make the prompt longer or more specific. Add scene-specific disambiguation only after an observed failure shows that the visual reference alone is insufficient.
+
+## Calibration boundary
+An arbitrary single image does not establish absolute world coordinates, metric camera position or the original focal length.
+
+Therefore:
+- do not invent metres or exact camera coordinates without a scale/calibration source;
+- rotation angles may be tested explicitly because they have an interpretable relative meaning;
+- translation and FoV should initially be expressed as relative changes unless the available evidence supports stronger calibration;
+- if future production requires metric navigation, that becomes a separate representation/evidence problem.
 
 ## Evidence boundary
-A single 2D view does not contain factual evidence for geometry hidden behind columns, outside the frame or behind the camera. When camera movement exposes such regions, Nano Banana must infer/reconstruct them.
+A single 2D view contains factual evidence only for what is actually visible. New camera views may expose previously hidden/out-of-frame geometry that the model must infer.
 
-Therefore evaluate two things separately:
-1. **control fidelity** — did the requested camera/view change occur correctly?;
-2. **environment fidelity** — did the same location remain coherent without unnecessary redesign?
+Evaluate separately:
+1. **view-control fidelity** — whether the requested camera pose/FoV/frame change was executed rather than conflated with another operation;
+2. **environment fidelity** — whether established visible truth was preserved and newly inferred content remained coherent.
 
-A plausible unseen continuation is not automatically promoted to factual ENVIRONMENT truth.
+A plausible inferred continuation is not automatically promoted to factual ENVIRONMENT truth.
 
 ## 3D Scenes
-Magnific 3D Scenes is **excluded from the current test program** because initial user testing produced poor results.
+Magnific 3D Scenes is **excluded from the current active test path** because initial user testing produced poor results.
 
-Keep it only as adjacent research/provenance. Do not propose or use it as the current solution unless the user explicitly reopens that branch later.
-
-## First practical test sequence
-Use the same supplied parking-garage image as the baseline for every first-order test. Do not chain generated outputs.
-
-Test one variable family at a time:
-1. translation backward / forward;
-2. translation left / right;
-3. translation up / down;
-4. yaw left / right;
-5. pitch up / down;
-6. roll;
-7. wider / narrower FoV;
-8. frame/aspect change.
-
-Start with modest changes, then increase amplitude only after the operation is correctly understood and the environment remains coherent.
-
-Do not yet add CHARACTER, PRODUCT, cleaning, scene-state editing or other unrelated objectives.
+Keep it only as research/provenance. Do not propose it as the current solution unless the user explicitly reopens that branch.
 
 ## Current work frontier
-Design the smallest prompt/control commands for the baseline parking-garage image and test whether Nano Banana Pro can independently execute `MOVE`, `LOOK`, `LENS/FOV` and `FRAME` without conflating them or redesigning the environment.
+Test the universal `SOURCE_VIEW + VIEW_CONTROL -> TARGET_VIEW` interface on arbitrary environment images.
 
-Only after this minimum viewfinder control is characterized should the project decide whether additional representations or operations are needed.
+Primary question: can Nano Banana Pro reliably treat the input image as a current viewfinder and execute requested CAMERA POSE / FOV / FRAME changes while preserving the same environment, without scene-specific textual description?
+
+Start with the minimum prompt above. Add complexity only to correct a concrete observed failure.
+
+Do not yet create:
+- ENVIRONMENT triptych;
+- mandatory generated ENVIRONMENT artifact;
+- scene-specific control vocabulary;
+- fixed reference-count rule;
+- permanent 3D pipeline;
+- separate physical nodes for camera subcontrols.
 
 ## Case precedence
 This file overrides historical MASTERs, TEMP builds, previous prompt candidates, old product truth manifests and deprecated runtime snapshots for current mutable case truth.
