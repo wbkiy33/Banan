@@ -1,7 +1,7 @@
 # SOURCE_REGISTRY
 
 **Status:** active source catalog  
-**Updated:** 2026-08-27
+**Updated:** 2026-08-28
 
 ## Source classes
 - `OM` — official Magnific current source
@@ -34,10 +34,10 @@ URL: https://www.magnific.com/ai/docs/nodes-and-connections
 Supports: typed dataflow; ordinary input normally one connection; some inputs including reference images accept multiple connections.  
 Boundary: generic workflow mechanics, not model-specific semantic weighting.
 
-### OM-003 — Image nodes / Image Generator
+### OM-003 — Image nodes / Image Generator + spatial edit primitives
 URL: https://www.magnific.com/ai/docs/image-nodes  
-Supports: Text Prompt + optional multiple Image References; prompt may come from Text/Assistant or generator card; model-dependent inspector controls including Seed where supported. References are visual guidance, not strict locks.  
-Boundary: listed generic controls are not proof that each is exposed for Nano Banana Pro in the user's current Space.
+Supports: Text Prompt + optional multiple Image References; prompt may come from Text/Assistant or generator card; model-dependent inspector controls including Seed where supported. References are visual guidance, not strict locks. Also documents Spaces `Expand Image` and `Change Camera Angle`: canvas extension, horizontal/vertical camera rotation, close-up/zoom, and multi-reference input for stronger extreme-angle results.  
+Boundary: Image Generator controls and spatial editor capabilities are distinct; listed generic/model-dependent controls are not proof that each is exposed inside Nano Banana Pro generation itself.
 
 ### OM-004 — Image models and modes
 URL: https://www.magnific.com/ai/docs/image-models-and-modes  
@@ -78,13 +78,25 @@ URL: https://www.magnific.com/blog/nano-banana-pro-use-cases/
 Supports: vendor recommendation on that surface to use no more than 3 image references for best results.  
 Boundary: recommendation != hard cap != Banan task optimum.
 
+### OM-011 — Magnific Change Camera
+URLs:
+- https://www.magnific.com/ai/change-camera
+- https://docs.magnific.com/api-reference/image-change-camera/overview
+Supports: AI viewpoint transformation by horizontal rotation, vertical tilt and zoom; Magnific explicitly positions it for products, architecture/interiors and scene perspective changes. Public/API controls include 360° horizontal rotation and reproducible seed.  
+Boundary: standalone/API ranges differ from Spaces `Change Camera Angle`; do not transfer numeric ranges or implementation claims between surfaces.
+
+### OM-012 — Magnific 3D Scenes
+URL: https://www.magnific.com/ai/docs/3d-scenes  
+Supports: reconstruct a navigable 3D environment from a user image; use real-world Google Street View as a location base; free camera movement, pan/rotate/zoom, FoV and aspect ratio control; persistent environment across captures; adding subjects/objects; additional references may improve weak single-image reconstructions. Street View people are automatically removed.  
+Boundary: `3D Scenes` is an adjacent Magnific tool, not Nano Banana Pro inside Spaces Image Generator. Reconstruction accuracy and apparel/identity fidelity are not guaranteed by these docs.
+
 ---
 
 # Official Google / DeepMind
 
 ### OG-001 — Gemini image generation guide
 URL: https://ai.google.dev/gemini-api/docs/image-generation  
-Supports: Nano Banana Pro / Gemini 3 Pro Image multimodal image generation/editing; multi-image composition; up to 14 total images at model/API level; category guidance includes object/character/style limits; garment+person composition example; critical-detail preservation guidance; image-generation Thinking.  
+Supports: Nano Banana Pro / Gemini 3 Pro Image multimodal image generation/editing; multi-image composition; up to 14 total images at model/API level; category guidance includes object/character/style limits; garment+person composition example; critical-detail preservation guidance; image-generation Thinking. Editing examples state that added/modified elements should integrate with original style, lighting and perspective.  
 Boundary: documentation contains a 5-vs-6 high-fidelity object-image ambiguity; API ordering/limits are not Spaces ordering/limits.
 
 ### OG-002 — Gemini 3 Pro Image model page
@@ -94,13 +106,13 @@ Boundary: capability positioning does not establish Banan fidelity rate or Space
 
 ### OG-003 — Nano Banana Pro prompting tips
 URL: https://blog.google/products-and-platforms/products/gemini/prompting-tips-nano-banana-pro/  
-Supports: subject/composition/action/location/style plus camera/lighting controls; explicit reference-role wording when uploaded images serve different intended functions.  
+Supports: subject/composition/action/location/style plus camera/lighting controls; explicit reference-role wording when uploaded images serve different intended functions; direct editing instructions and multi-image blending.  
 Boundary: does not establish Banan 4+3+1, one-role-one-image, mandatory role maps or a universal prompt length.
 
 ### OG-004 — Gemini Image prompt guide
 URL: https://deepmind.google/models/gemini-image/prompt-guide/  
-Supports: short prompts can work; greater detail can increase control; iterative refinement; multilingual/localized prompting examples/guidance.  
-Boundary: does not prove an optimal prompt language/length for Magnific Spaces or apparel.
+Supports: short prompts can work; greater detail can increase control; iterative refinement; multilingual/localized prompting; editing can create new images from different angles while retaining the same subject and setting and synthesize newly visible details.  
+Boundary: does not prove geometric correctness of unseen areas, optimal prompt language/length, or exact behavior inside Magnific Spaces.
 
 ### OG-005 — Image understanding / visual token budget
 URLs:
@@ -155,6 +167,34 @@ DOI: 10.1145/3680528.3687637
 Supports: useful garment texture/material information can also be recovered from in-the-wild clothing imagery.  
 Boundary: not Nano Banana Pro; counters universal claims that material always needs a separate macro reference.
 
+---
+
+# Adjacent environment / novel-view evidence
+
+### PR-006 — MultiDiff, CVPR 2024
+URL: https://openaccess.thecvf.com/content/CVPR2024/html/Muller_MultiDiff_Consistent_Novel_View_Synthesis_from_a_Single_Image_CVPR_2024_paper.html  
+Supports: single-image novel-view synthesis is explicitly highly ill-posed because unseen areas admit multiple plausible explanations; depth and joint multi-frame generation improve geometric/view consistency.  
+Boundary: different model/pipeline; does not establish Nano Banana Pro accuracy.
+
+### PR-007 — Look Outside the Room, CVPR 2022
+URL: https://openaccess.thecvf.com/content/CVPR2022/html/Ren_Look_Outside_the_Room_Synthesizing_a_Consistent_Long-Term_3D_Scene_CVPR_2022_paper.html  
+Supports: large camera motion from one scene image is harder than small novel-view changes and requires explicit cross-view consistency mechanisms.  
+Boundary: adjacent research only.
+
+### PR-008 — Wonderland, CVPR 2025
+URL: https://openaccess.thecvf.com/content/CVPR2025/html/Liang_Wonderland_Navigating_3D_Scenes_from_a_Single_Image_CVPR_2025_paper.html  
+Supports: wide-scope navigation from a single arbitrary image remains challenging; explicit multi-view/3D reconstruction is used to improve navigability and consistency.  
+Boundary: different architecture from Magnific/Nano Banana.
+
+### PR-009 — SAP3D, CVPR 2024
+URL: https://openaccess.thecvf.com/content/CVPR2024/html/Han_The_More_You_See_in_2D_the_More_You_Perceive_CVPR_2024_paper.html  
+Supports: additional 2D views can improve instance-specific 3D understanding/reconstruction compared with a single image.  
+Boundary: object-focused research and different architecture; supports information-value principle, not a fixed environment reference count.
+
+---
+
+# Professional / standards
+
 ### PS-001 — GS1 Product Image Specification
 URL: https://ref.gs1.org/standards/product-image-specification/  
 Supports: multiple facings/states including worn are legitimate product-information views.  
@@ -173,16 +213,20 @@ Boundary: professional capture guidance, not Nano Banana Pro causal evidence.
 - `NANO_BANANA_PRO_APPAREL_SKU_FIDELITY_20260826.md`
 - `PRODUCT_MINIMUM_REPRESENTATION_AND_SPEC_INTERFACE_20260827.md`
 - `ALTERNATIVE_NODE_SCHEMES_AUDIT_20260827.md`
+- `ENVIRONMENT_SPATIAL_CONTROL_20260828.md`
 
 ## Current evidence needs
 These are questions to characterize, not automatic blockers:
 - exact current Nano Banana Pro Spaces feature tags/reference maximum/settings, including Seed availability;
 - direct physical Reference vs image `@mention` propagation;
 - stable ordering/serialization of multiple Spaces references;
-- marginal value of additional same-PRODUCT visual evidence;
-- when per-image role/local precedence adds measurable benefit over joint same-authority evidence;
-- minimal vs enriched `PRODUCT_SPEC` (`EXP-20260827-010`);
-- final minimum sufficient PRODUCT physical representation;
-- downstream PRODUCT + CHARACTER synthesis fidelity and sequential degradation behavior.
+- actual fidelity of one-pass BODY + PRODUCT/outfit transfer;
+- minimum-sufficient ENVIRONMENT representation;
+- single- vs multi-view value for preserving one location under camera change;
+- distinction in exact stack between canvas expansion, FoV/zoom, camera rotation and true camera translation;
+- fidelity/consistency of Spaces Change Camera for architecture/interiors;
+- usefulness of Magnific 3D Scenes as a spatial scaffold versus direct reference-native Nano Banana synthesis;
+- final integration quality for ENVIRONMENT + accepted dressed person/face without “cutout” appearance;
+- conditions/repeatability of sequential degradation.
 
-Current mutable SKU truth comes only from the active case, not from this registry.
+Current mutable case truth comes only from the active case, not from this registry.
