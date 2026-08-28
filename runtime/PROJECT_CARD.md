@@ -1,6 +1,6 @@
 # PROJECT_CARD — CURRENT STATE
 
-**Updated:** 2026-08-27  
+**Updated:** 2026-08-28  
 **Status:** rebuild runtime; compact current-state owner
 
 ## Scope
@@ -57,6 +57,8 @@ For current Banan fashion preparation:
 - PRODUCT may use one or more triptych artifacts, but additional artifacts require split-gate justification.
 
 Triptych packaging is an accepted project requirement, not a universal claim about Nano Banana Pro optimality.
+
+**No ENVIRONMENT triptych or generated canonical ENVIRONMENT artifact is currently required.** ENVIRONMENT physical representation is an open research question and must be designed from spatial-control evidence rather than copied from CHARACTER/PRODUCT.
 
 ## CHARACTER — accepted
 One semantic CHARACTER authority:
@@ -140,6 +142,42 @@ The first minimum-sufficient runtime baseline for `BODY + FASHION_PRODUCT + TOP_
 
 This is acceptance of the contour/runtime baseline, not acceptance of a generated artifact and not evidence that the prompt is optimal.
 
+## ENVIRONMENT / SPATIAL CONTROL — active research frontier
+ENVIRONMENT is now the user-selected current workstream.
+
+Treat it as a **distinct spatial-control contour**, not as a CHARACTER/PRODUCT packaging variant.
+
+Current objective:
+- accept a physical space in arbitrary image form;
+- optionally clean people/transient objects;
+- learn the minimum-sufficient way to preserve and control the same environment;
+- support expansion/outpainting, reframing, distance/FoV changes, camera rotation, camera translation/navigation and unseen-area reveal where achievable;
+- ultimately place the accepted dressed person/face into the environment with correct scale, perspective, contact, occlusion, lighting and shadows rather than a cutout/composite appearance.
+
+Critical boundary:
+- source images = factual visual evidence;
+- ENVIRONMENT truth = persistent location/architecture/material/spatial relationships;
+- generated clean plates/outpaints/novel views/3D reconstructions = derived working representations unless separately validated;
+- current camera projection remains CAMERA/COMPOSITION, not ENVIRONMENT truth.
+
+Do **not** predeclare:
+- a triptych;
+- one canonical generated environment image;
+- fixed reference count;
+- mandatory labels/roles for every location image;
+- a 3D pipeline.
+
+First research synthesis and experiment map:
+- `03_RESEARCH/ENVIRONMENT_SPATIAL_CONTROL_20260828.md`.
+
+High-value current external findings:
+- Magnific Spaces `Expand Image` provides direct canvas outpainting;
+- Magnific Spaces `Change Camera Angle` provides explicit horizontal/vertical viewpoint changes and multi-reference support;
+- adjacent Magnific `3D Scenes` reconstructs a navigable environment from images/Street View with free camera position/FoV/zoom and is a candidate **spatial scaffold**, not yet an accepted Banan runtime component;
+- single-image large-viewpoint novel-view synthesis is underconstrained in the research literature, so multi-view evidence may carry real nonredundant spatial truth.
+
+Next useful validation should use a real location with multiple overlapping photos and hold out one or more true views as ground truth, allowing 1-vs-2-vs-3 reference and 2D-vs-Change-Camera-vs-3D-scaffold comparisons without relying on aesthetics alone.
+
 ## Prompt language
 No English-by-default rule exists. Use the language that communicates the task most precisely. Keep language fixed when it is not the experimental variable. Accepted historical prompts may remain in their tested language without creating a language rule.
 
@@ -151,17 +189,23 @@ Accepted preparation/system inputs:
 - `DRESSED_BODY_FIT` contour architecture and first-run runtime baseline.
 
 Not yet accepted:
-- actual generated `DRESSED_BODY_FIT` artifact.
+- actual generated `DRESSED_BODY_FIT` artifact;
+- ENVIRONMENT physical preparation/control contract.
 
-Next production work follows the user's next selected task. If this contour is executed, evaluate the resulting artifact before promoting it to accepted visual truth. Do not reopen accepted FACE/BODY/PRODUCT/DRESSED_BODY_FIT architecture without a concrete failure or changed requirement.
+**Current active work:** ENVIRONMENT spatial-control research and minimal-effort experiment design. Do not reopen accepted FACE/BODY/PRODUCT/DRESSED_BODY_FIT architecture unless a concrete failure or changed requirement makes it necessary.
 
 ## Highest-priority remaining unknowns
+- minimum-sufficient ENVIRONMENT representation;
+- single vs multiple location-image value for preserving one physical place;
+- actual distinction/quality in current stack for Expand vs FoV/zoom vs camera rotation vs camera translation;
+- fidelity/consistency of Spaces Change Camera on real locations;
+- value of adjacent Magnific 3D Scenes as a spatial scaffold versus direct Nano Banana synthesis;
+- final subject integration topology that preserves PRODUCT/body/face while physically embedding the person into the selected environment view;
 - actual fidelity of one-pass BODY + FASHION_PRODUCT transfer;
 - whether direct supporting top/footwear references are sufficient in the current case;
 - exact current Spaces Nano Banana Pro reference budget/settings and model-specific Seed availability;
 - direct Image Reference vs nested/resolved Text propagation;
 - Group multi-image output semantics;
-- ENVIRONMENT preparation contract;
 - SERIES STYLE preparation contract;
 - useful final-shot runtime prompt detail;
 - matched validation of SCHEME-002;
