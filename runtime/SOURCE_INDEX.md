@@ -1,6 +1,6 @@
 # SOURCE_INDEX — ROUTER
 
-**Updated:** 2026-08-28  
+**Updated:** 2026-08-29  
 **Role:** routing table only. This file does not own current state, case truth, experiment backlog or prompt history.
 
 ## Startup
@@ -32,14 +32,26 @@ For full-body garment-on-body / outfit-fit preparation specifically:
 
 This contour is a derived preparation stage, not a new persistent authority. Route FACE/IDENTITY only when the actual task requires face identity; do not add the full CHARACTER package automatically to BODY/fit work.
 
-For current ENVIRONMENT / spatial-control research specifically:
-- `03_RESEARCH/ENVIRONMENT_GOOGLE_CONTROL_BASELINE_20260828.md` — current evidence-backed Google-native starting baseline + explicit UNKNOWNs;
+## ENVIRONMENT / spatial control
+For current environment navigation/control provenance:
+- `03_RESEARCH/ENVIRONMENT_GOOGLE_CONTROL_BASELINE_20260828.md` — Google-native evidence baseline + explicit UNKNOWNs;
 - `03_RESEARCH/ENVIRONMENT_SPATIAL_CONTROL_20260828.md` — broader spatial-control research / experiment design;
 - `03_RESEARCH/SOURCE_REGISTRY.md` — source boundaries/current official evidence.
 
+Current case treats ENVIRONMENT/SPACE CONTROL as the accepted working baseline upstream of subject integration. Read `cases/FASHION_CASE_001/CASE.md` for that current requirement.
+
 `06_PATTERNS/active/ENVIRONMENT_VIEW_CONTROL_V0_1.md` is suspended and must not be used as a current production contract unless explicitly reopened as an experimental variant.
 
-ENVIRONMENT physical representation is not accepted yet. Do not infer a triptych, generated canonical environment image, fixed reference count, pseudo-machine camera DSL or permanent 3D pipeline from CHARACTER/PRODUCT preparation.
+Do not infer an ENVIRONMENT triptych, fixed reference count, pseudo-machine camera DSL or permanent 3D pipeline from CHARACTER/PRODUCT preparation.
+
+## SUBJECT / CHARACTER integration into environment
+For the current subject-to-space integration question:
+- `03_RESEARCH/SUBJECT_ENVIRONMENT_INTEGRATION_20260829.md` — current domain model, external evidence boundaries, direct-placement vs replacement hypotheses and minimum contour candidate;
+- `cases/FASHION_CASE_001/CASE.md` — current mutable case requirements;
+- `06_PATTERNS/active/FASHION_CONTROL_ARCHITECTURE_V0_2.md` — persistent vs shot-state authority boundaries;
+- `06_PATTERNS/active/FASHION_DRESSED_BODY_FIT_PREPARATION.md` — status and authority of `DRESSED_BODY_FIT`.
+
+Do not instantiate a permanent `SUBJECT_CONTRACT` / `SUBJECT_CONTROL` or extra SCALE/CONTACT/OCCLUSION nodes until evidence/current acceptance justifies them.
 
 Root-level/historical/TEMP/older MASTER files are cold unless the active index explicitly selects one.
 
