@@ -1,7 +1,7 @@
 # FASHION_CASE_001 — CURRENT CASE STATE
 
 **Status:** ACTIVE  
-**Updated:** 2026-08-28  
+**Updated:** 2026-08-29  
 **Role:** sole owner of mutable case-specific production truth.
 
 ## Objective and priority
@@ -23,6 +23,9 @@ Current preparation contracts:
 - `06_PATTERNS/active/PERSISTENT_AUTHORITY_ARTIFACT_PREPARATION.md`;
 - `06_PATTERNS/active/FASHION_PRODUCT_TRIPTYCH_PREPARATION.md`;
 - `06_PATTERNS/active/FASHION_DRESSED_BODY_FIT_PREPARATION.md`.
+
+Current subject/environment integration research:
+- `03_RESEARCH/SUBJECT_ENVIRONMENT_INTEGRATION_20260829.md`.
 
 Controlling decisions:
 - `DEC-20260827-013` — CHARACTER package;
@@ -139,134 +142,114 @@ First minimum-sufficient runtime baseline is accepted for production testing and
 
 ---
 
-# CURRENT USER-SELECTED WORKSTREAM — ENVIRONMENT / VIEWFINDER CONTROL
+# ENVIRONMENT / SPACE CONTROL — ACCEPTED CURRENT BASELINE
 
 ## Status
-Fresh research and controlled production testing. **No physical ENVIRONMENT preparation contract is accepted yet.**
+Accepted as the current working production baseline for this case. Acceptance means the contour is used as current baseline; it does not claim deterministic geometry recovery or universal optimality.
 
-Research/provenance:
-- `03_RESEARCH/ENVIRONMENT_SPATIAL_CONTROL_20260828.md`.
+The environment is treated as one continuous generative world.
 
-## Domain requirement
-ENVIRONMENT is a unique spatial-control contour. The input may contain any physical environment; the control method must not depend on scene-specific object names, architecture, landmarks or hand-authored descriptions.
+The incoming/accepted view is visual truth for the already established visible part of that world. The operator describes a requested new view in ordinary natural language. A stable space-control contract interprets the request as virtual-camera work inside the same space, preserves the established world, and permits plausible completion of previously unseen space only as required by the new view.
 
-Treat the incoming image as the **current camera view / current viewfinder** of one coherent physical environment.
+The objective is a photographically and spatially coherent photorealistic result. The objective is not factual recovery of an unknown real-world location beyond the supplied evidence.
 
-The first objective is to determine the minimum scene-agnostic interface that lets the operator request another view of the same environment with maximum controllability and minimum prompt/input complexity.
+For subject integration, first obtain/select the exact environment `TARGET_VIEW`; do not reopen environment control unless a concrete subject-integration failure proves a missing requirement.
 
-Do not copy CHARACTER/PRODUCT triptych topology into this contour.
+---
 
-## Minimum operational representation
-Current first hypothesis uses only:
+# CURRENT USER-SELECTED WORKSTREAM — SUBJECT / CHARACTER INTEGRATION INTO ENVIRONMENT
 
-1. **SOURCE_VIEW** — one incoming image connected as visual Reference; it is the current viewfinder and authoritative evidence for everything visibly present.
-2. **VIEW_CONTROL** — one Text/Prompt instruction defining the requested change of view and preservation invariant.
-3. **TARGET_VIEW** — generated output image.
+## Objective
+Place the prepared dressed person into the selected environment view so the output reads as one real photograph of a person physically occupying the scene rather than an insert, collage or approximate likeness transfer.
 
-Physical topology:
+Primary problem:
+- unambiguous physical stature/scale relative to the world;
+- correct world position/depth;
+- perspective projection and projected size under the fixed scene camera;
+- support/contact with the floor or other surface;
+- correct foreground/subject/background occlusion;
+- scene-consistent illumination and shadows;
+- preservation of CHARACTER + PRODUCT truth.
 
-`SOURCE_VIEW + VIEW_CONTROL -> TARGET_VIEW`
+## Current research owner
+- `03_RESEARCH/SUBJECT_ENVIRONMENT_INTEGRATION_20260829.md`.
 
-Do not create separate nodes for translation, rotation, FoV, frame or scene description unless evidence later shows a concrete control benefit.
+## Minimum subject-to-space domain model — current candidate
+For an already selected `TARGET_VIEW`, do not treat projected image size, contact, occlusion and lighting as separate equal-priority controls by default.
 
-## Minimum viewfinder control model
-The requested target view is fully described, at the current level, by three control groups:
+Independent subject information currently identified:
+1. **physical subject scale/stature** — real-world size invariant; not pixel occupancy;
+2. **pose/action/orientation** — body configuration, facing and support state;
+3. **world placement/support location** — the physical place/depth in the depicted scene on which the posed person is located.
 
-### 1. CAMERA POSE
-Position + orientation relative to SOURCE_VIEW.
+The selected `TARGET_VIEW` already supplies the current camera/projection and environment context.
 
-Position changes:
-- left / right;
-- up / down;
-- forward / backward.
+Therefore the following are expected derived consequences of `TARGET_VIEW + stature + pose + world placement`:
+- projected person size;
+- perspective/foreshortening;
+- foot projection/contact;
+- occlusion ordering implied by scene geometry;
+- contact/cast shadows;
+- subject relighting consistent with the scene.
 
-Orientation changes:
-- yaw left / right;
-- pitch up / down;
-- roll clockwise / counter-clockwise.
+Add an independent control for one of those consequences only after a concrete ambiguity/failure shows that the generator cannot derive it reliably enough.
 
-### 2. FIELD OF VIEW
-- unchanged;
-- wider;
-- narrower.
+## Important scale limitation
+A full-body triptych establishes body morphology/proportions visually but does not by itself metrically prove absolute physical height.
 
-Keep this concept distinct from moving the camera forward/backward.
+If exact stature is a production requirement, a verified height value is missing semantic information. It may be added to existing CHARACTER/body truth without creating a new permanent visual layer.
 
-### 3. OUTPUT FRAME
-- aspect ratio/orientation;
-- optional crop/reframe after projection.
+Do not claim centimetre-accurate world placement from an arbitrary scene image unless exact-stack evidence establishes the required calibration/control.
 
-Operationally, `CAMERA POSE + FOV + FRAME` is one target-view specification, not three required physical blocks.
+## CHARACTER / dressed-body architecture status
+Existing persistent CHARACTER remains accepted and is not replaced:
 
-## Generic preservation invariant
-The VIEW_CONTROL prompt must be scene-agnostic and preserve the same environment without enumerating what the image contains.
+`CHARACTER_FACE_ANCHOR + CHARACTER_BODY_ANCHOR + CHARACTER_IDENTITY`
 
-Current minimum baseline wording:
+Current downstream hypothesis:
+- an accepted `DRESSED_BODY_FIT` may be the most efficient primary full-body embodiment reference for final scene insertion because it already carries body morphology + actual dressed silhouette + garment-on-body fit/volume/drape;
+- `CHARACTER_FACE_ANCHOR` remains the strong face/head authority when face identity is gating;
+- `FASHION_PRODUCT` remains canonical SKU truth and is added to the final integration input set only when direct PRODUCT reinforcement materially improves fidelity or the dressed-body artifact is insufficient;
+- `CHARACTER_BODY_ANCHOR` is not automatically duplicated into final synthesis when an accepted `DRESSED_BODY_FIT` already carries its required body truth.
 
-```text
-Используй входящее изображение как текущий вид камеры одного физически связного пространства.
+This is a research hypothesis/task-optimized representation, not a change to persistent CHARACTER authority.
 
-Создай новый вид этого же пространства из указанной целевой конфигурации камеры.
+## PRODUCT multiplicity requirement
+PRODUCT remains one semantic authority even when one SKU requires a variable physical set of references/prepared artifacts/text evidence.
 
-Сохрани всё, что входящее изображение визуально устанавливает о самом пространстве: его идентичность, геометрию, материалы, масштаб и пространственные отношения. Не заменяй и не переосмысливай пространство как другое похожее место.
+Do not create permanent `PRODUCT_1`, `PRODUCT_2`, etc. semantic layers merely to match physical reference count. Multiple selected PRODUCT artifacts jointly describe the same PRODUCT authority unless a real split-gate reason exists.
 
-Если новая конфигурация камеры открывает области, которых не видно во входящем изображении, восстанови только необходимое продолжение пространства максимально согласованно с доступными визуальными данными.
+## Direct placement vs replace-existing-person
+`DIRECT PLACEMENT` is the first test path.
 
-TARGET VIEW:
-[оператор указывает только требуемое изменение CAMERA POSE / FOV / FRAME]
-```
+`REPLACE EXISTING PERSON` remains a separate hypothesis, not an accepted solution.
 
-This baseline is a production hypothesis, not yet an accepted optimal prompt.
+Replacement may help because the source person already supplies projected scale, depth, support, pose and occlusion scaffold. Replacement may also hurt because the source person's morphology, silhouette, clothing and pose details compete with current CHARACTER/PRODUCT truth.
 
-## Operator rule
-For each run, the operator changes only `TARGET VIEW` unless a concrete failure requires additional clarification.
+Test replacement only if direct placement reveals a concrete geometry/grounding problem, or when a suitable source person already closely matches the intended pose/physical footprint.
 
-Examples of valid scene-agnostic target instructions:
-- move the camera backward; keep orientation, camera height and FoV unchanged;
-- move the camera left; keep orientation and FoV unchanged;
-- keep camera position fixed; yaw 30 degrees right; keep FoV unchanged;
-- keep camera pose fixed; make FoV wider;
-- move camera slightly backward and left, yaw slightly right, keep pitch/roll unchanged, use a slightly wider FoV, output portrait 4:5.
+## Candidate minimum physical contour
+For identity-sensitive final fashion photography:
 
-Do not mention scene contents merely to make the prompt longer or more specific. Add scene-specific disambiguation only after an observed failure shows that the visual reference alone is insufficient.
+`TARGET_VIEW + DRESSED_BODY_FIT + CHARACTER_FACE_ANCHOR (+ selected PRODUCT evidence only when needed) + one narrow placement/pose instruction -> FINAL_PHOTO`
 
-## Calibration boundary
-An arbitrary single image does not establish absolute world coordinates, metric camera position or the original focal length.
+Exact current Spaces Nano Banana Pro reference budget/ordering remains `UNKNOWN` until verified on the exact surface; do not transfer API limits automatically.
 
-Therefore:
-- do not invent metres or exact camera coordinates without a scale/calibration source;
-- rotation angles may be tested explicitly because they have an interpretable relative meaning;
-- translation and FoV should initially be expressed as relative changes unless the available evidence supports stronger calibration;
-- if future production requires metric navigation, that becomes a separate representation/evidence problem.
+## Next test
+Test direct placement first with one fixed `TARGET_VIEW` and fixed subject references/model/settings.
 
-## Evidence boundary
-A single 2D view contains factual evidence only for what is actually visible. New camera views may expose previously hidden/out-of-frame geometry that the model must infer.
+Vary only requested world placement/depth while holding pose constant.
 
 Evaluate separately:
-1. **view-control fidelity** — whether the requested camera pose/FoV/frame change was executed rather than conflated with another operation;
-2. **environment fidelity** — whether established visible truth was preserved and newly inferred content remained coherent.
+1. scale/perspective consistency;
+2. support/contact;
+3. occlusion;
+4. body/face fidelity;
+5. PRODUCT/SKU fidelity;
+6. lighting/shadows;
+7. photographic realism.
 
-A plausible inferred continuation is not automatically promoted to factual ENVIRONMENT truth.
-
-## 3D Scenes
-Magnific 3D Scenes is **excluded from the current active test path** because initial user testing produced poor results.
-
-Keep it only as research/provenance. Do not propose it as the current solution unless the user explicitly reopens that branch.
-
-## Current work frontier
-Test the universal `SOURCE_VIEW + VIEW_CONTROL -> TARGET_VIEW` interface on arbitrary environment images.
-
-Primary question: can Nano Banana Pro reliably treat the input image as a current viewfinder and execute requested CAMERA POSE / FOV / FRAME changes while preserving the same environment, without scene-specific textual description?
-
-Start with the minimum prompt above. Add complexity only to correct a concrete observed failure.
-
-Do not yet create:
-- ENVIRONMENT triptych;
-- mandatory generated ENVIRONMENT artifact;
-- scene-specific control vocabulary;
-- fixed reference-count rule;
-- permanent 3D pipeline;
-- separate physical nodes for camera subcontrols.
+Only after a specific failure should the runtime representation gain another control or replacement-person branch.
 
 ## Case precedence
 This file overrides historical MASTERs, TEMP builds, previous prompt candidates, old product truth manifests and deprecated runtime snapshots for current mutable case truth.
