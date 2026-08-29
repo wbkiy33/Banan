@@ -1,6 +1,6 @@
 # PROGRESS
 
-**Last updated:** 2026-08-27
+**Last updated:** 2026-08-29
 
 ## Current phase
 `P2 — Empirical intake` — **IN PROGRESS**.
@@ -36,7 +36,7 @@ Canonical ownership:
 - active reusable candidates -> `06_PATTERNS/active/`.
 
 ## P2 production progress
-Current case has accepted preparation inputs and has moved into garment-on-body fit preparation.
+Current case has accepted CHARACTER and current PRODUCT preparation inputs, an accepted `DRESSED_BODY_FIT` preparation contour/runtime baseline, and an accepted working ENVIRONMENT / SPACE CONTROL baseline.
 
 ### CHARACTER
 - `CHARACTER_FACE_ANCHOR` — accepted portrait triptych;
@@ -53,6 +53,8 @@ Current trousers:
 - one accepted `FASHION_PRODUCT` triptych;
 - FRONT / 3/4 / SIDE;
 - `@FASHION_PRODUCT` accepted for downstream work.
+
+PRODUCT remains one semantic authority even if later SKUs require a variable physical set of references/artifacts.
 
 ### DRESSED BODY / FIT
 Accepted current production contour:
@@ -72,9 +74,28 @@ Canonical reusable contract:
 
 Current first-run minimum-sufficient runtime baseline is **ACCEPTED FOR CURRENT PRODUCTION TESTING** and stored in `cases/FASHION_CASE_001/CASE.md`.
 
-The contour/runtime acceptance is not acceptance of a generated artifact and is not evidence that the runtime is optimal. The first generated `DRESSED_BODY_FIT` must pass output QC before becoming accepted visual truth.
+The contour/runtime acceptance is not acceptance of a generated artifact and is not evidence that the runtime is optimal.
 
-Repeated sequential-regeneration degradation is captured qualitatively in `OBS-20260827-016`; exact mechanism/repeatability remains evidence work, not a universal model claim.
+### ENVIRONMENT / SPACE CONTROL
+The current case now treats the established natural-language continuous-world SPACE CONTROL approach as the accepted working baseline upstream of subject integration.
+
+Acceptance is operational for the current case; it does not claim deterministic hidden-geometry reconstruction or universal optimality.
+
+### SUBJECT / CHARACTER INTEGRATION INTO ENVIRONMENT
+Current selected frontier:
+- start from one already selected final environment `TARGET_VIEW`;
+- determine the minimum subject information needed for physical presence;
+- preserve CHARACTER + PRODUCT while solving world scale, placement/depth, pose, contact, occlusion and scene-consistent illumination;
+- test direct placement before adopting replace-existing-person as a scaffold.
+
+Current research synthesis:
+- `03_RESEARCH/SUBJECT_ENVIRONMENT_INTEGRATION_20260829.md`.
+
+Current candidate domain model for fixed `TARGET_VIEW` identifies physical stature, pose/orientation and world placement/support location as independent subject information; projected image size, perspective, contact, occlusion and relighting/shadows are expected derived consequences until evidence shows a need for additional controls.
+
+This is not yet an accepted reusable subject-integration contract.
+
+Repeated sequential-regeneration degradation remains captured qualitatively in `OBS-20260827-016`; exact mechanism/repeatability remains evidence work, not a universal model claim.
 
 The first unlabeled PRODUCT run remains qualitative evidence (`OBS-20260827-015`); current PRODUCT acceptance also reflects an explicit production requirement/decision and is not mislabeled as a universal model result.
 
@@ -83,8 +104,9 @@ The first unlabeled PRODUCT run remains qualitative evidence (`OBS-20260827-015`
 ## P2 gate remains open
 Current production may proceed while P2 remains open. Later evidence may still include:
 - actual success/failure of one-pass BODY + PRODUCT + supporting outfit transfer;
-- concrete sequential degradation chains/counterexamples;
-- final synthesis behavior when FACE/FIT/ENVIRONMENT/STYLE are later combined;
+- direct subject-placement fidelity for scale/depth/contact/occlusion in the exact stack;
+- whether `DRESSED_BODY_FIT + FACE` is sufficient for final integration or PRODUCT reinforcement is needed;
+- direct placement versus replacement-person comparison after a concrete geometry failure;
 - reference behavior needed to interpret consequential failures;
 - current surface evidence where the specific task depends on it.
 
@@ -96,4 +118,4 @@ Do not delay useful production merely to complete phase bureaucracy.
 Do not duplicate mutable case details here.
 
 ## Execution order
-CHARACTER and current trousers PRODUCT preparation are accepted. `DRESSED_BODY_FIT` contour architecture and first-run runtime baseline are accepted for current production testing. Proceed with the user's next selected task; if this contour is executed, judge the generated artifact before accepting it as visual truth. Do not reopen completed FACE/BODY/PRODUCT/DRESSED_BODY_FIT architecture without a concrete failure, changed requirement or backlog resumption.
+Proceed with SUBJECT / CHARACTER integration into the already selected environment view. Start from the minimum physical subject model and direct placement. Do not reopen accepted FACE/BODY/PRODUCT/ENVIRONMENT architecture or create permanent SUBJECT sublayers without a concrete failure, changed requirement or evidence-backed control benefit.
