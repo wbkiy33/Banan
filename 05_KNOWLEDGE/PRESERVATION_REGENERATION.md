@@ -1,19 +1,20 @@
 # PRESERVATION_REGENERATION
 
-**Status:** unresolved
+**Status:** candidate knowledge domain; not promoted
 
-Known bootstrap fact: the user has reported repeated practical degradation across sequential generative work, described as increasing plastic/dirty synthetic appearance. This observation still requires formal intake in P2.
+Repeated degradation across sequential generative work has been captured as production evidence in:
+- `02_EMPIRICAL/OBS-20260827-016_SEQUENTIAL_REGENERATION_DEGRADATION.md`.
 
-Do not yet assert a cause.
+The observation supports avoiding unnecessary repeated reconstruction in current workflows, but it does **not** establish one universal causal mechanism.
 
-Candidate variables:
+Open variables include:
 - repeated resynthesis;
-- intermediate compression/resolution;
+- intermediate resolution/compression;
 - accumulated semantic drift;
 - reference hierarchy changes;
 - texture/skin/fabric reinterpretation;
 - lighting remapping;
 - edit surface vs fresh generation;
-- linear chain vs branch from trusted anchor.
+- linear chain vs sibling branches from a trusted anchor.
 
-Priority candidate experiment: compare linear A→B→C→D editing against multiple sibling generations from the same trusted anchor.
+A controlled matched comparison remains appropriate before any general causal rule is promoted.
