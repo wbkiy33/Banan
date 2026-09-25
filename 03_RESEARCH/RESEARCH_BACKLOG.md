@@ -1,91 +1,67 @@
 # RESEARCH_BACKLOG
 
-**Status:** open research questions only; this file does not own current architecture, phase or case truth.
+**Status:** open questions only
+**Updated:** 2026-09-26
 
-Current state comes from `runtime/PROJECT_CARD.md` + current `CASE.md`. Unknowns below are not blanket blockers.
+This file does not own current architecture, case truth or production acceptance. Resolve those through `runtime/PROJECT_CARD.md`, the applicable `CASE.md`, and active reusable contracts.
 
 ## RQ-000 — Exact Magnific Spaces binding/surface semantics
-Open exact-surface questions:
-- Text `@mention` delete/recreate/copy/Page/Space/duplication behavior;
-- rich Text serialization into Image Generator Prompt;
-- image-node `@mention` vs physical `Reference` equivalence;
-- multiple physical Reference ordering/serialization;
-- exact current Nano Banana Pro `Reference Images` maximum and inspector controls;
-- Nano Banana Pro-specific Seed availability in the user's current Spaces inspector.
-
-Characterize only when material to a production decision.
+Characterize only when material:
+- image `@mention` vs physical Reference propagation;
+- multi-reference ordering/serialization;
+- exact current Nano Banana Pro reference limit/feature controls in Spaces;
+- Seed availability for the exact current model/surface;
+- copy/duplicate/Page/Space behavior where it affects binding.
 
 ## RQ-001 — Cross-surface discipline
-Continue distinguishing Magnific Spaces, standalone Magnific Image Generator, Magnific API and Google/Gemini API/model guidance. Technical cap, vendor recommendation and task-specific optimum are different claims.
+Keep Magnific Spaces, standalone Magnific, Magnific API and Google/Gemini API/model facts separate. Technical cap, recommendation and task-specific optimum are different claims.
 
-## RQ-002 — Reference semantics / physical representation
-Current accepted packaging under `DEC-20260827-015`:
-- CHARACTER visual artifacts are triptychs;
-- PRODUCT visual artifacts are triptychs;
-- current trousers use one accepted `FASHION_PRODUCT` = FRONT / 3/4 / SIDE.
+## RQ-002 — Reference allocation
+Open questions:
+- when joint unlabeled same-authority images are sufficient;
+- when ambiguity/conflict requires role/precedence mapping;
+- when another prepared PRODUCT artifact adds nonredundant information;
+- reference ordering effects in exact Spaces.
 
-Open evidence questions are now narrower:
-- when multiple same-authority images work well as joint unlabeled evidence;
-- when ambiguity/conflict/local precedence requires per-image role mapping;
-- when PRODUCT needs an **additional triptych artifact** for another nonredundant information scale;
-- separate images vs composite only when reference-budget/packaging pressure makes it material;
-- reference order and mention-vs-Reference mechanics in exact Spaces.
+Do not infer physical reference count from semantic decomposition.
 
-Triptych packaging is a project requirement, not a research hypothesis here. Do not reopen it without a new architecture decision.
+## RQ-003 — Runtime prompt detail
+`OBS-20260909-017` supports a bounded short-first PRODUCT runtime default for straightforward cases.
 
-## RQ-003 — Runtime prompt / PRODUCT_SPEC detail
-Current PRODUCT interface is accepted:
-
-`visual evidence + PRODUCT_SPEC -> PRODUCT_BUILD -> FASHION_PRODUCT`
-
-Optional/deferred evidence question:
-Does an enriched `PRODUCT_SPEC` add measurable SKU fidelity over a minimal category-only spec under matched conditions?
-
-Plan:
-- `04_EXPERIMENTS/EXP-20260827-010_PRODUCT_SPEC_COMPLEMENT_TEST.md`.
-
-This is not a production prerequisite.
-
-Later optional questions:
-- MINIMAL vs BOUNDED vs FULL CONTRACT runtime detail;
+Still open:
+- MINIMAL vs BOUNDED vs FULL CONTRACT under matched conditions;
 - targeted failure correction vs exhaustive invariant serialization;
-- Russian vs English under a separate matched language test.
+- language effects under a separate matched test.
+
+Do not infer that shorter prompts are universally superior.
 
 ## RQ-004 — Sequential degradation
-What degrades across repeated resynthesis/editing, under which stack/settings/source conditions, and when is returning to original/trusted truth preferable?
+Under which exact conditions does repeated resynthesis degrade useful truth, and when is returning to an original/trusted anchor preferable?
 
-## RQ-005 — Trusted anchors / branching
-When does a prepared/generated winner become trustworthy enough downstream, and when should downstream retain original truth sources?
+## RQ-005 — Trusted generated anchors
+When is a prepared/generated artifact reliable enough to carry downstream truth, and when should original sources remain connected?
 
-Current CHARACTER and trousers `FASHION_PRODUCT` are accepted for production use, but broader transfer behavior remains evidence territory.
-
-## RQ-006 — Apparel SKU fidelity
-Current accepted preparation architecture:
-- all relevant PRODUCT images may be used jointly;
-- one `PRODUCT_SPEC` text authority;
-- one `PRODUCT_BUILD` execution contract;
-- visual PRODUCT artifact(s) are triptychs;
-- current trousers use one accepted triptych;
-- extra PRODUCT triptychs require nonredundant information/QC justification.
-
+## RQ-006 — Apparel SKU fidelity across evidence classes
 Open questions:
-- which SKU types require more than one PRODUCT triptych;
-- which information scale triggers an additional artifact;
-- how much textual SKU detail adds real value once visual truth is strong;
+- simple/fully visible garments vs layered/partially occluded garments;
+- which SKU types need more visual coverage;
+- hidden construction reconstruction limits;
 - downstream SKU survival under pose/camera/environment changes.
 
-## RQ-007 — Photography continuity
-How should ENVIRONMENT and SERIES STYLE be prepared and how much shot/runtime detail is required while preserving accepted CHARACTER + PRODUCT truth?
+`OBS-20260909-001` is a bounded layered-garment extraction warning, not a universal impossibility claim.
 
-## RQ-008 — Downstream validation
-Use accepted `@FASHION_CHARACTER` + `@FASHION_PRODUCT` in downstream production and record concrete success/failure for:
-- SKU preservation;
-- person identity/body;
-- pose/camera/lighting control;
-- environment/series continuity;
-- unnecessary prompt/reference expansion.
+## RQ-007 — Photographic continuity
+Determine how ENVIRONMENT, SERIES STYLE and shot state should combine across a genuinely varied fashion shoot without sacrificing PRODUCT/CHARACTER truth.
+
+## RQ-008 — Final subject/environment integration
+Validate:
+- scale/depth/support/contact;
+- occlusion;
+- face/body/product preservation;
+- scene-consistent lighting/shadows;
+- direct placement vs replacement-person only when geometry failure justifies the comparison.
 
 ## Research discipline
-Every item must end as supported fact, USER_OBSERVATION/EXPERIMENT_RESULT, candidate/hypothesis, UNKNOWN, or promoted rule through the normal gate.
+Every question must end as supported fact, USER_OBSERVATION/EXPERIMENT_RESULT, bounded hypothesis, UNKNOWN, or promoted rule through the normal gate.
 
-Experiment plan ≠ result. Current case truth remains in `CASE.md`. Research does not create parallel current architecture.
+Experiment PLAN is never RESULT. Research does not create parallel current state.
