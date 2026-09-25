@@ -15,7 +15,7 @@ Ordinary case-specific wording/assets belong in the case owner + Git history.
 - `DEC-20260827-012` — SCHEME-002 persistent-truth + shot-state architecture;
 - `DEC-20260827-013` — composite CHARACTER representation (`FACE + BODY + IDENTITY`);
 - `DEC-20260827-014` — minimum-sufficient physical splitting, consolidated `PRODUCT_SPEC`, conditional per-reference role mapping, prompt-language neutrality;
-- `DEC-20260827-015` — accepted triptych packaging for CHARACTER/PRODUCT and current trousers `FASHION_PRODUCT` acceptance;
+- `DEC-20260827-015` — accepted triptych packaging for CHARACTER/PRODUCT; historical case acceptance is recorded in the decision provenance;
 - `DEC-20260827-016` — derived `DRESSED_BODY_FIT` preparation, task-value authority selection, one-pass outfit assembly default.
 - `DEC-20260926-017` — P2–P5 operate as one iterative evidence loop rather than a sequential waterfall.
 
