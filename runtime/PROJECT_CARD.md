@@ -63,6 +63,6 @@ UNKNOWNs are not blanket blockers for unrelated production.
 Canonical rebuild instruction:
 - `runtime/REBUILD_ORCHESTRATOR_INSTRUCTIONS.md`.
 
-Verified 2026-09-26: 6689 Unicode characters, below the observed 8000-character Project Instructions limit.
+Verified 2026-09-26: 6688 Unicode characters, below the observed 8000-character Project Instructions limit.
 
 Git changes do not themselves edit the external ChatGPT Project Instructions field; the repository file is the canonical handoff/source for synchronization until P7 replaces it.
