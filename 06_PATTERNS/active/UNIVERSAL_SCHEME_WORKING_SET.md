@@ -85,11 +85,6 @@ The complete CHARACTER interface is not automatically serialized or physically c
 - `PRODUCT_BUILD` owns the current standardized artifact/output contract: **what to produce now**;
 - same-PRODUCT inputs may be used jointly without per-image labels unless ambiguity/conflict/measurement justifies role mapping.
 
-Current trousers:
-- exactly one accepted `FASHION_PRODUCT` triptych;
-- FRONT / 3/4 / SIDE;
-- accepted for downstream work.
-
 `EXP-20260827-010` remains optional/deferred evidence work, not an acceptance prerequisite.
 
 ### DRESSED BODY / FIT — current derived preparation contour
@@ -131,7 +126,4 @@ Derived preparation artifacts such as `DRESSED_BODY_FIT` may be used as compact 
 
 The full semantic contract is not automatically serialized into every generator prompt; compile task-specific minimum-sufficient runtime text under `DEC-20260827-011`.
 
-Current case-specific truth is owned only by:
-- `cases/FASHION_CASE_001/CASE.md`.
-
-Current production frontier is dressed-body / fit preparation using accepted BODY + current trousers PRODUCT, with supporting outfit items added in the same pass when required.
+Case-specific truth and production frontier are owned only by the applicable `cases/<CASE_ID>/CASE.md`; this reusable index does not own them.
