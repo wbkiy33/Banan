@@ -16,7 +16,7 @@ Current durable evidence/knowledge boundaries:
 
 This is an accepted Banan architecture/production requirement. It must be followed in current work, but it must **not** be misclassified here as evidence that triptychs or a specific view set are universally optimal for Nano Banana Pro.
 
-Current trousers use one accepted PRODUCT triptych: FRONT / 3/4 / SIDE. Other PRODUCT triptychs may use different views when information coverage requires it.
+Case-specific PRODUCT artifact count and view set belong to the applicable `CASE.md`; reusable PRODUCT artifacts may use different views when information coverage requires it.
 
 ## Open evidence questions
 - marginal value of additional same-PRODUCT visual evidence;
