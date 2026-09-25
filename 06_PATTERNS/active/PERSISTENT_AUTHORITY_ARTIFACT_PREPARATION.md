@@ -195,7 +195,5 @@ Objective established; detailed reusable preparation contract not yet accepted.
 
 STYLE should carry stable photographic language without overriding factual PRODUCT/CHARACTER/ENVIRONMENT truth or current shot state.
 
-## Current checkpoint
-CHARACTER and current trousers PRODUCT preparation are accepted and should not be reopened without concrete downstream failure, explicit new asset work or backlog resumption.
-
-Case truth: use the applicable `cases/<CASE_ID>/CASE.md`.
+## Case boundary
+This contract defines reusable preparation semantics only. Acceptance/state of any specific CHARACTER or PRODUCT artifact belongs to the applicable `cases/<CASE_ID>/CASE.md`.
