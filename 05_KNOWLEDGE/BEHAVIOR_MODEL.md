@@ -1,12 +1,14 @@
 # BEHAVIOR_MODEL
 
-**Status:** intentionally empty / to be rebuilt
+**Status:** intentionally incomplete / to be synthesized in P6
 
-Purpose: bounded model of observed Nano Banana Pro behavior in the current Freepik workflow.
+Purpose: bounded model of observed Nano Banana Pro behavior in **Magnific Spaces**.
 
-No legacy causal theory is authoritative here yet.
+Do not infer model internals from output behavior and do not transfer adjacent API/surface mechanics automatically.
 
-Future sections:
+Current evidence remains in `02_EMPIRICAL/`, `03_RESEARCH/` and `04_EXPERIMENTS/` until promotion.
+
+Future synthesis areas:
 - reference conditioning;
 - text/reference authority interaction;
 - preservation vs regeneration;
@@ -14,4 +16,4 @@ Future sections:
 - identity continuity;
 - context/scene continuity;
 - failure modes;
-- confidence and scope for each rule.
+- scope/confidence for each promoted rule.
