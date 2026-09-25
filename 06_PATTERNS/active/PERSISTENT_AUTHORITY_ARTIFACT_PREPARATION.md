@@ -179,10 +179,7 @@ Every accepted visual PRODUCT artifact is a triptych.
 
 A PRODUCT may use one or more triptychs. Add another only when nonredundant truth cannot be carried adequately by the current artifact and information coverage/QC justifies the split.
 
-Current trousers case:
-- one accepted `FASHION_PRODUCT`;
-- FRONT / 3/4 / SIDE;
-- accepted for downstream use.
+Case-specific PRODUCT artifact count/view set is owned by the applicable `CASE.md`.
 
 `EXP-20260827-010` is optional/deferred evidence work, not an acceptance prerequisite.
 
@@ -201,5 +198,4 @@ STYLE should carry stable photographic language without overriding factual PRODU
 ## Current checkpoint
 CHARACTER and current trousers PRODUCT preparation are accepted and should not be reopened without concrete downstream failure, explicit new asset work or backlog resumption.
 
-Current case truth:
-- `cases/FASHION_CASE_001/CASE.md`.
+Case truth: use the applicable `cases/<CASE_ID>/CASE.md`.
