@@ -32,7 +32,7 @@ Promotion layer for synthesized durable knowledge. **File presence alone grants 
 Reusable non-authoritative prompt/workflow/QC candidates plus historical candidate provenance. Current reusable candidates are selected only by `06_PATTERNS/active/UNIVERSAL_SCHEME_WORKING_SET.md` and its explicit links. Root-level versions are not current by presence or filename.
 
 ### `runtime/`
-Minimal current execution/router layer. Normal startup uses only `PROJECT_CARD.md` and `SOURCE_INDEX.md` together with `01_ROADMAP/PROGRESS.md`. Runtime is not a case store, evidence archive or prompt-history registry. Deprecated runtime snapshots are pointer stubs only.
+Minimal current execution/router layer. Normal startup uses only `PROJECT_CARD.md` and `SOURCE_INDEX.md` together with `01_ROADMAP/PROGRESS.md`. Runtime is not a case store, evidence archive or prompt-history registry. Deprecated runtime snapshots were removed from the live tree; Git history preserves them.
 
 ### `08_MIGRATION/`
 Legacy migration/audit provenance.
