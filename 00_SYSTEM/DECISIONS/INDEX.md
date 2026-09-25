@@ -28,7 +28,7 @@ Ordinary case-specific wording/assets belong in the case owner + Git history.
 - PRODUCT visual artifacts are triptychs;
 - PRODUCT may use one or more triptychs, with additional artifacts justified by information/QC need;
 - consistent panel ordering is preferred where useful but exact views may differ;
-- current trousers use one accepted `FASHION_PRODUCT` = FRONT / 3/4 / SIDE;
+- case-specific PRODUCT artifact count/view set is owned by the applicable `CASE.md`;
 - a derived preparation task consumes only the authority components required by that artifact's value;
 - `DRESSED_BODY_FIT` uses BODY + required outfit truth and does not require FACE/IDENTITY by default;
 - assemble the required outfit in one generation when practical; serial restaging requires a concrete reason;
