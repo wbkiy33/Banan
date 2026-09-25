@@ -43,7 +43,7 @@ Current physical interface:
 - every visual PRODUCT artifact is a triptych;
 - same-PRODUCT source images may be used jointly without per-image role mapping unless ambiguity/conflict/QC requires it.
 
-Current trousers use one accepted `FASHION_PRODUCT` triptych: FRONT / 3/4 / SIDE.
+Case-specific PRODUCT artifact count/view set is owned by the applicable `CASE.md`.
 
 ### CHARACTER
 Owns:
@@ -195,5 +195,4 @@ Current preparation contracts:
 - `06_PATTERNS/active/FASHION_PRODUCT_TRIPTYCH_PREPARATION.md`;
 - `06_PATTERNS/active/FASHION_DRESSED_BODY_FIT_PREPARATION.md`.
 
-Current case truth:
-- `cases/FASHION_CASE_001/CASE.md`.
+Case truth: use the applicable `cases/<CASE_ID>/CASE.md`.
