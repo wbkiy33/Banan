@@ -1,179 +1,82 @@
 # REBUILD_PROTOCOL
 
 **Status:** authoritative rebuild procedure
-**Scope:** temporary P1→P7 rebuild lifecycle
+**Updated:** 2026-09-26
+**Scope:** temporary rebuild lifecycle through P7
 
-This file contains the detailed rebuild workflow. Project Instructions should remain compact and point here rather than duplicating this material.
+## Global rules
+1. Resolve current rebuild stage only from `01_ROADMAP/PROGRESS.md`.
+2. Load only the evidence/governance sources required by the current question.
+3. Persist material evidence before synthesis; persist synthesis before promotion.
+4. Record durable architecture/rule changes through `CHANGE_CONTROL.md`.
+5. Durable results that should survive the chat must be written to Git in the same working cycle.
+6. Do not confuse requirement, USER_OBSERVATION, EXTERNAL_FACT, INFERENCE, HYPOTHESIS, EXPERIMENT_RESULT, OPERATIONAL_RULE or UNKNOWN.
 
-## Global phase rules
+## P0/P1
+Bootstrap and legacy migration are complete. Reopen only for a concrete integrity/provenance issue.
 
-1. Resolve current phase from `01_ROADMAP/PROGRESS.md`.
-2. Read only the sources needed for that phase.
-3. Do not close a phase until its exit criteria in `MASTER_PLAN.md` are satisfied.
-4. Persist evidence before synthesis.
-5. Persist synthesis before promoting runtime rules.
-6. Record material architecture/rule changes through `CHANGE_CONTROL.md`.
-7. `wbkiy33/Banan` is an actively managed repository for this project. Durable results must be written into the repository in the same working cycle. A phase gate that requires persistence cannot close until the corresponding Git changes actually exist.
-8. Do not use a read-only or patch-only fallback as a normal operating mode. A failed Git write is an execution blocker to diagnose and resolve, not permission to leave durable state only in chat.
+## P2–P5 — iterative evidence loop
+Under `DEC-20260926-017`, route each uncertainty to the smallest required track instead of forcing phase order.
 
-## P1 — Legacy freeze and migration
-
-Purpose: preserve legacy provenance without inheriting legacy authority.
-
-Actions:
-- audit migrated files at claim level;
-- identify every claim capable of affecting vNext;
-- classify each as RETAIN / REWRITE / SPLIT / DEPRECATE / ARCHIVE / REFRESH / UNKNOWN;
-- separate production context and USER_OBSERVATION from prior theory/policy;
-- flag freshness-sensitive external claims for P3;
-- do not reconstruct missing files from filenames, memory, or inference;
-- decide whether each missing legacy source must be obtained or can be formally abandoned;
-- maintain explicit contradiction/authority notes.
-
-Exit: no current vNext rule depends on uncatalogued legacy material; consequential migrated claims have explicit disposition/status.
-
-## P2 — Empirical intake
-
-Purpose: convert real production experience into structured evidence without forcing the user to speak in schema form.
-
-The user may report experience freely and out of order. Normalize meaningful observations into empirical records. Capture when available:
-- task/context and exact surface;
+### P2 — Empirical intake
+Use for actual production behavior reported or observed in the exact stack.
+Capture when material:
+- task/surface/model;
 - inputs/references;
 - prompt/workflow condition;
-- observed result;
-- what improved/degraded;
-- repeatability/frequency;
-- counterexamples;
-- possible confounders;
-- confidence in the observation;
-- separate candidate INFERENCE/HYPOTHESIS.
+- result;
+- repetition/comparison;
+- confounders;
+- interpretation separately from observation.
 
-Do not dispute USER_OBSERVATION as if it were a causal theory. Record the observation, then assess explanations separately. Missing noncritical fields become UNKNOWN rather than blockers.
+A requirement or desired output is not model-behavior evidence.
 
-Priority families currently include MASTER + CURRENT SHOT, sequential degradation, reference count/roles, truth refs vs generated anchors, person/garment/location continuity, successful/failed apparel transfers, and preservation/regeneration wording.
+### P3 — Fresh external research
+Use only when the current decision depends on external/current facts.
+Priority:
+1. official exact Magnific Spaces source;
+2. exact-stack experiment;
+3. official adjacent Google/Magnific surface with explicit boundary;
+4. applicable peer-reviewed research;
+5. secondary/community evidence only when useful.
 
-Exit: major recurring practices/failures are represented as structured observations with conditions and open questions.
+Hard limit, documented capability, recommendation, inference and task optimum are different claims.
 
-## P3 — Fresh external research
+### P4 — Contradiction audit
+Use when material sources disagree or a candidate rule exceeds its evidence.
+Resolve the conflict if possible; otherwise preserve scope and UNKNOWN. Do not manufacture consensus.
 
-Purpose: refresh high-impact external claims.
-
-For current product/UI/model facts use fresh web research, prioritizing:
-1. official Freepik sources for the exact surface;
-2. official Google/Gemini sources where applicable, with surface distinction;
-3. peer-reviewed research for general mechanisms/evaluation;
-4. strong professional secondary sources;
-5. community evidence only as anecdotal leads.
-
-For consequential sources record:
-- title/source/URL or stable ID;
-- publication/update date if available;
-- verification date;
-- exact model/surface/version scope;
-- claims supported;
-- limitations/ambiguities;
-- authority type;
-- freshness requirement.
-
-Always distinguish hard limit, documented capability, UI availability, vendor recommendation, evidence from our stack, inference, and operational rule.
-
-Do not use research on another architecture as proof of Nano Banana Pro internals.
-
-Exit: high-impact current claims have fresh provenance or explicit UNKNOWN status.
-
-## P4 — Contradiction audit
-
-Compare:
-- legacy claims;
-- USER_OBSERVATION;
-- EXTERNAL_FACT;
-- EXPERIMENT_RESULT;
-- relevant scientific evidence;
-- candidate patterns.
-
-Produce:
-- contradiction matrix;
-- stale-facts list;
-- unsupported-rules list;
-- supported working-rule candidates;
-- unresolved UNKNOWNs;
-- experiment requirements.
-
-Do not manufacture consensus. Preserve material disagreement and explain the strongest current conclusion with scope and evidence.
-
-## P5 — Controlled experiments
-
-Use experiments where a consequential decision remains unresolved.
-
+### P5 — Controlled experiments
+Use when a consequential question remains unresolved.
 Requirements:
-- define question/hypothesis before outputs;
-- vary one principal factor per test family where practical;
-- control truth refs and other relevant inputs;
-- define QC/failure criteria before judging;
-- record exact prompt/reference/settings versions available to the user;
-- separate aesthetic preference from fidelity/QC;
-- retain rejects as evidence;
-- do not infer causality from one attractive winner.
-
-Provisional families:
-- operational wording vs target-state/relational framing;
-- monolithic master vs MASTER + CURRENT SHOT;
-- 1/2/3/+ refs with role mapping;
-- original truth refs vs generated anchor;
-- linear edit chain vs sibling branches from trusted anchor;
-- reference hierarchy formulations;
-- restoration/re-photograph framing after synthetic degradation.
-
-Experiments about Freepik/Nano Banana Pro must run in the user's actual stack. If ChatGPT cannot operate Freepik, design the test precisely, have the user run it, ingest outputs/notes, and persist results.
+- question/hypothesis first;
+- one dominant variable per comparison where practical;
+- fixed truth refs/settings where they are not the variable;
+- QC defined before judging;
+- rejects retained;
+- PLAN != RESULT;
+- one attractive output is not causal proof.
 
 ## P6 — Knowledge synthesis
-
-Promote only through `AUTHORITY_AND_EVIDENCE.md`.
-
-An OPERATIONAL_RULE requires:
-- exact scope;
-- traceable evidence;
-- confidence;
-- known exceptions/risks;
-- review/falsification trigger;
-- relation to superseded rules where relevant.
-
-Synthesize roadmap domains: behavior model, reference semantics, prompt framing, preservation/regeneration, apparel SKU fidelity, photography continuity, Spaces workflows, QC.
-
-A useful heuristic is not automatically a universal model theory.
+Promote only through `AUTHORITY_AND_EVIDENCE.md`. An OPERATIONAL_RULE requires explicit scope, traceable evidence, limitations/exceptions and a review/falsification trigger.
 
 ## P7 — Runtime vNext
-
-After P1–P6:
-- rewrite `runtime/PROJECT_CARD.md`;
-- rewrite `runtime/SOURCE_INDEX.md`;
-- build `runtime/CURRENT_RULES.md` only from promoted knowledge;
-- update `runtime/KNOWN_UNKNOWNS.md`;
-- create concise FINAL PRODUCTION PROJECT INSTRUCTIONS;
-- validate against representative production tasks;
-- record remaining limitations;
-- mark rebuild instructions/protocol superseded when appropriate.
-
-The final production instruction should be a compact behavior/router layer. Detailed domain knowledge remains in repository files.
+After the P6 gate:
+- produce compact production runtime files;
+- create FINAL PRODUCTION PROJECT INSTRUCTIONS;
+- validate representative production tasks;
+- retire/supersede rebuild-only runtime artifacts where appropriate.
 
 ## Persistence routing
+- current case requirement/truth -> `cases/<CASE_ID>/`
+- production observation -> `02_EMPIRICAL/`
+- external fact/research -> `03_RESEARCH/`
+- controlled test -> `04_EXPERIMENTS/`
+- promoted knowledge -> `05_KNOWLEDGE/`
+- reusable candidate -> `06_PATTERNS/active/`
+- compact current routing/state -> `runtime/`
+- architecture/policy decision -> `00_SYSTEM/DECISIONS/`
+- history -> Git / `legacy/` / `08_MIGRATION/`
 
-- user experience → `02_EMPIRICAL/`
-- external source → `03_RESEARCH/`
-- controlled test → `04_EXPERIMENTS/`
-- synthesized knowledge → `05_KNOWLEDGE/`
-- reusable non-authoritative pattern → `06_PATTERNS/`
-- current minimal behavior/rules → `runtime/`
-- legacy provenance → `legacy/` / `08_MIGRATION/`
-
-A durable result is incomplete while it exists only in chat.
-
-## Current non-assumptions
-
-Until promoted evidence says otherwise, do not assume:
-- mandatory garment lock → mannequin fit → person transfer → location compose;
-- an optimal fixed reference count;
-- a single known cause of sequential degradation;
-- MASTER + CURRENT SHOT as a validated rule;
-- factual CTR/CVR uplift without baseline;
-- undocumented SKU, marketplace, brand, UI, pricing, or capability facts.
+## Non-assumptions
+Until evidence supports them, do not assume a universal optimal reference count, mandatory staging chain, one cause of sequential degradation, optimal prompt length/language, undocumented model/UI behavior, or that adjacent Magnific/Google surfaces equal Spaces.
