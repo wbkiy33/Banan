@@ -1,6 +1,6 @@
 # PROJECT_CARD — CURRENT STATE
 
-**Updated:** 2026-09-26
+**Updated:** 2026-09-28
 **Status:** rebuild evidence loop; compact current-state owner
 
 ## Scope
@@ -33,7 +33,10 @@ Core reusable contracts:
 - `06_PATTERNS/active/FASHION_CONTROL_ARCHITECTURE_V0_2.md`;
 - `06_PATTERNS/active/PERSISTENT_AUTHORITY_ARTIFACT_PREPARATION.md`;
 - `06_PATTERNS/active/FASHION_PRODUCT_TRIPTYCH_PREPARATION.md`;
-- `06_PATTERNS/active/FASHION_DRESSED_BODY_FIT_PREPARATION.md`.
+- `06_PATTERNS/active/FASHION_DRESSED_BODY_FIT_PREPARATION.md`;
+- `06_PATTERNS/active/SINGLE_PRODUCTION_ANCHOR.md`.
+
+`SINGLE_PRODUCTION_ANCHOR` is the low-overhead operational route when one accepted image already contains the exact target person wearing the exact target outfit and new shots should branch independently from that anchor. It does not create a new semantic authority and does not replace SCHEME-002.
 
 These are working contracts/candidates with bounded scope; do not infer universal Nano Banana Pro laws from project packaging decisions.
 
@@ -43,19 +46,22 @@ Persisted production case:
 
 Do not apply its SKU/person/environment truth to an unrelated task merely because it is the only persisted case. For work that explicitly continues that case, read `CASE.md` first. A materially new durable production case should receive its own canonical case owner rather than contaminating the existing case.
 
-## Latest durable empirical checkpoint
-Latest material repository observations are dated 2026-09-09:
+## Latest durable empirical checkpoints
+Current material-relevant records through 2026-09-28 include:
 - layered/visually entangled garment isolation can trade clean extraction against exact SKU reconstruction; this remains an unresolved exception, not a universal failure;
-- for one straightforward PRODUCT-triptych task, a short result-oriented prompt outperformed a verbose reconstruction prompt.
+- for one straightforward PRODUCT-triptych task, a short result-oriented prompt outperformed a verbose reconstruction prompt;
+- for the project working material label `WINDSTOPPER`, visual material truth remains primary and coarse-texture reinterpretation is a known gating failure;
+- current production requirement favors branching each new shot directly from one accepted production anchor rather than output-to-output chaining.
 
-Bounded operational consequence: start straightforward PRODUCT preparation from the minimum sufficient result-oriented runtime and add failure-targeted text only when evidence/current requirements justify it. This is not a universal claim that shorter prompts are always better.
+Bounded operational consequence: use minimum-sufficient task text, let accepted visual truth carry appearance where possible, and add failure-targeted text only when evidence/current requirements justify it. These are bounded project rules, not claims that one prompt style or one-reference topology is universally optimal.
 
 ## Highest-priority unresolved evidence
 - exact current Nano Banana Pro controls/reference behavior in Magnific Spaces when a task depends on them;
 - end-to-end fidelity of DRESSED_BODY_FIT / face / PRODUCT through final environment insertion;
 - robust subject scale/contact/occlusion in selected environment views;
 - SERIES STYLE / photographic continuity across a genuinely varied shoot;
-- representative validation of runtime prompt detail and SCHEME-002 across different SKU/evidence classes.
+- representative validation of runtime prompt detail and SCHEME-002 across different SKU/evidence classes;
+- representative validation boundary of `SINGLE_PRODUCTION_ANCHOR` across different people, products, view changes and environments.
 
 UNKNOWNs are not blanket blockers for unrelated production.
 
