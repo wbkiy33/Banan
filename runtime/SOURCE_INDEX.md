@@ -35,6 +35,12 @@ For PRODUCT preparation:
 For full-body garment-on-body fit:
 - `06_PATTERNS/active/FASHION_DRESSED_BODY_FIT_PREPARATION.md`
 
+## Single-anchor operational production
+When one accepted image already contains the same target person wearing the same target outfit and the goal is fast branching into new independent shots:
+- `06_PATTERNS/active/SINGLE_PRODUCTION_ANCHOR.md`
+
+Load `05_KNOWLEDGE/WINDSTOPPER_MATERIAL_HANDLING.md` as well when the current garment/material is treated as `WINDSTOPPER`.
+
 ## WINDSTOPPER material handling
 When the user or current case identifies a garment/material as `WINDSTOPPER`, load:
 - `05_KNOWLEDGE/WINDSTOPPER_MATERIAL_HANDLING.md`
