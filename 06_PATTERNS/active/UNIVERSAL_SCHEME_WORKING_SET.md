@@ -1,7 +1,7 @@
 # UNIVERSAL SCHEME WORKING SET
 
 **Status:** active candidate index; not an `OPERATIONAL_RULE`  
-**Updated:** 2026-08-27  
+**Updated:** 2026-09-28  
 **Design constraints:** `06_PATTERNS/active/SCHEME_DESIGN_CONSTRAINTS.md`
 
 This file selects current reusable candidates. Root-level files in `06_PATTERNS/` are historical/cold unless explicitly selected here.
@@ -127,3 +127,25 @@ Derived preparation artifacts such as `DRESSED_BODY_FIT` may be used as compact 
 The full semantic contract is not automatically serialized into every generator prompt; compile task-specific minimum-sufficient runtime text under `DEC-20260827-011`.
 
 Case-specific truth and production frontier are owned only by the applicable `cases/<CASE_ID>/CASE.md`; this reusable index does not own them.
+
+## SCHEME-003 — Single production anchor
+Status: active working candidate; not promoted.
+
+Active contract:
+- `06_PATTERNS/active/SINGLE_PRODUCTION_ANCHOR.md`.
+
+Controlling decision:
+- `DEC-20260928-018`.
+
+Purpose:
+- fast operational contour for cases where one accepted image already contains the exact target person wearing the exact target outfit and the goal is to branch into many new independent shots;
+- especially useful when output-to-output chaining is unacceptable and independent CHARACTER / PRODUCT decomposition is unnecessary for the current task.
+
+Core topology:
+
+`ONE ACCEPTED PRODUCTION_ANCHOR + CURRENT SHOT -> EACH NEW PHOTOGRAPH INDEPENDENTLY`
+
+Boundary:
+- this is a physically minimal operational shortcut, not a replacement for SCHEME-002;
+- `PRODUCTION_ANCHOR` is not a new persistent semantic authority;
+- escalate back to SCHEME-002 when person/product truth must be controlled separately, hidden/unseen garment truth must be established more reliably, or the one-image anchor is not sufficient.
