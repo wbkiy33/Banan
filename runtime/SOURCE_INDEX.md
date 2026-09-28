@@ -1,6 +1,6 @@
 # SOURCE_INDEX — ROUTER
 
-**Updated:** 2026-09-26
+**Updated:** 2026-09-28
 **Role:** routing only. This file does not own project state, case truth, evidence conclusions or prompt history.
 
 ## Startup
@@ -34,6 +34,17 @@ For PRODUCT preparation:
 
 For full-body garment-on-body fit:
 - `06_PATTERNS/active/FASHION_DRESSED_BODY_FIT_PREPARATION.md`
+
+## WINDSTOPPER material handling
+When the user or current case identifies a garment/material as `WINDSTOPPER`, load:
+- `05_KNOWLEDGE/WINDSTOPPER_MATERIAL_HANDLING.md`
+
+For evidence/provenance only when needed:
+- `02_EMPIRICAL/OBS-20260926-018_DISTINCTIVE_MATERIAL_FIDELITY_AND_SINGLE_ANCHOR_REQUIREMENT.md`
+- `02_EMPIRICAL/OBS-20260928-019_WINDSTOPPER_LEXICAL_MATERIAL_TESTS.md`
+- `03_RESEARCH/MATERIAL_APPEARANCE_SINGLE_ANCHOR_STRATEGY_20260926.md`
+
+`WINDSTOPPER` is a Banan project working label, not by itself a verified technical/commercial textile identity. Do not load these files for unrelated materials.
 
 ## Environment / spatial control
 For environment evidence and current reasoning:
