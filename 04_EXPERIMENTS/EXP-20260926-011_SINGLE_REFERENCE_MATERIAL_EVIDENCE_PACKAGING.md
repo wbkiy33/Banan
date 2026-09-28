@@ -1,15 +1,27 @@
 # EXP-20260926-011 — Single-reference material evidence packaging
 
 **Date planned:** 2026-09-26  
-**Status:** PLANNED / NOT RUN  
+**Updated:** 2026-09-28  
+**Status:** DEFERRED / PRODUCTION-EMBEDDED; NOT RUN AS A STANDALONE CONTROLLED EXPERIMENT  
 **Surface:** Magnific Spaces  
 **Model:** Nano Banana Pro
+
+## Current decision
+Dedicated standalone material testing is paused by user decision.
+
+Do not interrupt production solely to execute this plan. If a real WINDSTOPPER production case naturally provides the required comparable inputs, the A/B/C comparison may be run opportunistically and the result recorded.
+
+Current active handling is owned by:
+- `05_KNOWLEDGE/WINDSTOPPER_MATERIAL_HANDLING.md`.
+
+Current lexical-test evidence:
+- `02_EMPIRICAL/OBS-20260928-019_WINDSTOPPER_LEXICAL_MATERIAL_TESTS.md`.
 
 ## Question
 Can a single physical reference file that combines one accepted dressed anchor with real material-detail crops preserve a distinctive moderately glossy sportswear material better than the dressed anchor alone, while approaching the fidelity of the same evidence supplied as separate references?
 
 ## Hypothesis
-A single-file multi-scale evidence plate will improve material fidelity over one ordinary dressed anchor because it exposes additional scale/angular material information without requiring multiple downstream reference slots.
+A single-file multi-scale evidence plate may improve material fidelity over one ordinary dressed anchor because it exposes additional scale/angular material information without requiring multiple downstream reference slots.
 
 This hypothesis is not yet evidence-backed.
 
@@ -63,14 +75,14 @@ Keep fixed across A/B/C:
 Do not use one arm's output as another arm's input.
 
 ## First target shot
-Use one moderately difficult shot rather than an easy neutral standing pose:
+If the experiment becomes naturally available during production, use one moderately difficult shot rather than an easy neutral standing pose:
 - visible torso, sleeve and trousers;
 - enough body articulation to create new folds;
 - 3/4 camera view;
 - directional but plausible fashion lighting that reveals surface response;
 - garment occupies enough pixels for material QC.
 
-The exact shot must be frozen before the run.
+The exact shot must be frozen before the comparison.
 
 ## Output count
 Preferred: 4 outputs per arm if production cost permits. Minimum useful exploratory run: 2 outputs per arm.
@@ -82,18 +94,20 @@ Score comparatively, not with fake precision.
 
 ### Gating dimensions
 1. **Material identity** — does the cloth read as the same distinctive material?
-2. **Sheen magnitude** — neither flattened to matte nor exaggerated to satin/plastic/vinyl.
-3. **Highlight behavior** — breadth, softness and roll-off resemble source evidence.
-4. **Texture integrity** — no smeared/invented microtexture.
-5. **Curved/folded response** — material remains correct where geometry changes.
-6. **SKU fidelity** — construction, silhouette, details and color remain correct.
-7. **Photographic realism** — no waxy/painterly/artificial surface treatment.
-8. **Person/body fidelity** — remains acceptable.
-9. **Layout leakage** — Arm B must not reproduce contact-sheet panels/insets in the final photograph.
+2. **Texture scale** — no invented coarse weave/knit where source reads smooth/fine-scaled.
+3. **Sheen magnitude** — neither flattened to matte nor exaggerated to satin/plastic/vinyl.
+4. **Highlight behavior** — breadth, softness and roll-off resemble source evidence.
+5. **Texture integrity** — no smeared/invented microtexture.
+6. **Curved/folded response** — material remains correct where geometry changes.
+7. **SKU fidelity** — construction, silhouette, details and color remain correct.
+8. **Photographic realism** — no waxy/painterly/artificial surface treatment.
+9. **Person/body fidelity** — remains acceptable.
+10. **Layout leakage** — Arm B must not reproduce contact-sheet panels/insets in the final photograph.
 
 Aesthetic preference alone cannot compensate for a material or SKU gating failure.
 
 ## Failure categories
+- COARSE_TEXTURE_REINTERPRETATION
 - MATTE_COLLAPSE
 - EXCESS_SPECULAR_SATIN
 - PLASTIC_OR_VINYL_REINTERPRETATION
@@ -113,7 +127,7 @@ Aesthetic preference alone cannot compensate for a material or SKU gating failur
 - **A already strong:** do not add complexity without measurable gain.
 
 ## Phase 2 validation
-Only if Arm B is retained, validate the exact same accepted single reference across at least three different shot contours:
+Only if Arm B is retained from a production-embedded comparison, validate the exact same accepted single reference across at least three different shot contours when those contours are needed anyway:
 1. static/full or 3/4 fashion shot;
 2. dynamic movement with substantial new folds;
 3. closer material-salient crop and/or materially different lighting.
@@ -124,4 +138,4 @@ Every shot branches directly from the same reference. No sequential chain.
 PENDING.
 
 ## Decision
-PENDING. Do not promote the contact-sheet/single-file material plate as an operational rule until results exist and at least one additional SKU/material case supports the finding.
+DEFER standalone execution. Continue WINDSTOPPER learning through real production. Promote no packaging recipe from this plan until actual results exist.
