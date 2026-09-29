@@ -1,6 +1,6 @@
 # SOURCE_INDEX — ROUTER
 
-**Updated:** 2026-09-28
+**Updated:** 2026-09-29
 **Role:** routing only. This file does not own project state, case truth, evidence conclusions or prompt history.
 
 ## Startup
@@ -15,10 +15,13 @@ Then load only the route required by the actual task.
 When the task explicitly continues a persisted production case:
 - `cases/<CASE_ID>/CASE.md`
 
-For the existing persisted case:
-- `cases/FASHION_CASE_001/CASE.md`
+Current active production case:
+- `cases/FASHION_CASE_002/CASE.md` — dark-navy tracksuit cover-image series.
 
-Do not infer unrelated current SKU/person/location truth from that case.
+Other persisted case:
+- `cases/FASHION_CASE_001/CASE.md` — earlier wide-trousers / subject-integration case.
+
+Do not infer unrelated current SKU/person/location truth from another case.
 
 ## Reusable fashion architecture
 For scheme/authority/runtime design:
