@@ -1,6 +1,6 @@
 # PROJECT_CARD — CURRENT STATE
 
-**Updated:** 2026-09-28
+**Updated:** 2026-09-29
 **Status:** rebuild evidence loop; compact current-state owner
 
 ## Scope
@@ -41,10 +41,13 @@ Core reusable contracts:
 These are working contracts/candidates with bounded scope; do not infer universal Nano Banana Pro laws from project packaging decisions.
 
 ## Production cases
-Persisted production case:
-- `cases/FASHION_CASE_001/CASE.md`.
+Current active production case:
+- `cases/FASHION_CASE_002/CASE.md` — dark-navy tracksuit cover-image series using one accepted person+outfit production anchor.
 
-Do not apply its SKU/person/environment truth to an unrelated task merely because it is the only persisted case. For work that explicitly continues that case, read `CASE.md` first. A materially new durable production case should receive its own canonical case owner rather than contaminating the existing case.
+Other persisted case:
+- `cases/FASHION_CASE_001/CASE.md` — earlier wide-trousers / subject-integration case.
+
+Do not transfer SKU/person/environment truth between cases. For production work, read the applicable `CASE.md` first. A materially new durable production case should receive its own canonical case owner rather than contaminating an existing case.
 
 ## Latest durable empirical checkpoints
 Current material-relevant records through 2026-09-28 include:
