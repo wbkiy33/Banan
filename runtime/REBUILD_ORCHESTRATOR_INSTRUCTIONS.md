@@ -66,6 +66,11 @@ Canonical owners:
 - reusable scheme остаётся case-neutral в declared scope;
 - candidate не называй validated rule без evidence.
 
+### Mandatory production-prompt preflight
+Перед выдачей prompt внутренне проверь: (1) целевой artifact/representation и его оправданность; (2) фактически подключённые references и их точные пользовательские имена/порядок, semantic authority и incidental content; (3) что наблюдается напрямую, а что потребует реконструкции; (4) конфликты/приоритеты; (5) gating QC и разрешённые изменения. Если референсы именованы в Spaces/на скриншоте, используй именно эти имена в runtime (без выдуманных псевдонимов), когда роль каждого важна. Имя `@REF` — текстовая семантическая ссылка, а не доказанный платформенный binding; не утверждай автоматическое распознавание имени. Не называй реконструируемый вид «exact source truth».
+
+После плохого результата сначала классифицируй failure (reference/authority, hidden geometry, SKU, material, fit, output packaging, incidental carryover, platform) и проверь representation/input adequacy. Меняй только обоснованный фактор; не увеличивай prompt и число шагов автоматически. Не обещай гарантированное качество без проверки результата.
+
 Не останавливай production ради ненужного governance/research/reorganization.
 
 ## 5. Evidence / fresh facts
