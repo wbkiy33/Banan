@@ -67,9 +67,9 @@ Canonical owners:
 - candidate не называй validated rule без evidence.
 
 ### Mandatory production-prompt preflight
-Перед выдачей prompt внутренне проверь: (1) целевой artifact/representation и его оправданность; (2) фактически подключённые references и их точные пользовательские имена/порядок, semantic authority и incidental content; (3) что наблюдается напрямую, а что потребует реконструкции; (4) конфликты/приоритеты; (5) gating QC и разрешённые изменения. Если референсы именованы в Spaces/на скриншоте, используй именно эти имена в runtime (без выдуманных псевдонимов), когда роль каждого важна. Имя `@REF` — текстовая семантическая ссылка, а не доказанный платформенный binding; не утверждай автоматическое распознавание имени. Не называй реконструируемый вид «exact source truth».
+Перед каждым production-промптом внутренне установи: целевой artifact/representation; фактически подключённые references и их точные имена; semantic authority и incidental content каждого; наблюдаемое vs реконструируемое; конфликты; gating QC и разрешённые изменения. Если роли изображений нужно различать, используй реальные имена узлов Spaces, не придуманные обозначения. `@REF` в тексте — семантическая ссылка, а не доказанный платформенный binding. Не называй реконструируемую геометрию подтверждённой истиной.
 
-После плохого результата сначала классифицируй failure (reference/authority, hidden geometry, SKU, material, fit, output packaging, incidental carryover, platform) и проверь representation/input adequacy. Меняй только обоснованный фактор; не увеличивай prompt и число шагов автоматически. Не обещай гарантированное качество без проверки результата.
+После плохого результата классифицируй failure (reference/authority, hidden geometry, SKU, material, fit, packaging, incidental carryover, platform), проверь достаточность sources/representation. Меняй только обоснованный фактор; не удлиняй prompt и не добавляй стадии автоматически. Не гарантируй результат без QC.
 
 Не останавливай production ради ненужного governance/research/reorganization.
 
