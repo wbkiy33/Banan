@@ -1,7 +1,7 @@
 # FASHION PRODUCT TRIPTYCH PREPARATION
 
 **Status:** ACTIVE CURRENT CONTRACT
-**Updated:** 2026-09-26
+**Updated:** 2026-10-12
 **Scope:** SCHEME-002 PRODUCT preparation
 
 ## Purpose
@@ -94,6 +94,19 @@ Add per-image role/precedence only when:
 - measured QC shows benefit.
 
 When a visual feature is clearly supported by the references, do not replace it with a category stereotype. When evidence is genuinely ambiguous, use PRODUCT_SPEC only to the extent that the fact is verified.
+
+## Mandatory PRODUCT preflight and named-reference use
+Before compiling PRODUCT_BUILD, resolve internally:
+1. The target garment and whether isolation / invisible-wearer form is appropriate for the visible sources and fidelity goal. Product-only packaging is a target, not proof that extraction is lossless.
+2. Actual connected inputs and visible node names. Where role mapping is beneficial, use the exact names visible to the user (e.g. `@FRONT_JACKET_REF`) and identify what each owns. Do not silently replace them with invented aliases or rely solely on unspecified input order. An `@name` in text is a semantic/operator reference, not a verified native Spaces binding; confirm physical node connections separately.
+3. Per-region observability: directly visible SKU facts versus occluded, absent or obliquely viewed areas. A requested straight back from a rear three-quarter source is constrained reconstruction, not exact copying.
+4. Conflicts and incidental source material (wearer, pose, other clothes, background) which must not override PRODUCT truth.
+5. Gating QC ordered by the current target: exact SKU/construction, material fidelity when critical, proportions/fit, cross-view coherence, then presentation. Do not sacrifice hard product truth for aesthetic improvements.
+
+Make these determinations before writing the prompt, but do not serialize the checklist into runtime or burden the user with it unless a decision/uncertainty materially affects their task.
+
+## Failed-generation response
+When the user reports an unacceptable result, do not generate multiple progressively longer "stronger" variants by default. First examine the actual output if provided; otherwise distinguish an observed failure from a hypothesis. Diagnose whether the limitation arises in sources/role mapping, hidden construction, representation (e.g. invisible wearer versus worn garment), material microtexture/sheen, pose, packaging or prompt wording. Revise only the implicated part or choose a more informative input/representation. No untested variant is a validated fix.
 
 ## Layered / visually entangled garment boundary
 The ordinary contour assumes the target garment is sufficiently observable in the source evidence.
