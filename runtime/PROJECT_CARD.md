@@ -1,6 +1,6 @@
 # PROJECT_CARD — CURRENT STATE
 
-**Updated:** 2026-10-12
+**Updated:** 2026-10-21
 **Status:** rebuild evidence loop; compact current-state owner
 
 ## Scope
@@ -45,9 +45,10 @@ These are working contracts/candidates with bounded scope; do not infer universa
 
 ## Production cases
 Current active production case:
-- `cases/FASHION_CASE_002/CASE.md` — dark-navy tracksuit cover-image series using one accepted person+outfit production anchor.
+- `cases/FASHION_CASE_003/CASE.md` — red STRONG jacket + black trousers, product-only impossible-photography exploration; color-corrected local references; first artistic open-jacket test pending.
 
-Other persisted case:
+Other persisted cases:
+- `cases/FASHION_CASE_002/CASE.md` — dark-navy tracksuit cover series using one accepted person+outfit anchor;
 - `cases/FASHION_CASE_001/CASE.md` — earlier wide-trousers / subject-integration case.
 
 Do not transfer SKU/person/environment truth between cases. For production work, read the applicable `CASE.md` first. A materially new durable production case should receive its own canonical case owner rather than contaminating an existing case.
