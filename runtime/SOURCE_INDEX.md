@@ -1,6 +1,6 @@
 # SOURCE_INDEX — ROUTER
 
-**Updated:** 2026-09-29
+**Updated:** 2026-10-21
 **Role:** routing only. This file does not own project state, case truth, evidence conclusions or prompt history.
 
 ## Startup
@@ -16,9 +16,10 @@ When the task explicitly continues a persisted production case:
 - `cases/<CASE_ID>/CASE.md`
 
 Current active production case:
-- `cases/FASHION_CASE_002/CASE.md` — dark-navy tracksuit cover-image series.
+- `cases/FASHION_CASE_003/CASE.md` — red STRONG jacket + black trousers, product-only impossible photography.
 
-Other persisted case:
+Other persisted cases:
+- `cases/FASHION_CASE_002/CASE.md` — dark-navy tracksuit cover-image series;
 - `cases/FASHION_CASE_001/CASE.md` — earlier wide-trousers / subject-integration case.
 
 Do not infer unrelated current SKU/person/location truth from another case.
