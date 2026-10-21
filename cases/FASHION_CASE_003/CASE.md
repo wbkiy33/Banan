@@ -1,6 +1,6 @@
 # FASHION_CASE_003 — RED STRONG PRODUCT-ONLY CREATIVE
 
-**Status:** ACTIVE / FIRST TEST NOT YET RUN
+**Status:** ACTIVE / FIRST DIRECT GENERATIONS OBSERVED
 **Updated:** 2026-10-21
 **Scope:** Magnific Spaces -> Nano Banana Pro Image Generator; photographic impossible-product presentation of the red STRONG jacket, optionally later the black trousers.
 
@@ -10,23 +10,52 @@ Develop varied aesthetically controlled, physically impossible yet convincingly 
 ## SOURCE OF TRUTH
 User's local image collection: the **`col` subdirectory** under a red-garment working-image directory. 33 color-corrected DSC00570–DSC00602 JPEGs and one screenshot. The earlier parent directory and `ab` graphics are **not authoritative**. The local directory path is deliberately not persisted in public repo.
 
-## Visual inventory / proposed Spaces node names (NOT YET LOADED OR CONFIRMED)
-- `SKU_RED_JACKET_OPEN` = `DSC00571.jpg` — front 3/4, one panel pulled wide open, inside-facing red panel visible; incidental white T-shirt and person are NOT product.
-- `SKU_RED_JACKET_OPEN_ALT` = `DSC00575.jpg` — similar informative open view, bare head, a second perspective; alternative, not always simultaneous.
-- `SKU_RED_JACKET_INSIDE_DETAIL` = `DSC00583.jpg` — close view inner-facing red panel near black zipper/pocket/binding; fine surface detail.
-- `SKU_RED_JACKET_FRONT` = `DSC00595.jpg` — more complete upper/front closed jacket with material and details.
-- `SKU_RED_JACKET_FRONT_MACRO` = `DSC00596.jpg` — closer front, zipper, logo, raglan seams, drawcords, red surface.
-- `SKU_RED_JACKET_BACK` = `DSC00591.jpg` — silhouette and hood seen from back.
-- `SKU_RED_JACKET_POCKET` = `DSC00597.jpg` — pocket placement/edge and elastic cuff.
-- `SKU_RED_JACKET_HOOD` = `DSC00602.jpg` — worn hood geometry, drawcords and upper closure.
-- `SKU_BLACK_TROUSERS_FRONT` = `DSC00576.jpg` — trouser silhouette.
-- `SKU_BLACK_TROUSERS_WAIST` = `DSC00581.jpg` — actual black drawcord, elastic waist, outer material.
-Note: names are *proposed human/operator labels*; `@name` text is not proven to select/connect image nodes in Spaces. Actual Reference node connections must be visually checked.
+## Renamed local photo authority library — VERIFIED 2026-10-21
+
+On user's authorized PC, all 33 color-corrected product JPEGs in the designated `col` directory were **actually renamed in place**, not merely given conceptual aliases. The user screenshot and ZIP were left untouched. Every renamed file's SHA-256 matched its original before/after value. An on-device reversible CSV manifest `SKU_REFERENCE_FILENAME_MAP.csv` stores the full mapping, file sizes and hashes. This case file stores the durable name lookup for subsequent prompts.
+
+| Original name | Actual new filename | Proposed named Spaces mention |
+|---|---|---|
+| `DSC00570.jpg` | `SKU_RED_LOOK_OPEN_WALK_SUNGLASSES.jpg` | `@SKU_RED_LOOK_OPEN_WALK_SUNGLASSES` |
+| `DSC00571.jpg` | `SKU_RED_JACKET_OPEN.jpg` | `@SKU_RED_JACKET_OPEN` |
+| `DSC00572.jpg` | `SKU_RED_LOOK_FRONT_OPEN_SUNGLASSES.jpg` | `@SKU_RED_LOOK_FRONT_OPEN_SUNGLASSES` |
+| `DSC00573.jpg` | `SKU_RED_LOOK_3Q_STANDING_SUNGLASSES.jpg` | `@SKU_RED_LOOK_3Q_STANDING_SUNGLASSES` |
+| `DSC00574.jpg` | `SKU_RED_LOOK_FRONT_STANDING.jpg` | `@SKU_RED_LOOK_FRONT_STANDING` |
+| `DSC00575.jpg` | `SKU_RED_JACKET_OPEN_ALT.jpg` | `@SKU_RED_JACKET_OPEN_ALT` |
+| `DSC00576.jpg` | `SKU_BLACK_TROUSERS_FRONT.jpg` | `@SKU_BLACK_TROUSERS_FRONT` |
+| `DSC00577.jpg` | `SKU_BLACK_TROUSERS_3Q.jpg` | `@SKU_BLACK_TROUSERS_3Q` |
+| `DSC00578.jpg` | `SKU_BLACK_TROUSERS_LOWER_LEG_DETAIL.jpg` | `@SKU_BLACK_TROUSERS_LOWER_LEG_DETAIL` |
+| `DSC00579.jpg` | `SKU_BLACK_TROUSERS_LOGO.jpg` | `@SKU_BLACK_TROUSERS_LOGO` |
+| `DSC00580.jpg` | `SKU_BLACK_TROUSERS_UPPER_FRONT.jpg` | `@SKU_BLACK_TROUSERS_UPPER_FRONT` |
+| `DSC00581.jpg` | `SKU_BLACK_TROUSERS_WAIST.jpg` | `@SKU_BLACK_TROUSERS_WAIST` |
+| `DSC00582.jpg` | `SKU_BLACK_TROUSERS_CUFF_SHOE_DETAIL.jpg` | `@SKU_BLACK_TROUSERS_CUFF_SHOE_DETAIL` |
+| `DSC00583.jpg` | `SKU_RED_JACKET_INSIDE_DETAIL.jpg` | `@SKU_RED_JACKET_INSIDE_DETAIL` |
+| `DSC00584.jpg` | `SKU_RED_LOOK_WALK_ZIPPED.jpg` | `@SKU_RED_LOOK_WALK_ZIPPED` |
+| `DSC00585.jpg` | `SKU_RED_LOOK_HOOD_TOUCH.jpg` | `@SKU_RED_LOOK_HOOD_TOUCH` |
+| `DSC00586.jpg` | `SKU_RED_LOOK_FRONT_ARMS_CROSSED.jpg` | `@SKU_RED_LOOK_FRONT_ARMS_CROSSED` |
+| `DSC00587.jpg` | `SKU_RED_LOOK_FRONT_STEP.jpg` | `@SKU_RED_LOOK_FRONT_STEP` |
+| `DSC00588.jpg` | `SKU_RED_LOOK_3Q_ZIPPED.jpg` | `@SKU_RED_LOOK_3Q_ZIPPED` |
+| `DSC00589.jpg` | `SKU_RED_LOOK_3Q_HAND_ON_HIP.jpg` | `@SKU_RED_LOOK_3Q_HAND_ON_HIP` |
+| `DSC00590.jpg` | `SKU_RED_LOOK_FRONT_ZIPPED.jpg` | `@SKU_RED_LOOK_FRONT_ZIPPED` |
+| `DSC00591.jpg` | `SKU_RED_JACKET_BACK.jpg` | `@SKU_RED_JACKET_BACK` |
+| `DSC00592.jpg` | `SKU_RED_LOOK_REAR_3Q.jpg` | `@SKU_RED_LOOK_REAR_3Q` |
+| `DSC00593.jpg` | `SKU_RED_LOOK_FRONT_HANDS_LOW.jpg` | `@SKU_RED_LOOK_FRONT_HANDS_LOW` |
+| `DSC00594.jpg` | `SKU_RED_JACKET_FRONT_3Q.jpg` | `@SKU_RED_JACKET_FRONT_3Q` |
+| `DSC00595.jpg` | `SKU_RED_JACKET_FRONT.jpg` | `@SKU_RED_JACKET_FRONT` |
+| `DSC00596.jpg` | `SKU_RED_JACKET_FRONT_MACRO.jpg` | `@SKU_RED_JACKET_FRONT_MACRO` |
+| `DSC00597.jpg` | `SKU_RED_JACKET_POCKET.jpg` | `@SKU_RED_JACKET_POCKET` |
+| `DSC00598.jpg` | `SKU_RED_JACKET_SLEEVE_CUFF_DETAIL.jpg` | `@SKU_RED_JACKET_SLEEVE_CUFF_DETAIL` |
+| `DSC00599.jpg` | `SKU_RED_LOOK_HOOD_ON_FULL.jpg` | `@SKU_RED_LOOK_HOOD_ON_FULL` |
+| `DSC00600.jpg` | `SKU_RED_LOOK_HOOD_ON_FULL_ALT.jpg` | `@SKU_RED_LOOK_HOOD_ON_FULL_ALT` |
+| `DSC00601.jpg` | `SKU_RED_JACKET_HOOD_HALF.jpg` | `@SKU_RED_JACKET_HOOD_HALF` |
+| `DSC00602.jpg` | `SKU_RED_JACKET_HOOD.jpg` | `@SKU_RED_JACKET_HOOD` |
+
+These are now **actual local filenames**. Image node labels inside a Space must still be confirmed after import; typed `@name` is not proof of reference connectivity. Photographs with a wearer should serve only as garment evidence for product-only generation.
 
 ## Observability boundary
 Red inner-facing area/pocket detail is observable in 00571/00575/00583. A **separate internal mesh lining and its attachment geometry are NOT established** by this reviewed folder; fine-grained texture in 00583 is not proof of a detached mesh lining. Do not request a floating separated mesh layer from these photos alone. If independent mesh lining exists, request accurate supplementary evidence (overview open jacket + mesh macro). No invention of layer, color or stitching.
 
-## FIRST TEST — proposed low-overhead direct route
+## FIRST TEST — direct route and observed results
 Physical Image Generator references for jacket-only composition: DSC00571 (opened geometry), DSC00583 (inner-facing surface), DSC00595 or DSC00596 (front/SKU details). Optional DSC00591 for rear geometry only if necessary. One task-specific Text prompt directly connected to Nano Banana Pro; no Assistant required yet. Try a supportless jacket suspended upright, one real front panel aesthetically curved outwards, continuity of seam/zipper/inside surface, no person, no black trousers, no T-shirt, no invented lining.
 QC order: exact jacket silhouette and construction -> authentic visible interior, no invented mesh -> red color and fine-scale surface/shading -> pleasing single sweeping arc and negative space -> photographic plausibility.
-Output-to-output chaining not default. Outputs have not been observed; experiment candidates must not be called validated.
+Output-to-output chaining not default. On 2026-10-21 the user showed three output variants produced from the same inputs: all were standalone red-jacket product-only images without the person; the opened panel varied (flat right-reaching flap in #1, wider open left panel in #2/#3). Observed class-level success: person removal and recognizable red product form. Remaining issues visible: aesthetic control of open-panel arc, neck/hood finish, and inner-material presentation. No isolated A/B validation of named references yet.
