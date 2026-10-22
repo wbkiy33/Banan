@@ -1,7 +1,14 @@
 # HERMES HANDOFF — minimal cross-agent execution contract
 
-**Status:** PILOT 1 VERIFIED BY USER REPORT + REGISTRY CROSS-CHECK / END-TO-END PRODUCTION NOT YET VALIDATED
+**Status:** PILOTS 1/2 DONE; PRIOR JACKSON GENERATION PREFLIGHT SUPERSEDED BY USER PREPARED ARTIFACTS / LIVE PRODUCTION
 **Scope:** ChatGPT Banan (design/QC) ↔ Hermes (authorized local and Magnific execution) ↔ user (requirements/acceptance).
+
+## Priority update — 2026-10-22: stop pilots, start work from user-prepared Photoshop inputs
+Pilot 1 asset verification and Pilot 2 independent reference selection succeeded as bounded checks. Further token-costly Hermes pilots are unnecessary unless a concrete execution failure requires diagnosis. User supplied four prepared references in current ChatGPT conversation: inner red perforated mesh macro, explanatory exterior-textile/mesh composite, accepted clean front red zippered jacket, accepted clean front black trousers. Canonical current requirements/semantic roles in `cases/FASHION_CASE_003/CASE.md`. **Waist cords of black trousers are internal and not visible externally**. The prior next-step proposal to re-generate the basic clean jacket and prior search for a ready jacket are now **SUPERSEDED**: do not prepare or charge for this work unless user specifically reopens it.
+
+These chat-uploaded images are not yet tied to verified on-disk file paths; do not invent `asset_id` registration. If a concrete new production task needs them, resolve their actual Photoshop export paths using a targeted local lookup, then add verified `DERIVED` entries to the existing case ASSETS registry with provenance. Avoid bulk rescans and automatically extending the repository for every exploratory change. A ready-to-use item anchor should carry SKU identity; project/source images remain cross-check authorities for any questionable detail.
+
+Both agents can read Git; no per-chat copy of all knowledge or unconditional Hermes execution is required. Hermes does real platform/file work only when valuable; generate/save only on explicit user instruction and paid calls require new separate cost permission.
 
 ## Purpose
 Pass one production task as a bounded specification, not a conversation history or repository dump. Git `wbkiy33/Banan` is the durable record for Banan's method and accepted case knowledge; the authorized PC stores actual image binaries. Hermes-specific technical instructions remain in its installed Skills. This document does not duplicate those Skills or authorize changes by itself.
