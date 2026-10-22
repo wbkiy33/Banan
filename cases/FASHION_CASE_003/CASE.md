@@ -1,6 +1,6 @@
 # FASHION_CASE_003 — RED STRONG: USER-PREPARED PRODUCT ANCHORS
 
-**Status:** ACTIVE PRODUCTION / SELECTED ITEM-ONLY ANCHORS LINKED; GENERATORS PREPARED, NOT RUN
+**Status:** ACTIVE PRODUCTION / LOCAL REFERENCES CURATED; MAGNIFIC SPACE CLEARED BY USER, NO ACTIVE GENERATOR ASSUMED
 **Updated:** 2026-10-22
 **Scope:** faithful red STRONG jacket and black trousers, primary current task now practical product-only apparel work, not more fantasy/prompt experiments. Magnific Spaces + Nano Banana Pro available only as needed.
 
