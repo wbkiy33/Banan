@@ -21,6 +21,8 @@ User prepared in Photoshop and supplied four **distinct images in the current ch
 
 This project is NOT asking for a static, ever-growing 33-photo master reference pack, automatic cataloging of every generated image, or an endless registry/governance exercise. The user wants a **small, operational, continuously revised selection of the MOST USEFUL visual inputs** for high-fidelity production. AI (ChatGPT for curation/art direction when appropriate; Hermes for economical authorized file/Spaces operations) should manage naming, understanding, selection, brief descriptions, and updating this collection as the user produces better visuals.
 
+**Division of work in this case (2026-10-22):** ChatGPT and user jointly design the library's classification and reference acceptance/learning criteria. Hermes executes the physical folder/manifest workflow and Magnific generations, may make provisional source choices, and reports concrete image/prompt observations and candidate techniques; only reviewed decisions become stable cross-case guidance. The user remains the final aesthetic/SKU acceptance authority. This role boundary refines, not cancels, the currently assigned Hermes kickoff.
+
 **Data sources:** selected real-session photos from the underlying color-corrected 33-photo library, genuinely useful Nano Banana outputs, Photoshop-prepared/retouched images, material macros and explanatory composites. Each can be useful as an authority for a particular dimension (actual SKU parts, front geometry, texture, pose, photographic presentation); generated/edited images do not automatically replace original photographs as product truth. Role and limitations are contextual and can evolve after evidence or user corrections.
 
 **Operational behavior per real task:**
