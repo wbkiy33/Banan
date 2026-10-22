@@ -14,41 +14,7 @@ User's local image collection: the **`col` subdirectory** under a red-garment wo
 
 On user's authorized PC, all 33 color-corrected product JPEGs in the designated `col` directory were **actually renamed in place**, not merely given conceptual aliases. The user screenshot and ZIP were left untouched. Every renamed file's SHA-256 matched its original before/after value. An on-device reversible CSV manifest `SKU_REFERENCE_FILENAME_MAP.csv` stores the full mapping, file sizes and hashes. This case file stores the durable name lookup for subsequent prompts.
 
-| Original name | Actual new filename | Proposed named Spaces mention |
-|---|---|---|
-| `DSC00570.jpg` | `SKU_RED_LOOK_OPEN_WALK_SUNGLASSES.jpg` | `@SKU_RED_LOOK_OPEN_WALK_SUNGLASSES` |
-| `DSC00571.jpg` | `SKU_RED_JACKET_OPEN.jpg` | `@SKU_RED_JACKET_OPEN` |
-| `DSC00572.jpg` | `SKU_RED_LOOK_FRONT_OPEN_SUNGLASSES.jpg` | `@SKU_RED_LOOK_FRONT_OPEN_SUNGLASSES` |
-| `DSC00573.jpg` | `SKU_RED_LOOK_3Q_STANDING_SUNGLASSES.jpg` | `@SKU_RED_LOOK_3Q_STANDING_SUNGLASSES` |
-| `DSC00574.jpg` | `SKU_RED_LOOK_FRONT_STANDING.jpg` | `@SKU_RED_LOOK_FRONT_STANDING` |
-| `DSC00575.jpg` | `SKU_RED_JACKET_OPEN_ALT.jpg` | `@SKU_RED_JACKET_OPEN_ALT` |
-| `DSC00576.jpg` | `SKU_BLACK_TROUSERS_FRONT.jpg` | `@SKU_BLACK_TROUSERS_FRONT` |
-| `DSC00577.jpg` | `SKU_BLACK_TROUSERS_3Q.jpg` | `@SKU_BLACK_TROUSERS_3Q` |
-| `DSC00578.jpg` | `SKU_BLACK_TROUSERS_LOWER_LEG_DETAIL.jpg` | `@SKU_BLACK_TROUSERS_LOWER_LEG_DETAIL` |
-| `DSC00579.jpg` | `SKU_BLACK_TROUSERS_LOGO.jpg` | `@SKU_BLACK_TROUSERS_LOGO` |
-| `DSC00580.jpg` | `SKU_BLACK_TROUSERS_UPPER_FRONT.jpg` | `@SKU_BLACK_TROUSERS_UPPER_FRONT` |
-| `DSC00581.jpg` | `SKU_BLACK_TROUSERS_WAIST.jpg` | `@SKU_BLACK_TROUSERS_WAIST` |
-| `DSC00582.jpg` | `SKU_BLACK_TROUSERS_CUFF_SHOE_DETAIL.jpg` | `@SKU_BLACK_TROUSERS_CUFF_SHOE_DETAIL` |
-| `DSC00583.jpg` | `SKU_RED_JACKET_INSIDE_DETAIL.jpg` | `@SKU_RED_JACKET_INSIDE_DETAIL` |
-| `DSC00584.jpg` | `SKU_RED_LOOK_WALK_ZIPPED.jpg` | `@SKU_RED_LOOK_WALK_ZIPPED` |
-| `DSC00585.jpg` | `SKU_RED_LOOK_HOOD_TOUCH.jpg` | `@SKU_RED_LOOK_HOOD_TOUCH` |
-| `DSC00586.jpg` | `SKU_RED_LOOK_FRONT_ARMS_CROSSED.jpg` | `@SKU_RED_LOOK_FRONT_ARMS_CROSSED` |
-| `DSC00587.jpg` | `SKU_RED_LOOK_FRONT_STEP.jpg` | `@SKU_RED_LOOK_FRONT_STEP` |
-| `DSC00588.jpg` | `SKU_RED_LOOK_3Q_ZIPPED.jpg` | `@SKU_RED_LOOK_3Q_ZIPPED` |
-| `DSC00589.jpg` | `SKU_RED_LOOK_3Q_HAND_ON_HIP.jpg` | `@SKU_RED_LOOK_3Q_HAND_ON_HIP` |
-| `DSC00590.jpg` | `SKU_RED_LOOK_FRONT_ZIPPED.jpg` | `@SKU_RED_LOOK_FRONT_ZIPPED` |
-| `DSC00591.jpg` | `SKU_RED_JACKET_BACK.jpg` | `@SKU_RED_JACKET_BACK` |
-| `DSC00592.jpg` | `SKU_RED_LOOK_REAR_3Q.jpg` | `@SKU_RED_LOOK_REAR_3Q` |
-| `DSC00593.jpg` | `SKU_RED_LOOK_FRONT_HANDS_LOW.jpg` | `@SKU_RED_LOOK_FRONT_HANDS_LOW` |
-| `DSC00594.jpg` | `SKU_RED_JACKET_FRONT_3Q.jpg` | `@SKU_RED_JACKET_FRONT_3Q` |
-| `DSC00595.jpg` | `SKU_RED_JACKET_FRONT.jpg` | `@SKU_RED_JACKET_FRONT` |
-| `DSC00596.jpg` | `SKU_RED_JACKET_FRONT_MACRO.jpg` | `@SKU_RED_JACKET_FRONT_MACRO` |
-| `DSC00597.jpg` | `SKU_RED_JACKET_POCKET.jpg` | `@SKU_RED_JACKET_POCKET` |
-| `DSC00598.jpg` | `SKU_RED_JACKET_SLEEVE_CUFF_DETAIL.jpg` | `@SKU_RED_JACKET_SLEEVE_CUFF_DETAIL` |
-| `DSC00599.jpg` | `SKU_RED_LOOK_HOOD_ON_FULL.jpg` | `@SKU_RED_LOOK_HOOD_ON_FULL` |
-| `DSC00600.jpg` | `SKU_RED_LOOK_HOOD_ON_FULL_ALT.jpg` | `@SKU_RED_LOOK_HOOD_ON_FULL_ALT` |
-| `DSC00601.jpg` | `SKU_RED_JACKET_HOOD_HALF.jpg` | `@SKU_RED_JACKET_HOOD_HALF` |
-| `DSC00602.jpg` | `SKU_RED_JACKET_HOOD.jpg` | `@SKU_RED_JACKET_HOOD` |
+Canonical machine-readable registry for all 33 source images: [`ASSETS.jsonl`](ASSETS.jsonl). Each entry has a stable `asset_id`, actual filename, prior filename, local relative path, SHA-256, visible evidence, evidence limits and preferred uses. The on-device `SKU_REFERENCE_FILENAME_MAP.csv` is a verified reversible rename manifest/snapshot, not an independent mutable canonical catalog. The source images remain local; Git stores their metadata.
 
 These are now **actual local filenames**. Image node labels inside a Space must still be confirmed after import; typed `@name` is not proof of reference connectivity. Photographs with a wearer should serve only as garment evidence for product-only generation.
 
