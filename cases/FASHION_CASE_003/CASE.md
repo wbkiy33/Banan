@@ -1,11 +1,22 @@
-# FASHION_CASE_003 — RED STRONG PRODUCT-ONLY CREATIVE
+# FASHION_CASE_003 — RED STRONG: USER-PREPARED PRODUCT ANCHORS
 
-**Status:** ACTIVE / FIRST DIRECT GENERATIONS OBSERVED
-**Updated:** 2026-10-21
-**Scope:** Magnific Spaces -> Nano Banana Pro Image Generator; photographic impossible-product presentation of the red STRONG jacket, optionally later the black trousers.
+**Status:** ACTIVE PRODUCTION / USER-PREPARED ANCHORS (UNLINKED LOCAL FILES)
+**Updated:** 2026-10-22
+**Scope:** faithful red STRONG jacket and black trousers, primary current task now practical product-only apparel work, not more fantasy/prompt experiments. Magnific Spaces + Nano Banana Pro available only as needed.
 
-## Objective / current requirement
-Develop varied aesthetically controlled, physically impossible yet convincingly photorealistic product-only imagery of the **actual red STRONG jacket / black trousers SKU** from the user's color-corrected source photos. Garment identity, authentic textile appearance, seams, silhouette, construction and color must not be changed for artistry. Do not copy unrelated navy SKU truth from CASE_002. Artistic presentation, supportless suspension, environment and non-SKU spatial arrangement may vary. First experiment: elegantly sculptural opening of the jacket to reveal genuinely observable inner surfaces.
+## Current accepted requirement — 2026-10-22 (supersedes older exploratory proposals)
+User prepared in Photoshop and supplied four **distinct images in the current chat**, serving these roles:
+1. **INNER_RED_MESH_MACRO** — actual red perforated mesh macro of inner-facing fabric, holes/scale, shade and thread appearance. User-supplied supplied-detail authority for this inner mesh only; do NOT turn smooth outer jacket material into perforated mesh. Does not by itself establish the extent, exact sewn mounting or layers of the mesh throughout the jacket.
+2. **RED_OUTER_FABRIC_AND_MESH_EXPLAINER** — enlarged smooth red outer fabric beside dark center zipper, with a separate red mesh inset swatch. Composite/explanatory image, not proof the inset is located exactly at that position or is the external jacket shell. Supports clear semantic separation of exterior textile versus interior mesh.
+3. **RED_JACKET_CLEAN_FRONT_PHOTOSHOP** — user-prepared, visually accepted baseline depiction of the *exact* red zipped STRONG jacket without person, hanger or prop. Straight frontal symmetrical product presentation, natural hood, sleeves, cuffs, black zipper, chest logo, restrained lighting. It is intended as source/anchor for future creative posing and settings, **not** something to pay to regenerate from scratch. SKU truth still cross-checkable against source photography if a detail is disputed. Current form is intentionally calm, without dynamic aesthetic posing; creative motion can be developed in later tasks.
+4. **BLACK_TROUSERS_CLEAN_FRONT_PHOTOSHOP** — user-prepared visually accepted baseline item-only full-length black trousers with two separate natural legs, clean front, waistband and elastic ankle cuffs, no person or shoes. **Explicit current requirement: waist drawcords are internal and NOT visible in ordinary external presentation. Do not add dangling/external cords.** Prior photo `SKU_BLACK_TROUSERS_WAIST.jpg` exposes a drawcord for feature demonstration only, not a mandate to show external strings.
+
+**Physical provenance boundary:** these are supplied in-chat visual references and described as Photoshop-prepared by user. Their individual true filenames, definitive exported binary paths and hashes have **not yet been verified**. Do NOT claim they are already `ASSETS.jsonl` file-backed entries. The existing 33 original/color-corrected photo records remain valid. Targeted local directory inspection identified possible layered PSDs `img/wrk/красный/ab/брюки и толстовка.psd` and `img/wrk/красный/ab/брюки и толстовка2.psd`; these are **UNVERIFIED CANDIDATES**, not established matches to the four images. Verify exact paths only when required to execute a real task. Do not rename/move images merely for registry bureaucracy.
+
+**Current working mode:** Stop the chain of pilot audits and unwanted repeated analysis. ChatGPT can develop task-specific methods/QC and work directly with authorized PC/Git; Hermes is primarily the economical operator for actual Magnific graph actions and local file operations when useful. Human is acceptance authority and Photoshop editor. ChatGPT Banan new chats read this CASE first via `runtime/SOURCE_INDEX.md`. No need to send all historical failed prompts to Hermes. Paid image runs always require explicit cost confirmation. Photoshop-approved product views should not be replaced by speculative one-shot item extraction. New creative briefs can be assigned without reopening obsolete stone/water/lens experiments.
+
+## Previous exploratory goal — historical, superseded by current task
+Explored photorealistic impossible-product artistic presentation. Earlier trials and their observations below remain evidence, not current user production direction.
 
 ## SOURCE OF TRUTH
 User's local image collection: the **`col` subdirectory** under a red-garment working-image directory. 33 color-corrected DSC00570–DSC00602 JPEGs and one screenshot. The earlier parent directory and `ab` graphics are **not authoritative**. The local directory path is deliberately not persisted in public repo.
