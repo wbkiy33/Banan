@@ -3,7 +3,7 @@
 **Status:** RETROSPECTIVE USER-SUPPLIED RESULTS / NOT VALIDATED RULE
 **Date:** 2026-10-22
 **Surface/model:** user reports Magnific Spaces Image Generator with Nano Banana Pro; exact backend/config unverified
-**Source:** two user-supplied screenshots in the Banan conversation, showing three outputs each (nodes `Image Generator #3 (1..3)` and `Image Generator #4 (1..3)`). Original output files, seeds, raw image-reference connections, exact cost, settings and reproducible asset IDs are unavailable here.
+**Source:** three user-supplied screenshots in the Banan conversation, showing 3 + 3 + 2 outputs (nodes `Image Generator #3 (1..3)`, `Image Generator #4 (1..3)`, and `Image Generator #5 (1..2)`). Original output files, seeds, raw image-reference connections, exact cost, settings and reproducible asset IDs are unavailable here.
 **Contour:** background lighting / studio backdrop, no apparel or human subject. Separate from existing apparel SKU truth.
 
 ## Question
@@ -53,3 +53,30 @@ There is a conspicuous morphology change between A and B screenshots, consistent
 Keep the best original B1-03 output as a candidate visual anchor, *not a validated reusable scheme*. Next one-factor editing probe: preserve B1-03 framing, light-band count/placement and wall/floor geometry; alter only ambient exposure/tonal separation to achieve deeper shadows without losing plaster texture or changing beam geometry. Compare to unchanged B1-03 and record geometry drift and fidelity. Alternative matched from-scratch runs should use fixed references/settings and prompts differing only by one variable if practical.
 
 Do not claim Nano Banana Pro is economically better or worse than Photoshop yet. Photoshop layered lighting mask versus generative output is a later workflow comparison with cost/reusability QC.
+
+## Run C — reference-guided tonal adjustment (Image Generator #5)
+**Input:** User reports proceeding from selected `Image Generator #4 (3)` result, using the previously supplied edit prompt that requests preservation of wall/floor geometry, camera, existing diagonal light pattern; change ambient illumination/tonal separation only. Two screenshots outputs: `Image Generator #5 (1)` and `#5 (2)`. The full exact prompt is reproduced below. Underlying graph/reference wiring, seed and engine settings are not independently confirmed.
+
+```text
+Use the connected image as the visual reference for this exact studio composition.
+
+Preserve the camera viewpoint, wall and floor geometry, surface texture, and the existing diagonal sunlight pattern.
+
+Change only the photographic lighting balance.
+
+Reduce the ambient illumination on the surrounding wall, creating deeper, richer cool-gray midtones and shadows. Keep the existing sunlight bands comparatively bright, naturally luminous and softly feathered.
+
+Create stronger separation between direct sunlight and ambient shadow, with subtle reflected illumination remaining in the dark areas.
+
+Preserve realistic plaster texture and tonal detail throughout. The light must appear to illuminate a real physical surface, not resemble white graphic shapes or a digital glow effect.
+
+Sophisticated, atmospheric luxury fashion photography with controlled exposure and rich tonal depth.
+
+Do not introduce new light bands, windows, objects or architectural features. Do not change the camera, composition or shape of the existing light pattern.
+```
+
+**Observed outcome from screenshot:** both outputs have substantially deeper, cooler midtones/shadows than `#4 (3)`, with luminous warm diagonal sunlight. Main wall/floor setup and overall beam direction/position remain visually comparable. No obvious new windows/objects. Plaster texture continues to read at screenshot scale. Between C1 and C2, C2 appears slightly deeper/cooler with restrained warm light; subjective preferred candidate C2. Pixel-identical registration, exact beam edge preservation and colorimetry are NOT verified, because screenshots instead of independent full-resolution files were supplied.
+
+**Interpretation:** successful bounded example of reference-guided tonal/light-balance edit without major visible scene redesign. Does not establish deterministic relighting, cross-case repeatability, physical accuracy, exact geometry lock, or economic superiority over Photoshop.
+
+**Next decision:** retain `Image Generator #5 (2)` as a promising accepted-for-review candidate; avoid further aimless tonal generations. Compare a non-generative editable Photoshop lighting/Curves implementation against the same base image, recording quality and effort. Separately test final apparel insertion under coherent lighting when a concrete SKU/target photo is supplied. Do not promote to validated cross-case rule absent replicated evidence.
