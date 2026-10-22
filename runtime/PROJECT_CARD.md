@@ -25,6 +25,9 @@ Semantic authority and physical representation are different. Split or add physi
 ## Production prompt execution safeguard
 Mandatory silent preflight for PRODUCT/prompt work: actual named and connected references -> per-reference truth and incidental boundaries -> observed vs reconstructed features -> representation suitability -> active SKU/material QC -> minimum-sufficient runtime. A textual `@node_name` is a semantic link, not a proven platform binding. After a failed generation, diagnose the relevant failure and revise the smallest effective factor; no automatic prompt inflation or quality guarantees. Detailed PRODUCT contract: `06_PATTERNS/active/FASHION_PRODUCT_TRIPTYCH_PREPARATION.md`.
 
+## Per-SKU local working-reference convention
+Use `AI_REFERENCES/` as the same-name **curated production folder** within each concrete SKU/color-variant working directory, created only when useful for an active task. Minimal layout: `active/`, `candidates/`, `archive/`, and local `INDEX.jsonl`. The index holds only selected useful images, their actual file/parent path or source ID, roles, trust limits and status. Source photographs and larger provenance remain in their existing archive/Git case ASSETS; no full duplication, new semantic PRODUCT authority, automatic bulk ingestion or mandatory generator inputs. The local folder is an execution interface; Git case records durable production truth and the convention, not every exploratory item.
+
 ## Current rebuild stage
 Read only from `01_ROADMAP/PROGRESS.md`. P2–P5 now operate as one iterative evidence loop under `DEC-20260926-017`.
 
