@@ -1,6 +1,6 @@
 # PROJECT_CARD — CURRENT STATE
 
-**Updated:** 2026-10-21
+**Updated:** 2026-10-22
 **Status:** rebuild evidence loop; compact current-state owner
 
 ## Scope
@@ -45,7 +45,7 @@ These are working contracts/candidates with bounded scope; do not infer universa
 
 ## Production cases
 Current active production case:
-- `cases/FASHION_CASE_003/CASE.md` — red STRONG jacket + black trousers, product-only impossible-photography exploration; color-corrected local references; first artistic open-jacket test pending.
+- `cases/FASHION_CASE_003/CASE.md` — red STRONG jacket + black trousers: active Photoshop-prepared item-only anchors, newly supplied inner red mesh macro/composite; no visible external trouser drawcord; historical impossible-product experiments retained as evidence only.
 
 Other persisted cases:
 - `cases/FASHION_CASE_002/CASE.md` — dark-navy tracksuit cover series using one accepted person+outfit anchor;
