@@ -4,6 +4,9 @@
 **Updated:** 2026-10-22
 **Scope:** faithful red STRONG jacket and black trousers, primary current task now practical product-only apparel work, not more fantasy/prompt experiments. Magnific Spaces + Nano Banana Pro available only as needed.
 
+## CURRENT SPACE RESET — 2026-10-22 (user report)
+The user reports having **cleared the Magnific production Space `красный`** in Project `STRONG` and intends to open a fresh Hermes session. Treat all previously recorded nodes, physical edges, prepared generators and run quotations as **historical**, not present/current. Actual empty graph is user-reported and not independently read back. This resets only the Spaces canvas: local `AI_REFERENCES/` image copies/`INDEX.jsonl` and product/source truths are NOT reported deleted and remain the working source library. The three failed `STRONG_RED_JACKET_OPEN_ANCHOR_V1` outputs are rejected. Do not auto-rebuild the rejected branches, run paid tools, or move files based on old tickets. Next artistic solution is to be specified jointly by user and ChatGPT; Hermes is the authorized Spaces/local executor and evidence reporter. In a fresh session, load only startup routing, this current case and the up-to-date opening handoff, and wait for a specific production request. `AI_REFERENCES/PRODUCTION_READY.md` contains prior branch descriptions; do not treat those descriptions as currently executed or ready-to-run node bindings.
+
 ## User-supplied illustrative production materials — 2026-10-22
 User prepared in Photoshop and supplied four **distinct images in the current chat**, serving these roles:
 1. **INNER_RED_MESH_MACRO** — actual red perforated mesh macro of inner-facing fabric, holes/scale, shade and thread appearance. User-supplied supplied-detail authority for this inner mesh only; do NOT turn smooth outer jacket material into perforated mesh. Does not by itself establish the extent, exact sewn mounting or layers of the mesh throughout the jacket.
