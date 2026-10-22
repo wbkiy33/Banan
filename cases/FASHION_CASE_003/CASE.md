@@ -1,6 +1,6 @@
 # FASHION_CASE_003 — RED STRONG: USER-PREPARED PRODUCT ANCHORS
 
-**Status:** ACTIVE PRODUCTION / USER-PREPARED ANCHORS (UNLINKED LOCAL FILES)
+**Status:** ACTIVE PRODUCTION / SELECTED ITEM-ONLY ANCHORS LINKED; GENERATORS PREPARED, NOT RUN
 **Updated:** 2026-10-22
 **Scope:** faithful red STRONG jacket and black trousers, primary current task now practical product-only apparel work, not more fantasy/prompt experiments. Magnific Spaces + Nano Banana Pro available only as needed.
 
@@ -47,6 +47,16 @@ The user wants premium high-realism, physically coherent editorial apparel image
 **Local working set convention:** within this SKU's red working-image directory, Hermes is to create `AI_REFERENCES/` when beginning the first actual task, with `active/`, `candidates/`, `archive/` and local `INDEX.jsonl`, following the compact global convention in `runtime/PROJECT_CARD.md`. Copy/select only relevant verified visuals; leave source JPEGs, PSDs and the user's `разное` intact. Cross-link to existing `cases/FASHION_CASE_003/ASSETS.jsonl` IDs only when appropriate. The operative dossier is case truth plus selected supporting SKU evidence, **not** a mandate to transmit the full repository or all photo records to Nano Banana Pro. A floating creative shot is not required to be a standardized PRODUCT triptych.
 
 **Hermes kickoff:** current specific authorization is targeted file inspection, non-destructive creation/population of the local working folder/manifest, and preparation of separate jacket/trousers generation briefs and safe node configurations. Paid Magnific execution requires explicit subsequent cost approval. Route via current ticket at `runtime/HERMES_HANDOFF.md`; two earlier pilots are finished. User acceptance authority remains with the user.
+
+## Actual on-device production checkpoint — 2026-10-22 (Hermes report + local file review)
+Hermes reported a non-destructive intake of three user-prepared visuals from `img/wrk/красный/разное/`. The assistant independently read the resulting local `AI_REFERENCES/INDEX.jsonl`, `PRODUCTION_READY.md`, and reduced visual previews of the two active input files. Present selection:
+- Jacket: `AI_REFERENCES/active/STRONG_RED_JACKET_PREPARED_FRONT.png` ← `разное/брюки-и-толстовка_20261022_114359.png`; 1792 × 2400. Visually coherent complete zipped red jacket. Source also contains background water droplets and gray patches, which are **incidental** and should not reappear.
+- Trousers: `AI_REFERENCES/active/STRONG_BLACK_TROUSERS_PREPARED_FRONT.png` ← `разное/брюки-и-толстовка_20261022_114307.png`; 1792 × 2400. Visually coherent black full-length trousers without external drawcords. Rectangular gray backing is **incidental**.
+- Material control only: `AI_REFERENCES/candidates/STRONG_RED_OUTER_AND_MESH_EXPLAINER.png` ← `разное/col-red_20261022_115819.png`; not a generator input. Remaining unselected source files are not automatically cataloged. Individual export ancestry still partially unknown. Local index owns exact physical paths/hashes/status, not the Git source-photo archive.
+
+Hermes' `PRODUCTION_READY.md` records two **separate prepared, not executed** Magnific generators in Space `a2f626ec-4be7-4beb-b384-cad0cca78a7c`: jacket `99ecb80f-cebf-466c-9971-c37562888d72` with a single image source; trousers `ff2ed3ec-2e13-4b00-b16f-289e0c9a16b6` with a different single source. Hermes reports read-back of edges/prompt/model/settings and exact `singular` simulation 75 credits each (150 for both). This graph/cost evidence is **operator-reported**, not independently read from the Magnific service in this checkpoint. Label reported as **Google Nano Banana Pro**, provider-internal Spaces slug `imagen-nano-banana-2`; mapping is not independently established from public Google model IDs and must not be inferred from the slug. `Smart Prompt=false` was submitted but could not be confirmed by read-back. 3:4 / 2K; no seed; neither generator run. Paid run still requires explicit separate user consent.
+
+The two inputs' static frontal silhouettes make **insufficient visible fabric movement/flat product presentation** a distinct artistic QC risk even if SKU fidelity passes. First run should assess whether the intended airy asymmetric form actually appears; do not call a modest rotation an accepted floating editorial result. No reusable prompting claim yet.
 
 ## Previous exploratory goal — historical, superseded by current task
 Explored photorealistic impossible-product artistic presentation. Earlier trials and their observations below remain evidence, not current user production direction.
