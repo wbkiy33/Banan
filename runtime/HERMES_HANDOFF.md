@@ -69,3 +69,15 @@ User supplied Hermes' read-only output. Hermes independently selected four case 
 **Not allowed:** mutations of local files, registry, project/Skills or Spaces graph; uploads; paid generation; subjective user acceptance; new project/research work.
 
 **Return:** up to 3 strongest candidates with exact local path or Spaces IDs/creation identifiers and narrow QC PASS / FAIL / UNKNOWN, plus the cheapest next action and which generator(s) still need preparation. Do not confuse repeated display labels like Image Generator #29 with unique identities.
+
+## Preflight outcome — 2026-10-22 (Hermes report via user)
+Hermes reported checking exactly three existing candidates for clean red STRONG jacket against the front/full and front-detail source photos:
+- `img/wrk/красный/ab/1/01.png` — rejected: person present, jacket open, advertisement.
+- Magnific Creation `s7WAxkjl8e` — front zipped jacket without person, but logo altered, shinier exterior than source, hanger inside hood.
+- Magnific Creation `O6eTwUfynm` — no person, but altered drawcord-tip appearance, pronounced gloss, hanger occluding hood.
+Hermes located the latter two in existing Space `STRONG - красный`, ID `a2f626ec-4be7-4beb-b384-cad0cca78a7c`. These details are Hermes' reported visual QC, **not independent assistant inspection of the exact creations**. Verdict: NOT FOUND in bounded 3-item sample, not a global library absence claim. Nothing changed or paid.
+
+### Next authorized step — Magnific setup and pre-run quote, NOT a generation
+Goal: prepare a reproducible **single jacket-only** photorealistic product render of real red STRONG jacket, fully zipped, normal proportions, no wearer, hanger, mannequin, props or support. Exact connected refs: `STRONG-RED-DSC00595` for frontal silhouette/zipper/logo/construction and `STRONG-RED-DSC00596` for fine red exterior fabric and front details; additional ref only if a concrete QC gap justifies it. Person, pose and background in originals are incidental. The geometry of an **unoccupied hood** is partly inferred (not known from front refs), so QC realistic drape and size rather than claiming exact unseen truth. Logo letterforms or drawcord tips may be corrected locally if the garment remains SKU-coherent; material appearance, jacket fit, cuff/zipper/pockets are gating, not cosmetic.
+
+Hermes should first check the actual existing Space/generator graph to choose minimal safe edit (re-use a suitable existing node, or separate non-destructive generator node if warranted); do not mutate other working branches. If user authorizes setting up the node, patch/configure **only the requested target branch**; verify physical reference edges and generated node settings; show the exact brief/runtime prompt, model/aspect/resolution and current real-node cost simulation. User's authorization to PREPARE is not authorization to RUN; paid generation requires separate fresh cost consent. If no safe target can be prepared without further permission, return plan and quote, without changes.
