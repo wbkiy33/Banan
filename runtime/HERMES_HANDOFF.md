@@ -10,6 +10,13 @@ These chat-uploaded images are not yet tied to verified on-disk file paths; do n
 
 Both agents can read Git; no per-chat copy of all knowledge or unconditional Hermes execution is required. Hermes does real platform/file work only when valuable; generate/save only on explicit user instruction and paid calls require new separate cost permission.
 
+## Cross-agent authority — user/ChatGPT curate, Hermes executes and discovers (2026-10-22)
+User + ChatGPT Banan jointly specify artistic intent, SKU-source truth, the **schema and selection policy** for living reference libraries, acceptance gates, and what operational learning is worth preserving. Hermes implements the agreed file structure, handles local images/Spaces nodes, optimizes actual production work and suggests useful prompting or reference-selection discoveries. It is **not** asked to design a new ontology, promote a prompt as universal, bulk-record exploratory outputs, or run governance audits. Operator may record new files as provisional `candidate` for the current task; promoting a doubtful item to reliable SKU authority or generalizing a prompting rule requires ChatGPT/user review.
+
+For every meaningful executed generation, return economical evidence rather than a retrospective essay: input file paths/IDs and actual connected Space nodes; exact runtime prompt; relevant model/settings and run cost; output ID/path; observed passes/fails against the case's QC; relevant changed variable(s) versus an actual prior run; proposed lesson if any, labeled observation/hypothesis/limited candidate. Do not claim isolated effects from uncontrolled multi-variable changes. Capture at most a reusable successful prompt **with its actual inputs, limitations and result**; words alone are rarely a portable recipe. Save/notify only results that materially affect the next run or future reuse. Hermes may recommend learning, but ChatGPT/user evaluate and accept durable guidance.
+
+**Existing STRONG execution ticket remains active.** This role clarification does not pause local organization or non-paid Spaces preparation and does not authorize paid generation.
+
 ## CURRENT EXECUTION TICKET — 2026-10-22 — STRONG floating apparel (supersedes old clean-item preflight)
 **case:** `FASHION_CASE_003`. Read current `cases/FASHION_CASE_003/CASE.md` and, only for SKU disputes, `ASSETS.jsonl`. Do not redo two completed Hermes pilots or historical stone/water/lens experiments. User supplied already-clean Photoshop apparel bases; prioritize them over worn-photo extraction where their actual file/visual QC is established.
 
