@@ -1,6 +1,6 @@
 # HERMES HANDOFF — minimal cross-agent execution contract
 
-**Status:** PILOT / NOT VALIDATED FOR REPEATED EXECUTION
+**Status:** PILOT 1 VERIFIED BY USER REPORT + REGISTRY CROSS-CHECK / END-TO-END PRODUCTION NOT YET VALIDATED
 **Scope:** ChatGPT Banan (design/QC) ↔ Hermes (authorized local and Magnific execution) ↔ user (requirements/acceptance).
 
 ## Purpose
@@ -41,3 +41,19 @@ For `cases/FASHION_CASE_003`, locate exactly:
 Use the case ASSETS registry to resolve both current filenames and paths under the STRONG family image root. Verify both files exist on the authorized PC and optionally that their SHA-256 matches the registry. Report succinctly what each image visibly establishes and cannot establish, and whether Hermes can independently read current case and asset metadata from Git. Do not change the Hermes project boundary, any Skill, a Magnific graph, source files, or the registry. Do not create images or run generators.
 
 **Success:** Hermes correctly resolves the two IDs using the existing registry, confirms file state, recognizes scope/limitations, and returns a concise checkable report without redundant exploration.
+
+## Pilot 1 outcome — 2026-10-22
+User provided Hermes' read-only PASS report. Hermes reports authenticated GitHub read of handoff, active CASE and ASSETS; local existence and SHA-256 verified for:
+- `STRONG-RED-DSC00595` -> `SKU_RED_JACKET_FRONT.jpg`, 354569 bytes, `d75430d1154d2831a73dfba751b961139e08553ae649d8b944711feca885f412`
+- `STRONG-RED-DSC00576` -> `SKU_BLACK_TROUSERS_FRONT.jpg`, 375950 bytes, `4431a3276048923ee880cb0b478873892b1db69ed5d68998ad32b6992e92fa1d`
+
+Assistant independently cross-checked all cited asset IDs, filenames, sizes, SHA-256 and the fact the case points to the asset registry against current GitHub metadata. Reported execution claims about Hermes and its local visual review come from the user's verbatim Hermes report, not direct independent inspection of the Hermes process. User reported no paid operation or file changes. Proven: handoff/read/lookup path once, not optimal image selection or cheap repeatability.
+
+## Pilot 2 — independent asset selection / READ ONLY
+**Production intent:** prepare a photorealistic premium studio presentation of the exact red STRONG jacket and black STRONG trousers: two separate intact items side by side, no person or mannequin, no overlapping, consistent natural apparel scale, soft even light in a bright neutral space, **no fantasy**. The user rejected prior single-generation long and short prompts due to unpredictable geometry. Accepted production proposal in the active case is independent jacket and trouser preparation, SKU QC and precise compositing when needed. Avoid forcing one-step synthesis or an unnecessary Photoshop step if a suitable accepted source already exists.
+
+**Hermes tasks:** Resolve the active case and search ASSETS metadata for evidence coverage. **Do not supply asset IDs in advance**: select at most 5 specific sources by their registered IDs, list for each what it defines and what incidental detail must not transfer. Explain whether source coverage is sufficient and any remaining unknowns (especially unworn hood/trouser shape, exact material). Propose an economical 2–4-step method and one clear QC acceptance gate per artifact. Be explicit what is actually observable vs to be reconstructed; distinguish reusable accepted imagery from unverified generations. Give brief estimated operational effort (number of visual image reads and generator actions planned); do not invent a currency price or future result.
+
+**Permissions:** READ ONLY; no changes to Skills, repositories, local files, projects, Spaces or graphs; no uploads, generations, paid calls, or acceptance promotions.
+
+**Return:** selected IDs and roles, minimum execution plan, QC / uncertainties, approximate number of images to open or generations needed, blockers if any. Target one-screen report with no duplicated repository dump. Success requires independent sensible evidence selection and a plan consistent with the current case, not merely repeating two given front files.
