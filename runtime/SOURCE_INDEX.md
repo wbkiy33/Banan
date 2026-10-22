@@ -11,6 +11,12 @@ Read only:
 
 Then load only the route required by the actual task.
 
+## Cross-agent Hermes execution handoff
+When handing a bounded task from ChatGPT Banan to Hermes, read:
+- `runtime/HERMES_HANDOFF.md` — ticket/report shape and the read-only pilot.
+- the case-specific canonical owner and its asset registry, only as needed.
+
+
 ## Production case
 When the task explicitly continues a persisted production case:
 - `cases/<CASE_ID>/CASE.md`
