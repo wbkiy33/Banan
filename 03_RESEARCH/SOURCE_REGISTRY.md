@@ -1,7 +1,7 @@
 # SOURCE_REGISTRY
 
 **Status:** active source catalog  
-**Updated:** 2026-08-28
+**Updated:** 2026-10-23
 
 ## Source classes
 - `OM` — official Magnific current source
@@ -204,6 +204,31 @@ Boundary: product-imaging standard, not generative-model optimum.
 URL: https://www.shopify.com/blog/clothing-photography  
 Supports: alternate views and close-ups expose product information/details.  
 Boundary: professional capture guidance, not Nano Banana Pro causal evidence.
+
+
+### PS-003 — Jodi Jones: primary professional case study
+URLs:
+- https://www.jodijonesstudio.com/genai
+- https://www.skool.com/aicreativestudio/new-color-light-lens-language
+- https://www.skool.com/aicreativestudio/new-the-riviera-cut-full-workflow-prompts
+Supports: author-reported visual-language extraction, art-direction contrast, role-specific plates/character sheets and edited campaign construction.
+Boundary: artist claims and public lesson summaries; not evidence of Nano Banana Pro in Magnific Spaces or of exact SKU fidelity.
+
+### PS-004 — Jodi Jones: hero-image and TWIN process accounts
+URLs:
+- https://www.linkedin.com/posts/photographerjodijones_luxuryfashion-creativedirection-aivisualstorytelling-activity-7440395639890358272-6qLZ
+- https://www.linkedin.com/posts/photographerjodijones_aicreativedirection-aifilm-brandcreative-activity-7452172162322522112-jO0t
+Supports: author-reported expansion from hero image into a shot series and task-specific tools for one production.
+Boundary: not a verified success rate, prompt, cost, quality or universal staging rule.
+
+### PS-005 — Luma Skills: adjacent vendor workflow documentation
+URLs:
+- https://lumalabs.ai/learning-center/articles/luma-skills-and-repeatable-workflows
+- https://lumalabs.ai/jodijones-skill
+Supports: generic Luma Skills packaging, customization/fork mechanisms and public entry to Jodi Jones's House Of Style.
+Boundary: Luma is not Magnific Spaces; read-only Jones Skill body, export rights and exact implementation not established.
+
+Research record: `03_RESEARCH/JODI_JONES_AI_FASHION_METHODS_20261023.md`.
 
 ---
 
