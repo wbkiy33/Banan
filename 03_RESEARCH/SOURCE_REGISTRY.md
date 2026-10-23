@@ -191,6 +191,14 @@ URL: https://openaccess.thecvf.com/content/CVPR2024/html/Han_The_More_You_See_in
 Supports: additional 2D views can improve instance-specific 3D understanding/reconstruction compared with a single image.  
 Boundary: object-focused research and different architecture; supports information-value principle, not a fixed environment reference count.
 
+### PR-010 — Style-content separation in reference-based generation
+URLs:
+- https://arxiv.org/abs/2308.06721 — IP-Adapter
+- https://arxiv.org/abs/2404.02733 — InstantStyle
+- https://arxiv.org/abs/2407.00788 — InstantStyle-Plus
+Supports: distinct visual/text conditioning, style-content disentanglement, separation of style / spatial layout / semantic content, and leakage risks in adjacent architectures.
+Boundary: these models are not proof of Higgsfield STEAL internals or Magnific Spaces / Nano Banana Pro internals.
+
 ---
 
 # Professional / standards
@@ -229,6 +237,17 @@ Supports: generic Luma Skills packaging, customization/fork mechanisms and publi
 Boundary: Luma is not Magnific Spaces; read-only Jones Skill body, export rights and exact implementation not established.
 
 Research record: `03_RESEARCH/JODI_JONES_AI_FASHION_METHODS_20261023.md`.
+
+### PS-006 — Higgsfield Instant / Soul style reference product disclosures
+URLs:
+- https://higgsfield.ai/es/blog/Try-the-New-Image-Reference-Tool-Browser-Extension
+- https://higgsfield.ai/creator-hub/help-center/ai-models/how-do-i-use-soul-to-generate-images
+- https://open.higgsfield.ai/models/higgsfield-ai/soul/v2/image-to-image/api-reference
+- https://chromewebstore.google.com/detail/higgsfield-instant/oohmjaflbknghbidmaoonmchcodhmkgj
+Supports: vendor descriptions of reference style/light/composition, Moodboard light/texture/contrast/color, Soul HEX palette extraction, and Soul 2 API reference-image processing.
+Boundary: STEAL is a vendor-named undisclosed mechanism; API, extension, Moodboard, and Soul are distinct surfaces. No verified accessible hidden style descriptor or prompt export.
+
+Research record: `03_RESEARCH/HIGGSFIELD_INSTANT_STYLE_EXTRACTION_20261023.md`.
 
 ---
 
