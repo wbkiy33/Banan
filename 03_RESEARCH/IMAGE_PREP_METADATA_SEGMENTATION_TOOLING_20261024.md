@@ -108,3 +108,30 @@ Ordinary ChatGPT can inspect **uploaded** sources, design scripts, QC outputs an
 5. **Direct SAM3/3.1:** only after AnyLabeling or baseline underperforms and exact GPU/version/licensing verified. Test a controlled still-image task; do not extrapolate speed benefits from SAM3.1's multi-object video benchmark.
 
 **Decision rule:** Favor observable gains per unit of ongoing burden; no candidate 'validated operational rule' without exact-stack trials across material classes, and do not modify production schemes from these publications.
+
+
+## Focused follow-up — Photoshop CS6 selection capabilities (2026-10-24)
+
+**User environment correction:** Photoshop is **CS6**, not a modern UXP host. Do not propose UXP scripts, UXP plugins, modern Select Subject, Object Selection or the new Select and Mask workspace as CS6 capabilities.
+
+**EXTERNAL_FACT (version-specific):**
+- Photoshop CS6 includes the legacy ExtendScript/JSX DOM, Actions, Action Manager and recordable Photoshop commands through the ScriptingListener plug-in; officially documented selection methods include selection.select, grow/contract, invert, feather, smooth, store/load via alpha channel. VBScript with COM and `Application.DoJavaScriptFile` is documented as an external Windows execution route, not yet tested on user's installation. No obligation to install ScriptListener for standard JSX scripts.
+- CS6 GUI includes Quick Selection (auto-enhance), Color Range (sampled colors, localized color clusters, skin tones and Detect Faces), Refine Edge (Smart Radius, Refine Radius Brush, Shift Edge, Decontaminate Colors, output as layer mask), channels and Calculations/Apply Image; these are 2012 features. UXP Scripts min version 23.5, UXP Plugins min 22; CS6 lacks these APIs.
+- A scripting/action replay is NOT novel image-understanding logic. Quick Selection manual adaptive strokes, mask error correction and hidden garment geometry remain human/model tasks. Action Manager only accesses recordable actions; do not assume fully unattended Refine Edge fine-brush control.
+- Pixel decontamination in Refine Edge modifies boundary RGB values (not only alpha); maintain original SKU reference unchanged and evaluate risk of color/product material distortion.
+
+**Candidate experimental routes:**
+1. Fast existing-CS6 assistant: draft localized Color Range selection on an ROI; channel contrast tests using copies of RGB/Lab channels + Calculations; save several named alpha candidates, inspect on black/white/midgray backgrounds; avoid blanket feather/shift. Test reproducibility first.
+2. External semantic mask + CS6 QC: produce full-canvas grayscale mask (white kept, black removed, intermediate gray semi-transparent) at the *exact* orientation, crop, dimensions and pixel registration of the original. Restore image RGB from source, not a generated/recolored extracted PNG. Use CS6 script or Action Manager to import mask into alpha channel and attach a layer mask on a duplicate; retain original pixels, use manual Refine Edge/brush on transitions.
+3. Low-overhead alternatives to direct SAM3 deployment: OpenCV GrabCut with user-supplied ROI + foreground/background hints is a documented CPU-capable pixel-contrast segmentation; no learned SKU understanding. `danielgatis/rembg` offers CLI / Python / ONNX with CPU backend and dedicated `u2net_cloth_seg` that separates upper/lower/full garment classes, in addition to `birefnet-general`, `isnet-general-use` and SAM ONNX. Inspect individual weights' licenses: rembg wrapper MIT does NOT grant rights for all checkpoints (BRIA needs commercial agreement). Cloth segmentation predicts broad classes, not independently accurate seams/occluded geometry. The 2026 upstream `levindabhi/cloth-segmentation` is archived read-only; four-class mask was trained on a reduced set of labels from 45k iMaterialist Fashion images and 768px-resized input; original repo MIT, but check exact model rights in production. rembg's `Unet2ClothSession` predicts at 768x768, argmax, upscales to original size; do **not** claim original-pixel edge precision or accurate semitransparent matte from that class mask alone.
+
+**Primary sources:**
+- Original CS6 scripting: https://www.songtham.ac.th/managefiles/file/ponlaphatmod/Photoshop-CS6-Scripting-Guide.pdf
+- Original CS6 help: https://helpx.adobe.com/pdf/cs6/photoshop_reference.pdf
+- Adobe API version table: https://developer.adobe.com/photoshop/
+- CS6-oriented ScriptListener: https://helpx.adobe.com/photoshop/desktop/app-integrations/install-scriptinglistener-plug-in.html
+- OpenCV GrabCut: https://docs.opencv.org/4.12.0/d8/d83/tutorial_py_grabcut.html
+- rembg documentation/source: https://github.com/danielgatis/rembg ; https://github.com/danielgatis/rembg/blob/main/rembg/sessions/u2net_cloth_seg.py
+- clothing checkpoint upstream: https://github.com/levindabhi/cloth-segmentation
+
+**Proposed trial, NOT a result:** one same original CS6 source and fixed crop, compare (A) Quick Selection + Refine Edge, (B) channel/Color Range assistance, (C) semantic class mask from cloth U2NET with final CS6 manual refinement. Measure elapsed active work minutes, localized mask false positives/negatives, seams/mesh/hood, residual person, boundary fringing on black/white/midgray and preservation of original garment RGB/material. Hardware, installed versions, COM and GPU state unverified; do not install or change software during research.
