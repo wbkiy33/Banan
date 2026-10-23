@@ -1,6 +1,6 @@
 # SOURCE_INDEX — ROUTER
 
-**Updated:** 2026-10-22
+**Updated:** 2026-10-23
 **Role:** routing only. This file does not own project state, case truth, evidence conclusions or prompt history.
 
 ## Startup
@@ -90,6 +90,13 @@ When a decision depends on current external facts:
 - `00_SYSTEM/WORKING_PROTOCOL.md`
 - `03_RESEARCH/SOURCE_REGISTRY.md`
 - only the task-specific research needed
+
+### Professional AI-fashion art direction / Jodi Jones
+For inspiration, traceable author-reported workflows and candidate tests for art direction:
+- `03_RESEARCH/JODI_JONES_AI_FASHION_METHODS_20261023.md` — Jones primary sources, House Of Style UI/access boundary, style/hero/reference-plate methodology and Banan transfer hypotheses.
+- `03_RESEARCH/SOURCE_REGISTRY.md` — PS-003 to PS-005 source links.
+
+Research only; do not treat as a validated Spaces/Nano Banana Pro rule, automatically load for ordinary production tasks, or replace current case/SKU authority.
 
 ## Controlled experiments
 When a consequential uncertainty needs a matched test:
