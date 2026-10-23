@@ -91,6 +91,10 @@ When a decision depends on current external facts:
 - `03_RESEARCH/SOURCE_REGISTRY.md`
 - only the task-specific research needed
 
+### Image preparation / metadata / segmentation tooling
+For external evidence, integration limits and proposed matched trials of Photoshop Automation, ImageMagick, ExifTool, AnyLabeling and SAM 2/3/3.1:
+- `03_RESEARCH/IMAGE_PREP_METADATA_SEGMENTATION_TOOLING_20261024.md` — research only; not a validated Banan production rule.
+
 ### Professional AI-fashion art direction / Jodi Jones
 For inspiration, traceable author-reported workflows and candidate tests for art direction:
 - `03_RESEARCH/JODI_JONES_AI_FASHION_METHODS_20261023.md` — Jones primary sources, House Of Style UI/access boundary, style/hero/reference-plate methodology and Banan transfer hypotheses.
