@@ -118,4 +118,31 @@ Most valuable missing originals: Jones’s Color/Light/Lens PDF, House Of Style 
 
 Earlier exploration in the same chat also identified **Nick Knight and Simon Foxton, Kelly Boesch, Paul Trillo, Charlie Engman, Roope Rainisto, niceaunties/Wenhui Lim, Lawrence Mai and Leah Fasten** as possible further practitioner-study leads. Those artists’ methods have **not been reverified for this record**; list is a research queue, not authoritative Banan guidance.
 
+## 10. Static-image production focus — follow-up verification (2026-10-24)
+
+**Purpose:** clarify author-reported still-image workflow, input/output boundary and scope of reasonable reconstruction. This section adds new primary-source evidence; it does not assert a complete internal client delivery package.
+
+**JJ-09 — House of Style author walkthrough (LinkedIn):** https://www.linkedin.com/posts/photographerjodijones_luma-aicreative-aifashion-activity-7489003668512600064-d-Hv
+
+**AUTHOR-REPORTED:** A reusable Luma Agents Skill takes a hanger photograph, flat lay, sketch, ordinary product snapshot or accessory image, and generates the item on a high-fashion model within a consistent elevated campaign world. Jones reports using one reusable stylistic workflow across garments/collections for e-commerce/lookbook/editorial visuals; she created the Skill by describing her photographic aesthetic, not by writing code. The promotional claim of a whole lookbook in an afternoon has no independent measurement or documented number of final frames. This is primarily evidence of a visual art-direction system, not exact garment topology/SKU preservation.
+
+**JJ-10 — Full professional services statement:** https://www.jodijonesstudio.com/services
+
+**AUTHOR-REPORTED:** The studio sells pre-production/creative concepting, casting, set/prop styling, photography, high-end retouching/post-production, e-commerce and multi-channel content, with optional motion. **BOUNDARY:** Traditional full-service retouching/production capabilities do not prove which editing tools, passes or packaged deliverables were used in Jones's particular AI-stills campaign.
+
+**JJ-11 — Hero expansion verbal demonstration:** https://www.linkedin.com/posts/photographerjodijones_luxuryfashion-creativedirection-aivisualstorytelling-activity-7440395639890358272-6qLZ
+
+**AUTHOR-REPORTED:** A single compelling hero visual is expanded via prompt-driven systems into different compositions/viewpoints and a broader still-image campaign shot list. The post then discusses motion, but the still-series claim stands independently. **UNKNOWN:** whether every still branches from one visual-only reference, whether additional character/product/style materials enter at each step, number of trials, selection logic or SKU fidelity.
+
+**JJ-12 — Art Directing a Campaign educational teaser:** https://www.skool.com/aicreativestudio?c=6b778657451e45889434aa04b59ff178
+
+**AUTHOR-REPORTED:** Teaching example begins with a coastal feeling, muted coastal colors and the emotional atmosphere; lesson content is not visible without classroom access. Do not infer detailed creative-brief templates or exact intermediate stages.
+
+**STATIC PRODUCTION RECONSTRUCTION (INFERENCE, NOT JONES DISCLOSED CONTRACT):**
+1. Client input package: objective/audience/placement/brand guidelines; independently authoritative product truth (approved SKU photos, construction/details, logos/color/material); optional model/identity/body constraints; art-direction references; output specs and rights/approval conditions.
+2. Working intermediate package: art-direction brief and stylistic language (palette/light/lens/framing/grade); model/styling reference material where relevant; creative concept explorations; accepted hero; proposed campaign shot matrix; named reference roles and generation records; shortlist/retouch notes/QC.
+3. Delivery package: approved final stills + channel-specific crops/variants + optional editable retouch masters/metadata/provenance and QC summary as agreed. **UNKNOWN whether Jones actually supplies any specific filenames, PSDs, layers, prompts, contact sheets, QC reports or generation logs.** Her public portfolio documents advertising-ready images but not client contract deliverables.
+
+**BANAN TRANSFER:** Treat her reusable style process as a candidate layer separate from SKU authority, scene geometry and person/body truth. For exact real-product advertising, test each view against independently evidenced details; stylized visual coherence cannot substitute for SKU verification. Do not assume a mandatory hero-first topology, mandatory number of images or Luma-to-Spaces portability.
+
 **Maintenance:** Update this research owner when new direct evidence arrives; link any controlled results in 04_EXPERIMENTS; keep SOURCE_INDEX routing compact. Do not duplicate this material in runtime or current CASE.md without case-specific need.
