@@ -99,6 +99,10 @@ For external evidence, integration limits and proposed matched trials of Photosh
 For scoped research on fabric defect repair, seamless tile creation, Pattern Stamp, Clone Source, quilting, G'MIC 8bf and material transfer:
 - `03_RESEARCH/PHOTOSHOP_CS6_FABRIC_TEXTURE_REPAIR_SYNTHESIS_20261024.md` — research and proposed tests only; not validated Banan material reconstruction rules.
 
+### Photo-to-faithful fabric swatch: neutral lighting, defect removal, tileable texture
+For specialized image-to-material source preparation (PixPlant Tiling Synth; Substance Sampler Fold Remover / Equalize / Delight / Auto Tiling; TiPGAN; textile diffusion; matched fidelity tests):
+- `03_RESEARCH/PHOTO_TO_FAITHFUL_FABRIC_SWATCH_20261024.md` — standalone external research, independent of Photoshop scripting and production; hypotheses are not validated material truth.
+
 ### Professional AI-fashion art direction / Jodi Jones
 For inspiration, traceable author-reported workflows and candidate tests for art direction:
 - `03_RESEARCH/JODI_JONES_AI_FASHION_METHODS_20261023.md` — Jones primary sources, House Of Style UI/access boundary, style/hero/reference-plate methodology and Banan transfer hypotheses.
