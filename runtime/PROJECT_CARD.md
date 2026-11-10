@@ -81,6 +81,8 @@ UNKNOWNs are not blanket blockers for unrelated production.
 Canonical rebuild instruction:
 - `runtime/REBUILD_ORCHESTRATOR_INSTRUCTIONS.md`.
 
-Verified 2026-09-26: 6688 Unicode characters, below the observed 8000-character Project Instructions limit.
+Verified 2026-11-10: 7247 Unicode characters in Git, below the observed 8000-character Project Instructions limit. **The external ChatGPT Project Instructions field must still be updated manually.**
 
 Git changes do not themselves edit the external ChatGPT Project Instructions field; the repository file is the canonical handoff/source for synchronization until P7 replaces it.
+
+Hermes project `banan` was created/selected on 2026-11-10 with primary local checkout `E:/01_Workspaces/Banan` and GitHub `wbkiy33/Banan` as remote. Existing Hermes product projects remain untouched. Product truth remains in their own folders; this registration does not prove any future session has fetched the latest Git commit.
