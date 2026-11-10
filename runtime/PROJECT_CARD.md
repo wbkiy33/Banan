@@ -1,15 +1,13 @@
 # PROJECT_CARD — CURRENT STATE
 
-**Updated:** 2026-10-22
+**Updated:** 2026-11-10
 **Status:** rebuild evidence loop; compact current-state owner
 
 ## Scope
-- Magnific Spaces;
-- Nano Banana Pro through Spaces Image Generator;
-- apparel high-fidelity;
-- priorities: garment/SKU truth, person identity/body truth, photographic continuity.
+Banan owns **transferable methods, evidence, evaluation and research for high-quality product media generation**, not mutable product/SKU truth. Current verified working domain: Magnific Spaces + Nano Banana Pro, high-fidelity apparel stills; video/other media are potential future research areas, not validated capabilities. Maintain SKU/person/photographic fidelity as method QC.
 
-Git is durable source of truth; chat is working surface.
+Git is the durable methodology owner; chat is the working surface. **DEC-20261110-019** governs the split from independent product workspaces.
+
 
 ## Foundational execution doctrine
 Keep four levels separate:
@@ -26,12 +24,17 @@ Semantic authority and physical representation are different. Split or add physi
 Mandatory silent preflight for PRODUCT/prompt work: actual named and connected references -> per-reference truth and incidental boundaries -> observed vs reconstructed features -> representation suitability -> active SKU/material QC -> minimum-sufficient runtime. A textual `@node_name` is a semantic link, not a proven platform binding. After a failed generation, diagnose the relevant failure and revise the smallest effective factor; no automatic prompt inflation or quality guarantees. Detailed PRODUCT contract: `06_PATTERNS/active/FASHION_PRODUCT_TRIPTYCH_PREPARATION.md`.
 
 ## ChatGPT–user–Hermes operating roles and learning boundary
-User and ChatGPT Banan jointly own creative goals, reusable reference/index design, SKU-confidence decisions, production QC and promotion of transferable prompt/workflow knowledge. Hermes is the economical executor in authorized Magnific Spaces and on the user's PC, **and a source of empirical discoveries**: it may propose prompt refinements, reference-selection strategies and failure explanations, but must separate observations from causal hypotheses. It does not independently promote conjectures or single successful prompts to validated cross-case rules.
+- **Product workspace** (e.g. Hermes STRONG, WINTER, AdiLine) owns exact SKU/person/reference truth, product-specific prompt/run/output/QC/acceptance and current execution status. Its entrypoint states the real owner and actual paths. Notion may own order/status when explicitly designated by that product.
+- **Banan + user** own cross-product method reasoning, bounded experiments, creative reference/control schemes and evidence-based promotion. Product acceptance is the user's decision in that product.
+- **Hermes** executes/inspects through its current product project and installed `product-fashion-studio`/`magnific-spaces` skills, reports evidence and proposes improvements. These are execution adapters; Banan Git is the canonical accepted method owner, not a duplicate copy of Hermes skills.
+- **MATERIAL LAB**, when relevant, is a separate material evidence owner. Cross-product local `GENERATION_EXPERIENCE.md` indexes observed runs, not authoritative Banan method rules.
+- At task start agents explicitly fetch the product entrypoint and relevant Banan methods. No automatic session-memory or instruction-field sync is assumed. For handback read `runtime/HERMES_HANDOFF.md`.
+- A useful production run is recorded first in its product workspace with exact inputs/settings/results/user acceptance. Banan may preserve only a scoped, transferable finding pointing to the source run. No uncontrolled promotion from aesthetic feedback or conjecture.
 
-Hermes should return a compact **evidence handback** only for meaningful runs/changes: actual input images and graph connections, exact prompt and material settings, output identifiers, task-specific QC defects/successes, what changed since the relevant comparison, and any candidate lesson with its scope/uncertainty. ChatGPT/user decide reuse or further testing; accepted reusable evidence goes to the appropriate existing Git owner, rather than being indiscriminately copied into agent instructions. Local per-SKU `AI_REFERENCES/INDEX.jsonl` serves active production; it is not a second global knowledge base. Keep Hermes's finite context focused on the next executable task and useful findings.
 
 ## Per-SKU local working-reference convention
-Use `AI_REFERENCES/` as the same-name **curated production folder** within each concrete SKU/color-variant working directory, created only when useful for an active task. Minimal layout: `active/`, `candidates/`, `archive/`, and local `INDEX.jsonl`. The index holds only selected useful images, their actual file/parent path or source ID, roles, trust limits and status. Source photographs and larger provenance remain in their existing archive/Git case ASSETS; no full duplication, new semantic PRODUCT authority, automatic bulk ingestion or mandatory generator inputs. The local folder is an execution interface; Git case records durable production truth and the convention, not every exploratory item.
+An independently owned product workspace may maintain `AI_REFERENCES/active/`, `candidates/`, `archive/` and `INDEX.jsonl` when useful, or use its own established reference/run structure. Do not impose one universal physical layout. Product-specific files, source photo archives and current role/status indexes belong to that product, not to Banan. Banan keeps only task-neutral reusable scheme contracts and evidence pointers.
+
 
 ## Current rebuild stage
 Read only from `01_ROADMAP/PROGRESS.md`. P2–P5 now operate as one iterative evidence loop under `DEC-20260926-017`.
@@ -51,15 +54,9 @@ Core reusable contracts:
 
 These are working contracts/candidates with bounded scope; do not infer universal Nano Banana Pro laws from project packaging decisions.
 
-## Production cases
-Current active production case:
-- `cases/FASHION_CASE_003/CASE.md` — red STRONG jacket + black trousers: active Photoshop-prepared item-only anchors, newly supplied inner red mesh macro/composite; no visible external trouser drawcord; historical impossible-product experiments retained as evidence only.
+## Product context and legacy cases
+New production starts from the **actual product workspace** (its Hermes project slug/path and authoritative entrypoint, e.g. `WORKSPACE.md`), not from a Banan `CASE.md`. Three previously persisted `cases/FASHION_CASE_001..003` remain **unmigrated transitional history** and may contain stale SKU facts; consult only for provenance/reconciliation, not as current automatic owner. No new mutable SKU truth is written there. Product projects must be separately verified/migrated before these records can become cold-only evidence.
 
-Other persisted cases:
-- `cases/FASHION_CASE_002/CASE.md` — dark-navy tracksuit cover series using one accepted person+outfit anchor;
-- `cases/FASHION_CASE_001/CASE.md` — earlier wide-trousers / subject-integration case.
-
-Do not transfer SKU/person/environment truth between cases. For production work, read the applicable `CASE.md` first. A materially new durable production case should receive its own canonical case owner rather than contaminating an existing case.
 
 ## Latest durable empirical checkpoints
 Current material-relevant records through 2026-09-28 include:
