@@ -10,6 +10,7 @@ Create a system DEC only for durable changes in project scope, evidence/authorit
 Ordinary case-specific wording/assets belong in the case owner + Git history.
 
 ## Current controlling lineage
+- `DEC-20261110-019` — Banan owns transferable media-generation methods/evidence; independent product workspaces own SKU and production state; Hermes is a linked executor, not a second authority.
 - `DEC-20260826-010` — hot-layer compression / single-owner current state;
 - `DEC-20260827-011` — repository knowledge vs reusable contract vs runtime prompt boundary;
 - `DEC-20260827-012` — SCHEME-002 persistent-truth + shot-state architecture;
