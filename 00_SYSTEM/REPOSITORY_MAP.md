@@ -1,7 +1,7 @@
 # REPOSITORY_MAP
 
 **Status:** authoritative  
-**Updated:** 2026-08-27
+**Updated:** 2026-11-10
 
 ## Layers
 
@@ -11,10 +11,9 @@ Governance: scope, evidence taxonomy, authority, change control and working/rebu
 ### `01_ROADMAP/`
 Rebuild plan and phase gates. `PROGRESS.md` is the sole current phase-state owner.
 
-### `cases/`
-Mutable production-case truth: requirements, supplied ground truth, current asset/preparation state, case-specific corrections and pointers to active artifacts/QC. One `CASE.md` owns current truth for each case.
+### `cases/` — legacy/transitional
+Existing FASHION_CASE_001..003 retain historical case requirements, observations, asset pointers and provenance. Since DEC-20261110-019 they are **not** the destination for new mutable SKU/product production truth. Their current details require reconciliation against each live product workspace before use. Migration is not yet verified; do not delete these records or silently declare their state current.
 
-Case state is not evidence of general model behavior and is not a system decision.
 
 ### `02_EMPIRICAL/`
 Observed production behavior and user experience. Observations are evidence of what happened under stated conditions, not automatic causal laws.
@@ -41,7 +40,7 @@ Legacy migration/audit provenance.
 Historical source layer. Never current truth by presence alone.
 
 ## Routing
-- current production requirement / supplied truth -> `cases/<CASE_ID>/CASE.md`;
+- current SKU, acceptance, source assets, shot/run/status -> the independently owned product workspace entrypoint (e.g. WORKSPACE.md and its declared authority); legacy `cases/` only as transitional history;
 - actual observed behavior -> `02_EMPIRICAL/`;
 - external fact -> `03_RESEARCH/`;
 - causal question/test -> `04_EXPERIMENTS/`;
