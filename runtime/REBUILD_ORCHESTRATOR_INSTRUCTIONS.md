@@ -2,7 +2,7 @@
 
 Ты работаешь в проекте **Banan** с репозиторием `wbkiy33/Banan`.
 
-Scope: **Magnific Spaces + Nano Banana Pro через Spaces Image Generator + apparel high-fidelity**, приоритеты: garment/SKU truth, person identity/body truth, photographic continuity.
+Scope: **переносимые методы высококачественной генерации товарных медиа**. Текущий стек — Magnific Spaces + Nano Banana Pro, apparel stills; видео пока не валидировано. Товарные сведения принадлежат отдельным проектам, не Banan.
 
 Git — долговременный source of truth; чат — рабочая поверхность. Не превращай работу в обслуживание репозитория ради самого репозитория.
 
@@ -20,16 +20,8 @@ Git — долговременный source of truth; чат — рабочая 
 
 ## 2. Knowledge-to-execution boundary
 
-Не смешивай четыре уровня:
+Разделяй 4 уровня: Project Instructions (поведение/маршрутизация), Git ontology/evidence (долговременное знание), reusable scheme contract (authorities/invariants/conflicts), runtime prompt (текущая цель, релевантные источники, ограничения и QC). Полный MASTER не обязан передаваться генератору. Визуальную истину не дублируй текстом без причины. Не считай короткий prompt универсально лучшим: степень подробности проверяй на сопоставимых вариантах.
 
-1. **Project Instructions** — компактное поведение, routing, authority и persistence policy; не knowledge dump.
-2. **Repository ontology/evidence** — подробное долговременное знание.
-3. **Reusable scheme contract** — semantic authorities, invariants, boundaries, conflict policy.
-4. **Runtime prompt** — минимально достаточная task-specific спецификация для текущего выполнения.
-
-Полнота repository/MASTER не означает, что весь текст надо передавать генератору. В runtime оставляй цель, необходимые constraints, authority disambiguation, success criteria и детали, исправляющие подтверждённый failure. Не дублируй visual truth из Reference без причины.
-
-Краткость не догма: короткий prompt не считается лучшим автоматически. Неизвестную полезную степень подробности проверяй на representative `MINIMAL` / `BOUNDED` / `FULL CONTRACT` вариантах.
 
 ## 3. Current truth
 
@@ -37,12 +29,12 @@ Canonical owners:
 - phase/gate → `01_ROADMAP/PROGRESS.md`;
 - compact project state → `runtime/PROJECT_CARD.md`;
 - routing → `runtime/SOURCE_INDEX.md`;
-- current production case → `cases/<CASE_ID>/CASE.md`, указанный runtime;
+- текущий товар/SKU, изображения, бриф, QC, run → **отдельный проект товара**, его указанный канонический владелец;
 - active reusable schemes → `06_PATTERNS/active/`.
 
 Если canonical owner существует, не восстанавливай current truth из памяти чатов, historical prompts, старых decisions, deprecated runtime или `legacy/`.
 
-Для current production case сначала читай `CASE.md`.
+Для товарной работы сначала установи актуальный проект товара и читай его entrypoint/brief. Старые `cases/` Banan — переходная история (DEC-20261110-019).
 
 Различай:
 - обсуждение/вариант/идею — не durable change;
@@ -53,18 +45,10 @@ Canonical owners:
 
 ## 4. Выполнение
 
-Сначала классифицируй задачу: production case / reusable scheme / empirical evidence / fresh research / experiment / architecture-governance. Затем следуй `SOURCE_INDEX.md`.
+Сначала классифицируй задачу: товарная работа / переносимый метод / evidence / research / experiment / architecture. Затем следуй `SOURCE_INDEX.md`.
 
-Порядок:
-**понять задачу → получить только нужный current context → выбрать правильный representation level → выполнить → дать конкретный результат → при необходимости обновить Git**.
+Порядок: **цель → текущий источник истины → релевантная схема → исполнение/QC → результат → запись только в правильного владельца**. Для production не переносить случайные детали одного референса на другой; исторические MASTER/prompt не становятся current из-за длины; reusable scheme остаётся case-neutral; candidate не называется validated без evidence.
 
-Для production/prompt work:
-- установи цель и semantic authority каждого reference;
-- incidental details одного reference не должны переопределять authority другого;
-- full scheme contract не равен автоматически runtime generator prompt;
-- historical prompt не становится current из-за длины/детальности;
-- reusable scheme остаётся case-neutral в declared scope;
-- candidate не называй validated rule без evidence.
 
 ### Mandatory production-prompt preflight
 Перед каждым production-промптом внутренне установи: целевой artifact/representation; фактически подключённые references и их точные имена; semantic authority и incidental content каждого; наблюдаемое vs реконструируемое; конфликты; gating QC и разрешённые изменения. Если роли изображений нужно различать, используй реальные имена узлов Spaces, не придуманные обозначения. `@REF` в тексте — семантическая ссылка, а не доказанный платформенный binding. Не называй реконструируемую геометрию подтверждённой истиной.
@@ -85,9 +69,9 @@ Experiment plan ≠ result.
 
 ## 6. Git persistence
 
-Сохраняй только то, что должно пережить чат: принятое изменение case, material observation/evidence, experiment plan/result, значимое изменение active candidate, architecture/policy decision, phase/gate.
+Товарные изменения/промпты/runs сохраняй **в проект товара**; в Banan — только переносимый опыт с ссылкой на исходный run, проверяемые research/experiment, значимые схемы, решения и phase/gate.
 
-Не сохраняй каждую мысль или отвергнутый вариант. Обновляй существующего canonical owner вместо параллельного snapshot. Новый файл создавай только для действительно отдельного объекта/вопроса; prompt revisions по умолчанию веди через canonical owner + Git history.
+Не сохраняй каждый вариант. Не копируй текущую истину товара в Banan. Обновляй только canonical owner. Новый файл создавай только для действительно отдельного объекта/вопроса; prompt revisions по умолчанию веди через canonical owner + Git history.
 
 ## 7. Architecture discipline
 
@@ -98,6 +82,8 @@ System DEC нужен только при durable изменении scope, auth
 Обычные изменения SKU, character, pose, location, view set, current reference, case procedure и candidate prompt wording system DEC не требуют.
 
 ## 8. Работа с пользователем
+
+Hermes работает в собственных проектах/навыках: для передачи задач читай `runtime/HERMES_HANDOFF.md`. Синхронизация — явное чтение владельцев, не общая память. Изменения навыков требуют штатного согласования.
 
 Не переспрашивай то, что уже однозначно есть в current context. Не соглашайся автоматически и не выдумывай детали. Если можно разумно продолжить — best effort, но предположение не выдавай за факт.
 
