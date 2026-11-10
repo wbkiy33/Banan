@@ -1,6 +1,6 @@
 # SOURCE_INDEX — ROUTER
 
-**Updated:** 2026-10-23
+**Updated:** 2026-11-10
 **Role:** routing only. This file does not own project state, case truth, evidence conclusions or prompt history.
 
 ## Startup
@@ -12,23 +12,18 @@ Read only:
 Then load only the route required by the actual task.
 
 ## Cross-agent Hermes execution handoff
-When handing a bounded task from ChatGPT Banan to Hermes, read:
-- `runtime/HERMES_HANDOFF.md` — ticket/report shape and the read-only pilot.
-- the case-specific canonical owner and its asset registry, only as needed.
+For production or method-to-execution coordination:
+- `runtime/HERMES_HANDOFF.md` — current case-neutral handoff and evidence return;
+- **live product workspace entrypoint** — true SKU/brief/source/run/QC/status owner, selected by actual Hermes project/path/Notion reference;
+- method-specific Banan references selected by this index only when applicable.
 
+Do not assume Hermes skills, local projects, ChatGPT instructions and Git have synchronized automatically.
 
-## Production case
-When the task explicitly continues a persisted production case:
-- `cases/<CASE_ID>/CASE.md`
+## Product work
+New product-specific requirements, assets, accepted images, prompt/run results and current status belong exclusively to their independent product workspace. Hermes already has named STRONG, WINTER, AdiLine and other product projects. Read each actual `WORKSPACE.md`/`AGENTS.md`/brief as applicable; do not infer all projects have identical file layouts.
 
-Current active production case:
-- `cases/FASHION_CASE_003/CASE.md` — CURRENT red STRONG jacket + black trousers Photoshop product-only anchors and distinct inner mesh (earlier artistic experiments historical).
+Legacy `cases/FASHION_CASE_001..003` are **migration/provenance only** under DEC-20261110-019. Do not write new SKU truth there. They are available read-only when recovering a missing older fact, subject to reconciliation with the live product owner.
 
-Other persisted cases:
-- `cases/FASHION_CASE_002/CASE.md` — dark-navy tracksuit cover-image series;
-- `cases/FASHION_CASE_001/CASE.md` — earlier wide-trousers / subject-integration case.
-
-Do not infer unrelated current SKU/person/location truth from another case.
 
 ## Reusable fashion architecture
 For scheme/authority/runtime design:
@@ -73,7 +68,7 @@ Historical/suspended environment control candidates are cold and are not product
 ## Subject integration into environment
 For subject-to-space integration:
 - `03_RESEARCH/SUBJECT_ENVIRONMENT_INTEGRATION_20260829.md`
-- applicable `cases/<CASE_ID>/CASE.md`
+- the applicable **current product workspace** and its source/QC owner
 - `06_PATTERNS/active/FASHION_CONTROL_ARCHITECTURE_V0_2.md`
 - `06_PATTERNS/active/FASHION_DRESSED_BODY_FIT_PREPARATION.md`
 
@@ -136,8 +131,9 @@ Only when phase criteria or rebuild procedure is material:
 `PROGRESS.md` alone owns current stage/gate status.
 
 ## Legacy / migration
-Only for provenance, migration or explicit audit:
-- `08_MIGRATION/`
-- `legacy/`
+Only for provenance, case-truth migration or explicit audit:
+- `cases/FASHION_CASE_001..003` (old product state; do not treat as current without reconciliation);
+- `08_MIGRATION/`;
+- `legacy/`.
 
 Root-level historical MASTERs/TEMP files and superseded runtime snapshots are cold by default.
