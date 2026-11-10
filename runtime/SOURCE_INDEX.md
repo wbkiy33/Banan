@@ -20,7 +20,7 @@ For production or method-to-execution coordination:
 Do not assume Hermes skills, local projects, ChatGPT instructions and Git have synchronized automatically.
 
 ## Product work
-New product-specific requirements, assets, accepted images, prompt/run results and current status belong exclusively to their independent product workspace. Hermes already has named STRONG, WINTER, AdiLine and other product projects. Read each actual `WORKSPACE.md`/`AGENTS.md`/brief as applicable; do not infer all projects have identical file layouts.
+New product-specific requirements, assets, accepted images, prompt/run results and current status belong exclusively to their independent product workspace. Hermes already has named STRONG, WINTER, AdiLine and other product projects. Read each actual `PROJECT.md`, `WORKSPACE.md`, `AGENTS.md` and/or linked owner (e.g. Notion Root/Current State) as applicable; do not impose another entrypoint, infer identical layouts or overwrite an existing Product Unit's authority.
 
 Legacy `cases/FASHION_CASE_001..003` are **migration/provenance only** under DEC-20261110-019. Do not write new SKU truth there. They are available read-only when recovering a missing older fact, subject to reconciliation with the live product owner.
 
