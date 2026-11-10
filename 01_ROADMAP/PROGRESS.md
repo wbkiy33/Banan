@@ -30,6 +30,6 @@ Current production is allowed to proceed while the gate remains open.
 Not owned here. Route through:
 - `runtime/PROJECT_CARD.md`;
 - `runtime/SOURCE_INDEX.md`;
-- the applicable `cases/<CASE_ID>/CASE.md`.
+- the applicable independent product workspace and its current entrypoint (legacy `cases/` in Banan only as historical provenance).
 
 Do not duplicate mutable case/scheme state in this file.
