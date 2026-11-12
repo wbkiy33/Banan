@@ -90,6 +90,10 @@ When a decision depends on current external facts:
 For external evidence, integration limits and proposed matched trials of Photoshop Automation, ImageMagick, ExifTool, AnyLabeling and SAM 2/3/3.1:
 - `03_RESEARCH/IMAGE_PREP_METADATA_SEGMENTATION_TOOLING_20261024.md` — research only; not a validated Banan production rule.
 
+### Nano Banana + frequency separation / material texture preservation research
+For a documented cross-model evidence review of AI relighting, frequency-detail recombination, Nano Banana fabric artifact reports and matched postprocessing tests:
+- `03_RESEARCH/NANO_BANANA_FREQUENCY_SEPARATION_TEXTURE_RETENTION_20261112.md` — research and proposed comparisons only; no exact-stack validation.
+
 ### Photoshop CS6 fabric texture restoration and synthesis
 For scoped research on fabric defect repair, seamless tile creation, Pattern Stamp, Clone Source, quilting, G'MIC 8bf and material transfer:
 - `03_RESEARCH/PHOTOSHOP_CS6_FABRIC_TEXTURE_REPAIR_SYNTHESIS_20261024.md` — research and proposed tests only; not validated Banan material reconstruction rules.
