@@ -79,6 +79,10 @@ When actual production behavior is reported or reviewed:
 
 Requirement/acceptance is not automatically model-behavior evidence.
 
+### Magnific Image Variations → Custom exploratory camera/pose evidence
+For the observed **Image → Variations → Custom** 500-character prompt and 3×3 studio-pose trials (not Spaces):
+- `02_EMPIRICAL/OBS-20261112_MAGNIFIC_IMAGE_VARIATIONS_CUSTOM_CAMERA_POSE_FIDELITY.md` — user-supplied comparison and reported repeat, including view/height separation, fidelity drift and nonvalidated next tests.
+
 ## Fresh external research
 When a decision depends on current external facts:
 - `00_SYSTEM/AUTHORITY_AND_EVIDENCE.md`
