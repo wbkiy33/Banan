@@ -70,7 +70,7 @@ Boundary: not the exact Spaces cap.
 
 ### OM-009 — Magnific API Nano Banana Pro
 URL: https://docs.magnific.com/api-reference/text-to-image/post-nano-banana-pro  
-Supports: API `reference_images` max 3; image objects can include associated text; common raster formats; 1K/2K/4K.  
+Supports: as checked 2026-11-12, API `reference_images` max 14 (previous registry value 3 was outdated); image objects can include associated text; common raster formats; 1K/2K/4K.  
 Boundary: API != Spaces.
 
 ### OM-010 — Magnific Nano Banana Pro use-case guidance
@@ -89,6 +89,27 @@ Boundary: standalone/API ranges differ from Spaces `Change Camera Angle`; do not
 URL: https://www.magnific.com/ai/docs/3d-scenes  
 Supports: reconstruct a navigable 3D environment from a user image; use real-world Google Street View as a location base; free camera movement, pan/rotate/zoom, FoV and aspect ratio control; persistent environment across captures; adding subjects/objects; additional references may improve weak single-image reconstructions. Street View people are automatically removed.  
 Boundary: `3D Scenes` is an adjacent Magnific tool, not Nano Banana Pro inside Spaces Image Generator. Reconstruction accuracy and apparel/identity fidelity are not guaranteed by these docs.
+
+### OM-013 — Spaces batch Lists and reusable Flows
+URLs:
+- https://www.magnific.com/ai/docs/utility-nodes
+- https://www.magnific.com/ai/docs/flows
+Supports: List batches multiple text/image items through generators and may be subject to progressive rollout; Flow packages an existing Spaces workflow as a reusable form, node or connected invocation.
+Boundary: batch execution is not a single model inference or proof of cross-shot SKU fidelity.
+
+### OM-014 — Spaces Variations / Angles and rollout
+URLs:
+- https://www.magnific.com/ai/docs/image-nodes
+- https://www.magnific.com/ai/docs/image-models-and-modes
+Supports: Variations provides Angles, Custom and Storyboard modes, chosen grid size and optional Split Output; documented single source image; rollout warning.
+Boundary: changing viewpoint is not equal to directing independent body poses; exact model/person/SKU fidelity is unvalidated.
+
+### OM-015 — Official/partner apparel Spaces workflow examples
+URLs:
+- https://www.magnific.com/blog/ai-models-for-fashion-brands/
+- https://www.magnific.com/blog/spaces-by-ohneis/
+Supports: product/outfit/model reference inputs, branching generators for poses and settings, repeatable visual-asset template.
+Boundary: Jan 2026 official example used Seedream 4; partner marketing claims are not controlled Nano Banana Pro apparel evidence.
 
 ---
 
