@@ -205,3 +205,53 @@ Current rule:
 - exact selected-model Seed/other inspector controls.
 
 These are experiment/characterization questions, not universal blockers.
+
+
+---
+
+## 10. Exact-surface follow-up: text nodes, @mentions, prompt preprocessing, and ordering (2026-11-13)
+
+**Type:** EXTERNAL_FACT + scoped INFERENCE/UNKNOWN, not a validated execution rule.
+**Question:** What happens when one Magnific Spaces Image Generator takes several Text nodes, image References, and dynamic `@mentions` while using Nano Banana Pro?
+
+### 10.1 Documented Spaces dataflow
+- Text node is a source that emits one Text output; its `@mention` can dynamically reference another node's output. The content follows the source when it changes. Source: https://www.magnific.com/ai/docs/text-nodes
+- Image Generator exposes `Prompt` (Text input) and `Reference` (multiple Image inputs), plus card prompt supporting `@mentions`; model-specific reference limits. Generic port rule is single connection per input, except designated multi-input ports. Therefore physically separate Text nodes are **not** automatically independent native model channels; the final Prompt value needs a connection, a mention composition, or an upstream text-producing node. Sources: https://www.magnific.com/ai/docs/image-nodes ; https://www.magnific.com/ai/docs/nodes-and-connections
+- Spaces supports a separate Assistant node which can read Media and Texts and produce text, potentially serving as an explicit prompt-forming stage. Its existence does not imply it runs invisibly for every Image Generator request. Source: https://www.magnific.com/ai/docs/text-nodes
+- Generic Spaces documentation describes `Smart Prompt` as AI rewriting/enhancing and marks inspector features as model-dependent. Inspect exact Nano Banana Pro in account to establish actual support/enabled state. Source: https://www.magnific.com/ai/docs/image-models-and-modes
+
+### 10.2 Magnific Nano Banana Pro API request is structured
+The public Magnific API endpoint https://docs.magnific.com/api-reference/text-to-image/post-nano-banana-pro exposes a required `prompt` string and `reference_images` array, each item holding `image`, optional `text`, and `mime_type`; the current API documents a 14-image maximum, 1K/2K/4K and output aspect ratios. In other words, text associated with *an individual reference* is expressible in this API surface. This **does not** prove Spaces maps its Text node names to that field, nor that the provider passes it unchanged to Google. The 14-image API cap must not be promoted as a verified Spaces selector cap.
+
+Magnific separately exposes an `Improve Prompt` API for image/video prompt enrichment: https://docs.magnific.com/api-reference/improve-prompt/post-improve-prompt . Existence of this endpoint is **not** evidence of unconditional preprocessing in Nano Banana Pro Spaces.
+
+### 10.3 Google input/order and model architecture
+- The Google API image-generation guide describes Nano Banana Pro as `gemini-3-pro-image`, with multimodal text+image input, up to 14 images at the model/API level, and model-side 'Thinking' that may use intermediate thought images. Source: https://ai.google.dev/gemini-api/docs/image-generation
+- Google API content can be an **ordered sequence of typed parts** (text/image). The Magnific API representation is also an ordered array of reference objects. Hence 'no visual numbering in Spaces' does **not** imply 'no input sequence/indices'. The *specific* order imposed by multiple Spaces physical connections and how mention-linked inputs are serialized remain UNKNOWN. Source: https://ai.google.dev/api/generate-content
+- Google Gemini 3 Pro Image model card identifies the model as natively multimodal, based on Gemini 3 Pro. The parent model card describes a sparse mixture-of-experts transformer with native multimodal support; neither discloses image tokenizer, generator internals, cross-reference binding or Magnific request mapping. Sources: https://deepmind.google/models/model-cards/gemini-3-pro-image/ ; https://deepmind.google/models/model-cards/gemini-3-pro/
+- Google documentation states that image inputs consume token/visual processing resources; exact source-image preprocessing and per-image effective detail in Spaces remain UNKNOWN. Source: https://ai.google.dev/gemini-api/docs/tokens
+- Google recommends explicitly defining distinct reference roles when input images have different desired semantics, e.g. pose vs style vs background. This is *prompting guidance*, not a hard attribute lock; it does not make per-image role maps mandatory for several complementary images of one SKU. Source: https://blog.google/products-and-platforms/products/gemini/prompting-tips-nano-banana-pro/
+
+### 10.4 Status of practical claims
+| Claim | Current status |
+|---|---|
+| `@mention` is a Magnific dynamic node reference | EXTERNAL_FACT |
+| Image Generator has distinct Prompt and multi-Reference inputs | EXTERNAL_FACT |
+| Image Reference may carry associated text in **Magnific API** | EXTERNAL_FACT |
+| Spaces automatically sends the visible Image node label to Gemini | UNKNOWN |
+| Every generation is invisibly rewritten by a dedicated LLM | UNKNOWN; not established |
+| Nano Banana Pro itself supports native multimodal reasoning | EXTERNAL_FACT |
+| Multiple Gemini image inputs can be serialized in order | EXTERNAL_FACT at API level |
+| Ordering/numbering of Spaces references is absent | UNJUSTIFIED; actual mapping UNKNOWN |
+| Direct Image Reference and image `@mention` are equivalent | UNKNOWN |
+| A reference `@mention` without Reference port truly passes image pixels | UNKNOWN |
+| Reference count automatically increases visual fidelity | NOT ESTABLISHED |
+
+### 10.5 Minimal controlled tests for exact Spaces UI (PLAN ONLY)
+1. **Actual @ binding vs plain label:** create one image node with a distinctive color/shape; test direct Reference only, selected actual `@mention` only, both, neither. Fix prompt intent/resolution and inspect whether image information is used; multiple repetitions because one sample is inconclusive. Include a separate manually typed `@name` without selection if UI permits. Avoid mistaking mere visually guessable object classes for definitive reference reading.
+2. **Order/renaming:** two intentionally contradictory but unmistakable reference images A/B; compare reversed physical connection construction, renamed node labels, and explicit text roles. Distinguish whether identity mapping changes vs ordinary stochastic noise. Inspect actual connected bindings, not merely screen placement.
+3. **Text aggregation:** same literal final prompt as one Text node, as a dynamic `@mention` to Text, and as output of an Assistant (note that Assistant may change wording); compare only after verifying the actual text strings are equivalent. Split text by physical nodes is not proven to create different model channels.
+4. **Optional preprocessing:** if the selected Nano Banana Pro inspector shows Smart Prompt, compare on/off with identical prompt, images and settings; keep output QC and original/revised prompt visibility separate from inferences about internal mechanism.
+5. **Reference scaling:** compare native/cropped/detail input at controlled artifact targets; record dimensions, exact connections and loss of high-frequency SKU information. Do not claim a specific tokenizer or normalization implementation from visual outcome alone.
+
+**Boundary:** These are tests/proposals, not evidence of successful model control. Keep exact-input/output/run observations with the actual workspace or experiment result before promotion.
