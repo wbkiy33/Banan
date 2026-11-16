@@ -157,6 +157,12 @@ URL: https://imagen.research.google/
 Supports: earlier Google image models used materially different conditioning/generation architecture.  
 Boundary: do not transfer Imagen internals to Nano Banana Pro.
 
+### OG-009 — Google Cloud Nano Banana prompting guide
+URL: https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana  
+Published: 2026-03-05; verified: 2026-11-16.  
+Supports: vendor guidance covering Nano Banana 2 and Pro; distinguishes text-only generation (subject, action, location/context, composition, style) from reference-based generation (reference images, relationship instruction, new scenario) and editing (specify changes and what to keep). Recommends scene description over bare keywords and a leading verb that names the operation.  
+Boundary: blog guidance, not required syntax, experimentally optimal order or validated Magnific Spaces behavior. Gemini API prompting guidance (OG-001) separately recommends explaining purpose; neither source establishes a purpose-first ordering requirement or a version-specific advantage for it.
+
 ---
 
 # Adjacent garment evidence
