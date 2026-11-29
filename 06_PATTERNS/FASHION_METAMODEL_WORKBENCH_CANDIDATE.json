@@ -1,0 +1,682 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate",
+  "title": "Banan · Architecture Workbench",
+  "groups": [
+    {
+      "id": "meta",
+      "title": "METAMODEL",
+      "description": "Категории, допустимые связи, правила расширения"
+    },
+    {
+      "id": "domain",
+      "title": "DOMAIN MODEL",
+      "description": "Предметная модель управляемого изображения"
+    },
+    {
+      "id": "instance",
+      "title": "INSTANCE MODEL",
+      "description": "Конкретизация сцены и замысла"
+    },
+    {
+      "id": "control",
+      "title": "CONTROL MODEL",
+      "description": "Источники, полномочия и ограничения"
+    },
+    {
+      "id": "generation",
+      "title": "GENERATION",
+      "description": "Исполнение текущего задания"
+    },
+    {
+      "id": "output",
+      "title": "IMAGE + QC",
+      "description": "Изображение и проверка"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "entity",
+      "parent": "meta",
+      "title": "ENTITY",
+      "label": "Сущность",
+      "description": "Самостоятельный участник или объект описания",
+      "type": "",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "attribute",
+      "parent": "meta",
+      "title": "ATTRIBUTE",
+      "label": "Свойство",
+      "description": "Характеристика сущности или отношения",
+      "type": "",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "relation",
+      "parent": "meta",
+      "title": "RELATION",
+      "label": "Отношение",
+      "description": "Типизированная связь участников",
+      "type": "",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "state",
+      "parent": "meta",
+      "title": "STATE",
+      "label": "Состояние",
+      "description": "Конфигурация сущности или отношения в момент времени",
+      "type": "",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "event",
+      "parent": "meta",
+      "title": "EVENT",
+      "label": "Событие / действие",
+      "description": "Изменение состояния или взаимодействие во времени",
+      "type": "",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "role",
+      "parent": "meta",
+      "title": "ROLE",
+      "label": "Роль",
+      "description": "Функция сущности в контексте задачи",
+      "type": "",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "constraint",
+      "parent": "meta",
+      "title": "CONSTRAINT",
+      "label": "Ограничение",
+      "description": "Условие допустимости или предпочтение",
+      "type": "",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "intent",
+      "parent": "meta",
+      "title": "INTENT",
+      "label": "Замысел",
+      "description": "Цель и предполагаемое сообщение",
+      "type": "",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "representation",
+      "parent": "meta",
+      "title": "REPRESENTATION",
+      "label": "Представление",
+      "description": "Способ отображения сцены",
+      "type": "",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "artifact",
+      "parent": "meta",
+      "title": "INFORMATION ARTIFACT",
+      "label": "Информационный артефакт",
+      "description": "Носитель информации или задания",
+      "type": "",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "evaluation",
+      "parent": "meta",
+      "title": "EVALUATION",
+      "label": "Оценивание",
+      "description": "Проверка результата по критериям",
+      "type": "",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "world",
+      "parent": "domain",
+      "title": "WORLD",
+      "label": "Изображаемый мир",
+      "description": "Сущности и их свойства",
+      "type": "",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "relations",
+      "parent": "domain",
+      "title": "RELATIONS",
+      "label": "Отношения",
+      "description": "Физические и пространственные связи",
+      "type": "",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "states",
+      "parent": "domain",
+      "title": "STATE / EVENTS",
+      "label": "Состояния и действия",
+      "description": "Текущая конфигурация и события",
+      "type": "",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "repr",
+      "parent": "domain",
+      "title": "REPRESENTATION",
+      "label": "Фотографическое представление",
+      "description": "Камера, оптика, композиция, экспозиция, обработка",
+      "type": "",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "shotintent",
+      "parent": "domain",
+      "title": "INTENT",
+      "label": "Замысел кадра",
+      "description": "Цель, сообщение, эмоция, концепция",
+      "type": "",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "style",
+      "parent": "domain",
+      "title": "STYLE",
+      "label": "Стиль",
+      "description": "Сквозные творческие ограничения",
+      "type": "",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "person",
+      "parent": "world",
+      "title": "PERSON",
+      "label": "Человек",
+      "description": "Идентичность, анатомия, морфология",
+      "type": "entity",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "garment",
+      "parent": "world",
+      "title": "GARMENT",
+      "label": "Одежда",
+      "description": "SKU, крой, размер, материал, детали",
+      "type": "entity",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "space",
+      "parent": "world",
+      "title": "SPACE",
+      "label": "Пространство",
+      "description": "Локация, геометрия, архитектура",
+      "type": "entity",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "object",
+      "parent": "world",
+      "title": "OBJECT",
+      "label": "Предмет",
+      "description": "Обувь, аксессуар, реквизит или иной объект",
+      "type": "entity",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "primary",
+      "parent": "world",
+      "title": "PRIMARY PRODUCT",
+      "label": "Основной товар",
+      "description": "Контекстная роль; не тип объекта",
+      "type": "role",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "supporting",
+      "parent": "world",
+      "title": "SUPPORTING OBJECT",
+      "label": "Дополнительный объект",
+      "description": "Контекстная роль; не тип объекта",
+      "type": "role",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "fit",
+      "parent": "relations",
+      "title": "FIT",
+      "label": "Посадка",
+      "description": "Соответствие одежды телу; зависит от кроя, размера, морфологии и состояния",
+      "type": "relation",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "contact",
+      "parent": "relations",
+      "title": "CONTACT / SUPPORT",
+      "label": "Контакт / опора",
+      "description": "Физическое соприкосновение и опора",
+      "type": "relation",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "layering",
+      "parent": "relations",
+      "title": "LAYERING / ATTACHMENT",
+      "label": "Слои / соединение",
+      "description": "Порядок слоёв и крепление",
+      "type": "relation",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "interaction",
+      "parent": "relations",
+      "title": "INTERACTION",
+      "label": "Взаимодействие",
+      "description": "Связь человека и предмета",
+      "type": "relation",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "spatial",
+      "parent": "relations",
+      "title": "SPATIAL / SCALE",
+      "label": "Пространственные отношения",
+      "description": "Положение, расстояние, физический масштаб",
+      "type": "relation",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "pose",
+      "parent": "states",
+      "title": "POSE / ACTION",
+      "label": "Поза / действие",
+      "description": "Конфигурация тела, жест, движение",
+      "type": "state",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "configuration",
+      "parent": "states",
+      "title": "GARMENT CONFIGURATION",
+      "label": "Конфигурация одежды",
+      "description": "Молния, капюшон, расположение деталей",
+      "type": "state",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "conditions",
+      "parent": "states",
+      "title": "PHYSICAL CONDITIONS",
+      "label": "Физические условия",
+      "description": "Освещение, погода, ветер",
+      "type": "state",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "derived",
+      "parent": "states",
+      "title": "DERIVED CONSEQUENCES",
+      "label": "Производные последствия",
+      "description": "Складки, натяжение, тени, деформация",
+      "type": "state",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "camera",
+      "parent": "repr",
+      "title": "CAMERA / OPTICS",
+      "label": "Камера / оптика",
+      "description": "Точка наблюдения, фокусное расстояние",
+      "type": "representation",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "composition",
+      "parent": "repr",
+      "title": "COMPOSITION",
+      "label": "Композиция",
+      "description": "Отношения в плоскости кадра",
+      "type": "relation",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "capture",
+      "parent": "repr",
+      "title": "FOCUS / EXPOSURE / CAPTURE",
+      "label": "Параметры съёмки",
+      "description": "Резкость, экспозиция, движение",
+      "type": "representation",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "post",
+      "parent": "repr",
+      "title": "POST-PROCESSING",
+      "label": "Обработка",
+      "description": "Тон, цвет, ретушь",
+      "type": "representation",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "purpose",
+      "parent": "shotintent",
+      "title": "PURPOSE / MESSAGE",
+      "label": "Цель и сообщение",
+      "description": "Что должен понять зритель",
+      "type": "intent",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "emotion",
+      "parent": "shotintent",
+      "title": "EMOTION / CONCEPT",
+      "label": "Эмоция и концепция",
+      "description": "Какое впечатление создаёт кадр",
+      "type": "intent",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "series",
+      "parent": "style",
+      "title": "SERIES STYLE",
+      "label": "Стиль серии",
+      "description": "Устойчивые предпочтения и ограничения",
+      "type": "constraint",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "example",
+      "parent": "instance",
+      "title": "EXAMPLE SHOT",
+      "label": "Пример кадра",
+      "description": "Условный человек в костюме, демонстрирующий свободу движения; не товарная истина",
+      "type": "",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "references",
+      "parent": "control",
+      "title": "REFERENCES",
+      "label": "Референсы",
+      "description": "Визуальные свидетельства",
+      "type": "artifact",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "sketch",
+      "parent": "control",
+      "title": "SKETCH",
+      "label": "Эскиз",
+      "description": "Визуально-смысловое задание",
+      "type": "artifact",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "prompt",
+      "parent": "control",
+      "title": "PROMPT",
+      "label": "Промпт",
+      "description": "Вербальное задание",
+      "type": "artifact",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "authority",
+      "parent": "control",
+      "title": "AUTHORITY / CONFLICT",
+      "label": "Полномочия и конфликты",
+      "description": "Что определяет источник, что сохранять и менять",
+      "type": "",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "dressed",
+      "parent": "control",
+      "title": "DRESSED_BODY_FIT",
+      "label": "Производный артефакт",
+      "description": "Свидетельство интеграции одежды и тела, не новая идентичность",
+      "type": "artifact",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "nano",
+      "parent": "generation",
+      "title": "NANO BANANA PRO",
+      "label": "Генератор",
+      "description": "Текущий исполнитель, не внутренняя архитектура модели",
+      "type": "",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "image",
+      "parent": "output",
+      "title": "IMAGE",
+      "label": "Изображение",
+      "description": "Визуальная реализация сцены",
+      "type": "artifact",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    },
+    {
+      "id": "qc",
+      "parent": "output",
+      "title": "QC",
+      "label": "Контроль качества",
+      "description": "Сущности, отношения, состояния, представление, достижение цели",
+      "type": "evaluation",
+      "scope": "",
+      "authority": "",
+      "evidence": "",
+      "qc": ""
+    }
+  ],
+  "links": [
+    {
+      "from": "garment",
+      "to": "fit",
+      "kind": "participant"
+    },
+    {
+      "from": "person",
+      "to": "fit",
+      "kind": "participant"
+    },
+    {
+      "from": "pose",
+      "to": "fit",
+      "kind": "affects"
+    },
+    {
+      "from": "fit",
+      "to": "derived",
+      "kind": "affects"
+    },
+    {
+      "from": "conditions",
+      "to": "derived",
+      "kind": "affects"
+    },
+    {
+      "from": "camera",
+      "to": "composition",
+      "kind": "affects"
+    },
+    {
+      "from": "shotintent",
+      "to": "sketch",
+      "kind": "represented_by"
+    },
+    {
+      "from": "sketch",
+      "to": "authority",
+      "kind": "governed_by"
+    },
+    {
+      "from": "references",
+      "to": "authority",
+      "kind": "governed_by"
+    },
+    {
+      "from": "dressed",
+      "to": "fit",
+      "kind": "represents"
+    },
+    {
+      "from": "image",
+      "to": "qc",
+      "kind": "evaluated_by"
+    }
+  ],
+  "rules": [
+    "Не смешивать сущности, свойства, отношения и роли.",
+    "Типизировать отношения и их участников.",
+    "Отделять физическую сцену от её изображения.",
+    "Отделять информацию от носителя.",
+    "Роли назначать в контексте задачи.",
+    "Различать подтверждённое знание и требования.",
+    "Сохранять инварианты; изменять заданные переменные; регенерировать зависимые последствия.",
+    "Не превращать семантическую категорию автоматически в отдельный узел Spaces."
+  ]
+}
