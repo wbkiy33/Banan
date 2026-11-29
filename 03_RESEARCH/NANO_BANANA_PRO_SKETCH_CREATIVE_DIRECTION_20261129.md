@@ -1,0 +1,29 @@
+# Sketch as creative-direction reference — external research
+
+Checked: 2026-11-29. Status: research / candidate hypotheses, not an active scheme or production rule. Scope: Nano Banana Pro apparel stills; target deployment Magnific Spaces, not validated here.
+
+## Question
+Can an independent sketch carry the intended shot, action, composition and communicative purpose while existing product/person/fit/environment sources remain authoritative for appearance? Which representation best communicates intent without unwanted carryover?
+
+## Primary evidence
+- EXTERNAL_FACT / vendor demo: https://deepmind.google/models/gemini-image/pro/ — two sketch + separate material/photo demos (car, chair), explicitly using "follow creative direction of the sketch". Shows feasibility of assigning creative direction/shape to one image and color/texture to another; not an apparel intent benchmark.
+- EXTERNAL_FACT / vendor guidance: https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana (2026-03-05, OG-009) — reference images + relationship instruction + new scenario; sketch structure + fabric texture example. Guide covers Pro and Nano Banana 2; no optimal sketch medium claim.
+- EXTERNAL_FACT / vendor guidance: https://ai.google.dev/gemini-api/docs/image-generation — Best Practices recommends context and intent (explain purpose), commercial photo template connects camera and lighting to feature/purpose. General image-family guide; no proof that visualized intent beats text.
+- EXTERNAL_FACT / adjacent surface: https://blog.google/products-and-platforms/products/gemini/gemini-drop-december-2025/ — Gemini app image annotation editing; not a Spaces feature or formal visual command syntax.
+- EXTERNAL_FACT / research report (preprint): Oshima et al., VIF-Bench, 2026-09-29, https://arxiv.org/abs/2609.37709 ; https://github.com/shim0114/VIF-Bench ; https://huggingface.co/datasets/shim0114/VIF-Bench. 1,241 tasks, up to 7 refs and 6 visual instructions. Layout, orientation, pose, light/wind arrows; 200-task subset comparing visual constraints to dense/medium/sparse text. Pro endpoint gemini-3-pro-image-preview, 1024 square, averaged GPT-5 and Gemini 2.5 Flash judges. Table 2: Pro adherence 5.67, cleanliness 6.27, reference consistency 8.27, overall 6.96 (0–10 scores, not pass percentages); multi-step 5.09, 8.37, 7.37, 7.40 respectively. Original visual controls outperform dense verbalization for Pro; medium text improves over dense. Salient source attributes can conflict with target instructions (especially light/wind, pose model-dependent); Pro may reproduce guide marks. Alternative judge ranking differs. Not an emotion/advertising-intent study or exact-stack validation. See §§4.1–4.5, App B, C.5, F.
+- EXTERNAL_FACT / research report: Zhang et al., VIBE, https://vibe-benchmark.github.io/ ; https://arxiv.org/abs/2602.01851 — visual marks as selectors, structural blueprints, physical/logical dynamics. Pro examples include sketch annotations, wind/light arrows, pose and local editing. Text and visuals complementary; stronger causal tasks remain difficult. Editing rather than multi-reference new-shot generation.
+- PS / individual demonstration: https://ofershap.github.io/posts/using-sketches-as-strict-layouts-in-nano-banana-pro/ (2025-12-15) — product-ad layout sketch, not evidence of exact binding or reproducibility.
+- Professional visual precedent (not model evidence): https://www.designinhues.com/nike50thanniversary ; https://www.theuntoldstory.co.uk/panache — commercial storyboard frames with scene/action/composition and notes.
+
+## Inference and candidate design
+A shot-level visual brief may serve as creative-direction authority distinct from identity/garment/material/fit truth. Its physical form is not yet prescribed. Candidate default: single-frame recognizable monochrome storyboard with actual action, spatial layout and garment interaction; concise purpose/emotional outcome outside frame or in runtime text. Avoid invented seams/logos/material/color/body shape as visual truth; sketch may convey garment silhouette/gesture only insofar consistent with actual sources. Keep stable product identity authoritative; regenerate pose-dependent drape and shadows. Use color only for meaningful guidance with explicit legend if needed; arrows optional, not universally useful. Treat notes and marks as guidance, not output content.
+
+## Proposed matched tests (not executed)
+A: anchor + text containing same action/composition/message, no sketch.
+B: same anchor + clean sketch + short purpose/authority text.
+C: identical sketch with purpose note outside frame; compare to B with same note in external text (equal information).
+D: same pose/layout sketch with and without tonal shading or sparse annotations, each variable separately.
+E: same sketch/pose and sources, change semantic intent only; assess whether output changes appropriately without losing SKU. Compare neutral sketch to narrative-rich variant with same external brief to separate geometric control from semantic contribution.
+Use stable model/settings/reference order/aspect/quality, independently branch each output from same accepted anchor; repeat across distinct cases and intents; avoid cherry-picking. QC: hard SKU/person/fit, physically credible interaction/drape, feature visibility, shot/pose/framing match, blind viewer message recognition without prompts, no marks/text/style leakage. Do not invent product performance claims. Compare pass rates and marginal effort; no universal optimal sketch claim.
+
+UNKNOWN: best sketch technique, detail, annotation placement, language, color, single vs multi-panel, purpose-in-image vs purpose-in-text, exact Spaces handling, added value beyond equally informative text. No production runs in this research session.
